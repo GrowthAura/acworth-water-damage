@@ -5104,13 +5104,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'service',
     'tab' => 10,
-    'meta_title' => 'Storm Water Damage Acworth GA | Emergency Roof Leak Cleanup',
-    'meta_description' => 'Storm or roof leak damage in Acworth, GA 30101 & 30102? Emergency tarping, water removal & drying 24/7. Call (470) 672-2095.',
+    'meta_title' => 'Storm Damage Cleanup Acworth GA | Roof Leak Tarp & Repair',
+    'meta_description' => 'Storm damage cleanup in Acworth, GA: roof tarping, water removal, attic and ceiling drying, then interior repairs for 30101 & 30102. Call (470) 672-2095.',
     'eyebrow' => 'STORM DAMAGE CLEANUP • ACWORTH, GEORGIA',
     'h1' => '24/7 Storm Damage Cleanup & Roof Leak Water Damage in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'When wind, hail or a falling tree opens your roof, rain pours into the attic, ceilings and walls fast. Our crew tarps the opening, removes water, pulls out soaked insulation and dries the structure for homes and businesses across Acworth 30101 and 30102. The goal is simple: stop more water from getting in, then dry what already did. Call now and a crew is dispatched immediately, day or night.',
+      'text' => 'When wind, hail or a falling tree opens your roof, rain pours into the attic, ceilings and walls fast. Our crew tarps the opening, removes water, pulls out soaked insulation and dries the structure for homes and businesses across Acworth 30101 and 30102. The goal is simple: stop more water from getting in, then dry what already did. Keep clear of any sagging ceiling and call (470) 672-2095 so we can get a tarp on it.',
       'links' => 
       array (
       ),
@@ -5138,25 +5138,45 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'Acworth gets strong thunderstorms in spring and summer, and many neighborhoods, especially along the Lake Allatoona corridor, have tall pines and hardwoods close to the house. That combination means roof damage often comes with more than one problem at once: an opening in the roof, soaked attic insulation, wet ceiling drywall and water running down inside exterior walls. Storm damage cleanup in Acworth, GA tackles all of it in the right order.',
+        'text' => 'Acworth gets strong thunderstorms in spring and summer, and many neighborhoods, especially along the Lake Allatoona corridor, have tall pines and hardwoods close to the house. That combination means roof damage often comes with more than one problem at once: an opening in the roof, soaked attic insulation, wet ceiling drywall and water running down inside exterior walls. Storm damage cleanup in Acworth handles all of it in order: cover the roof, get the water out, dry the structure, then repair the inside.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
+        'kind' => 'para',
+        'text' => 'Water already on the floor? See emergency water extraction in Acworth. Ceiling stained or sagging? See ceiling water damage repair in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 32,
+          ),
+          1 => 
+          array (
+            'anchor' => 'ceiling water damage repair in Acworth',
+            'href' => '/ceiling-water-damage-repair-acworth-ga',
+            'pos' => 103,
+          ),
+        ),
+      ),
+      4 => 
+      array (
         'kind' => 'h2',
         'text' => 'How does storm damage cleanup work?',
       ),
-      4 => 
+      5 => 
       array (
         'kind' => 'defs',
         'items' => 
         array (
           0 => 
           array (
-            'label' => 'Dispatch',
-            'text' => 'a crew is dispatched immediately.',
+            'label' => 'First call',
+            'text' => 'we ask where water is coming in and whether anything is still on the roof, then head out with tarps and drying gear.',
             'links' => 
             array (
             ),
@@ -5219,25 +5239,25 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      5 => 
+      6 => 
       array (
         'kind' => 'h2',
         'text' => 'Why emergency tarping comes first',
       ),
-      6 => 
+      7 => 
       array (
         'kind' => 'para',
-        'text' => 'Every hour a roof stays open, more rain gets in. Emergency tarping covers the damaged area with heavy-duty tarps secured past the opening, so drying inside can actually work. Most homeowners policies also expect you to take reasonable steps to prevent further damage after a storm, and emergency tarping is the most important one. Take photos of the roof before and after it\'s covered. The permanent roof repair is handled by a roofer once the weather clears.',
+        'text' => 'Every hour a roof stays open, more rain gets in. Emergency tarping covers the damaged area with heavy-duty tarps secured past the opening, so drying inside can actually work. Most homeowners policies also expect you to take reasonable steps to prevent further damage after a storm, and emergency tarping is the most important one. Take photos of the roof before and after it\'s covered. The permanent roof repair is handled by a roofer once the weather clears. After hail, shingles can be cracked or bruised without an obvious hole, so a leak may only show up in the next rain. Have a roofer check the roof, and call us if water is already inside.',
         'links' => 
         array (
         ),
       ),
-      7 => 
+      8 => 
       array (
         'kind' => 'h2',
         'text' => 'Fallen tree roof damage',
       ),
-      8 => 
+      9 => 
       array (
         'kind' => 'para',
         'text' => 'Fallen tree roof damage is one of the most serious storm calls in Acworth. A tree or large limb can crack rafters, punch through the decking and leave a wide opening for rain.',
@@ -5245,7 +5265,7 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      9 => 
+      10 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -5285,21 +5305,22 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          5 => 
-          array (
-            'text' => 'With fallen tree roof damage, water often spreads across several rooms, so a full moisture map is essential.',
-            'links' => 
-            array (
-            ),
-          ),
         ),
       ),
-      10 => 
+      11 => 
+      array (
+        'kind' => 'para',
+        'text' => 'With fallen tree roof damage, water often spreads across several rooms, so a full moisture map is essential.',
+        'links' => 
+        array (
+        ),
+      ),
+      12 => 
       array (
         'kind' => 'h2',
         'text' => 'Wind-driven rain and hidden leaks',
       ),
-      11 => 
+      13 => 
       array (
         'kind' => 'para',
         'text' => 'Not all storm water comes through a hole. Wind-driven rain pushes water sideways under shingles, through flashing around chimneys and skylights, past window frames and through attic vents. These leaks can show up as:',
@@ -5307,7 +5328,7 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      12 => 
+      14 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -5347,85 +5368,145 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          5 => 
+        ),
+      ),
+      15 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Wind-driven rain leaks are easy to miss because they only show up in certain storms, which is how small leaks turn into mold.',
+        'links' => 
+        array (
+        ),
+      ),
+      16 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Where do roof leaks start after a storm?',
+      ),
+      17 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
           array (
-            'text' => 'Wind-driven rain leaks are easy to miss because they only show up in certain storms, which is how small leaks turn into mold.',
+            'text' => 'Valleys: debris and worn shingles let water into the ceiling below the valley',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Flashing around chimneys, walls and skylights: lifted or cracked flashing wets nearby walls and ceilings',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Pipe boots and vents: cracked rubber boots leak into ceilings under bathrooms and the kitchen',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Missing or lifted shingles: high wind exposes the attic decking, insulation and ceilings',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Gutters: clogged gutters back water under the roof edge into fascia, soffits and outside walls',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      13 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Roof leak water damage in Acworth homes',
-      ),
-      14 => 
-      array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Roof area',
-          1 => 'Common cause',
-          2 => 'Where water shows up',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Valleys',
-            1 => 'Debris buildup, worn shingles',
-            2 => 'Ceilings below the valley',
-          ),
-          1 => 
-          array (
-            0 => 'Flashing (chimney, walls, skylights)',
-            1 => 'Lifted or cracked flashing',
-            2 => 'Walls and ceilings near the feature',
-          ),
-          2 => 
-          array (
-            0 => 'Pipe boots and vents',
-            1 => 'Cracked rubber boots',
-            2 => 'Ceiling under bathrooms and kitchen',
-          ),
-          3 => 
-          array (
-            0 => 'Missing or lifted shingles',
-            1 => 'High wind',
-            2 => 'Attic decking, insulation, ceilings',
-          ),
-          4 => 
-          array (
-            0 => 'Gutters',
-            1 => 'Clogged gutters backing water under the roof edge',
-            2 => 'Fascia, soffits, exterior walls',
-          ),
-        ),
-      ),
-      15 => 
+      18 => 
       array (
         'kind' => 'para',
-        'text' => 'Roof leak water damage in Acworth often starts small and spreads in the attic for a while before it shows on a ceiling. See ceiling water damage repair in Acworth',
+        'text' => 'Roof leak water damage in Acworth often starts small and spreads in the attic for a while before it shows on a ceiling. See ceiling water damage repair in Acworth.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'ceiling water damage repair in',
+            'anchor' => 'ceiling water damage repair in Acworth',
             'href' => '/ceiling-water-damage-repair-acworth-ga',
             'pos' => 124,
-            'status' => 'kept',
-            'truncated' => true,
           ),
         ),
       ),
-      16 => 
+      19 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'What storm damage repair do you handle inside the house?',
+      ),
+      20 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Once the roof is covered and the house is dry, the inside gets put back together:',
+        'links' => 
+        array (
+        ),
+      ),
+      21 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Ceiling drywall, texture and paint',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Attic insulation',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Wet wall drywall and trim',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Flooring that took water',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      22 => 
+      array (
+        'kind' => 'para',
+        'text' => 'The roof itself, siding and gutters go to a roofer or exterior contractor. For the rest of the house, see water damage repair in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'water damage repair in Acworth',
+            'href' => '/',
+            'pos' => 106,
+          ),
+        ),
+      ),
+      23 => 
       array (
         'kind' => 'h2',
         'text' => 'Storm water damage in Acworth beyond the roof',
       ),
-      17 => 
+      24 => 
       array (
         'kind' => 'para',
         'text' => 'Storm water damage in Acworth doesn\'t always come from above. Heavy rain can also overwhelm gutters, flood window wells and push water into lower levels. When storm water gets into basements or crawl spaces from outside, it\'s treated as contaminated water and handled through flood cleanup.',
@@ -5433,14 +5514,14 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      18 => 
+      25 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Lower-level storm flooding. See flood damage restoration in Acworth',
+            'text' => 'Lower-level storm flooding. See flood damage restoration in Acworth.',
             'links' => 
             array (
               0 => 
@@ -5455,7 +5536,7 @@ $FULL_PAGES = array (
           ),
           1 => 
           array (
-            'text' => 'Basements after heavy rain. See flooded basement cleanup in Acworth',
+            'text' => 'Basements after heavy rain. See flooded basement cleanup in Acworth.',
             'links' => 
             array (
               0 => 
@@ -5470,7 +5551,7 @@ $FULL_PAGES = array (
           ),
           2 => 
           array (
-            'text' => 'Mold after a storm leak. See mold remediation in Acworth',
+            'text' => 'Mold after a storm leak. See mold remediation in Acworth.',
             'links' => 
             array (
               0 => 
@@ -5485,12 +5566,12 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      19 => 
+      26 => 
       array (
         'kind' => 'h2',
         'text' => 'Is storm damage covered by insurance?',
       ),
-      20 => 
+      27 => 
       array (
         'kind' => 'para',
         'text' => 'Most Georgia homeowners policies cover sudden wind, hail and falling-tree damage to the roof, along with the resulting interior water damage. What\'s often not covered:',
@@ -5498,7 +5579,7 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      21 => 
+      28 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -5524,37 +5605,70 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          3 => 
+        ),
+      ),
+      29 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Photograph the roof, attic and every damaged room, and keep the tarping and drying receipts. See water damage insurance claim help in Acworth.',
+        'links' => 
+        array (
+          0 => 
           array (
-            'text' => 'Photograph the roof, attic and every damaged room. Keep receipts for tarping and drying. See water damage insurance claim help in Acworth',
+            'anchor' => 'water damage insurance claim help in Acworth',
+            'href' => '/water-damage-insurance-claim-acworth-ga',
+            'pos' => 97,
+          ),
+        ),
+      ),
+      30 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'What makes a storm cleanup bigger or smaller?',
+      ),
+      31 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'How big the roof opening is and how long it stayed open',
             'links' => 
             array (
-              0 => 
-              array (
-                'anchor' => 'water damage insurance claim help',
-                'href' => '/water-damage-insurance-claim-acworth-ga',
-                'pos' => 93,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Whether a tree has to come off first',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'How much attic insulation got soaked',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'How many ceilings, walls and floors took water',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Whether storm water also got into the basement or crawl space',
+            'links' => 
+            array (
             ),
           ),
         ),
       ),
-      22 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How much does storm water damage cleanup cost in Acworth?',
-      ),
-      23 => 
-      array (
-        'kind' => 'para',
-        'text' => 'A small attic leak with one wet ceiling stays near the lower end. Storm damage with emergency tarping, wet insulation and several rooms to dry often falls in the $1,400 to $3,800 range for mitigation, with roof repair and interior rebuilding on top. Fallen tree damage across multiple rooms can cost much more.',
-        'links' => 
-        array (
-        ),
-      ),
-      24 => 
+      32 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Storm Damage FAQs',
@@ -5563,7 +5677,7 @@ $FULL_PAGES = array (
           0 => 
           array (
             'q' => 'How fast can my roof be tarped?',
-            'a' => 'A crew is dispatched immediately after your call. Tarping happens as soon as it\'s safe to get on the roof; tree removal comes first if a tree is still on it.',
+            'a' => 'As soon as it\'s safe to get on the roof. If a tree is still on the house, a tree service removes it first, then the tarp goes on.',
             'links' => 
             array (
             ),
@@ -5579,7 +5693,7 @@ $FULL_PAGES = array (
           2 => 
           array (
             'q' => 'Can I dry storm water damage myself?',
-            'a' => 'Small, surface wetness maybe. Water in the attic, ceilings or walls needs moisture mapping and commercial drying to avoid mold.',
+            'a' => 'Small surface wetness, maybe. Water in the attic, ceilings or walls needs moisture mapping and commercial drying to avoid mold.',
             'links' => 
             array (
             ),
@@ -5595,22 +5709,22 @@ $FULL_PAGES = array (
           4 => 
           array (
             'q' => 'What if the storm knocked out power?',
-            'a' => 'Drying equipment can run on a generator. In the meantime, extraction and removal of wet materials can still start.',
+            'a' => 'Drying equipment can run on a generator. In the meantime, water extraction and removal of wet materials can still start.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      25 => 
+      33 => 
       array (
         'kind' => 'h2',
         'text' => 'Storm or roof leak damage in Acworth right now?',
       ),
-      26 => 
+      34 => 
       array (
         'kind' => 'para',
-        'text' => 'Don\'t let more rain in. Our storm damage cleanup crew in Acworth, GA is ready 24/7 for emergency tarping, roof leak water damage and fallen tree damage across 30101 and 30102. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'Every rain shower adds water until the roof is covered. Our storm crew tarps roofs, clears water and dries attics, ceilings and walls across Acworth 30101 and 30102 after wind, hail and fallen trees. Keep clear of sagging ceilings and call (470) 672-2095.',
         'links' => 
         array (
         ),
@@ -5621,7 +5735,7 @@ $FULL_PAGES = array (
       0 => 
       array (
         'q' => 'How fast can my roof be tarped?',
-        'a' => 'A crew is dispatched immediately after your call. Tarping happens as soon as it\'s safe to get on the roof; tree removal comes first if a tree is still on it.',
+        'a' => 'As soon as it\'s safe to get on the roof. If a tree is still on the house, a tree service removes it first, then the tarp goes on.',
         'links' => 
         array (
         ),
@@ -5637,7 +5751,7 @@ $FULL_PAGES = array (
       2 => 
       array (
         'q' => 'Can I dry storm water damage myself?',
-        'a' => 'Small, surface wetness maybe. Water in the attic, ceilings or walls needs moisture mapping and commercial drying to avoid mold.',
+        'a' => 'Small surface wetness, maybe. Water in the attic, ceilings or walls needs moisture mapping and commercial drying to avoid mold.',
         'links' => 
         array (
         ),
@@ -5653,11 +5767,18 @@ $FULL_PAGES = array (
       4 => 
       array (
         'q' => 'What if the storm knocked out power?',
-        'a' => 'Drying equipment can run on a generator. In the meantime, extraction and removal of wet materials can still start.',
+        'a' => 'Drying equipment can run on a generator. In the meantime, water extraction and removal of wet materials can still start.',
         'links' => 
         array (
         ),
       ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Emergency roof tarping',
+      1 => 'Attic insulation removal',
+      2 => 'Interior repairs after drying',
+      3 => 'Photo log for your adjuster',
     ),
   ),
   '/crawl-space-water-removal-acworth-ga' => 
