@@ -20268,8 +20268,8 @@ $FULL_PAGES = array (
   array (
     'type' => 'about',
     'tab' => 40,
-    'meta_title' => 'About Our Water Damage Restoration Team | Acworth GA',
-    'meta_description' => 'Local 24/7 water damage restoration team serving Acworth, GA 30101 & 30102 and nearby cities. Call (470) 672-2095.',
+    'meta_title' => 'About Acworth Water Damage Restoration | Local 24/7 Crew',
+    'meta_description' => 'Who we are and how we work: a local water damage team for Acworth, GA 30101 & 30102 and nearby cities, with moisture readings and records on every job. (470) 672-2095.',
     'eyebrow' => 'ABOUT US • ACWORTH, GEORGIA',
     'h1' => 'About Our Acworth Water Damage Restoration Team',
     'intro' => 
@@ -20386,7 +20386,7 @@ $FULL_PAGES = array (
           ),
           1 => 
           array (
-            'text' => 'Water mitigation and structural drying with moisture mapping and daily readings',
+            'text' => 'Structural drying with moisture mapping and daily readings',
             'links' => 
             array (
             ),
@@ -20437,28 +20437,48 @@ $FULL_PAGES = array (
       ),
       7 => 
       array (
+        'kind' => 'para',
+        'text' => 'Start with emergency water extraction in Acworth, or read how mold remediation in Acworth works after a leak.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 11,
+          ),
+          1 => 
+          array (
+            'anchor' => 'mold remediation in Acworth',
+            'href' => '/mold-remediation-acworth-ga',
+            'pos' => 62,
+          ),
+        ),
+      ),
+      8 => 
+      array (
         'kind' => 'h2',
         'text' => 'How we work',
       ),
-      8 => 
+      9 => 
       array (
         'kind' => 'h3',
         'text' => 'We move fast',
       ),
-      9 => 
+      10 => 
       array (
         'kind' => 'para',
-        'text' => 'A crew is dispatched immediately when you call. The difference between drying in hours and drying in days is often the difference between a small repair and a rebuild.',
+        'text' => 'We answer around the clock and give you an arrival window on the call. Drying that starts in hours instead of days is often what keeps a small repair from turning into a rebuild.',
         'links' => 
         array (
         ),
       ),
-      10 => 
+      11 => 
       array (
         'kind' => 'h3',
         'text' => 'We measure, not guess',
       ),
-      11 => 
+      12 => 
       array (
         'kind' => 'para',
         'text' => 'Thermal imaging and moisture meters show exactly where water traveled. Daily readings show when every material is dry. Equipment comes out when the readings say so, not on a fixed schedule.',
@@ -20466,12 +20486,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      12 => 
+      13 => 
       array (
         'kind' => 'h3',
         'text' => 'We save what can be saved',
       ),
-      13 => 
+      14 => 
       array (
         'kind' => 'para',
         'text' => 'Only materials that can\'t be dried are removed. Keeping the job targeted protects your home and your budget.',
@@ -20479,12 +20499,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      14 => 
+      15 => 
       array (
         'kind' => 'h3',
         'text' => 'We follow industry standards',
       ),
-      15 => 
+      16 => 
       array (
         'kind' => 'para',
         'text' => 'Our drying process follows the IICRC S500 standard for professional water damage restoration, which sets out how water categories are handled and how drying is verified.',
@@ -20492,12 +20512,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      16 => 
+      17 => 
       array (
         'kind' => 'h3',
         'text' => 'We document everything',
       ),
-      17 => 
+      18 => 
       array (
         'kind' => 'para',
         'text' => 'Photos, moisture maps, drying logs and a clear scope of work are kept for every job, because that\'s what adjusters, landlords and HOAs need.',
@@ -20505,64 +20525,73 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      18 => 
+      19 => 
       array (
         'kind' => 'h2',
         'text' => 'What to expect when you call',
       ),
-      19 => 
+      20 => 
       array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Step',
-          1 => 'What happens',
-        ),
-        'rows' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
           0 => 
           array (
-            0 => 'The call',
-            1 => 'We ask about the source, the rooms affected and whether the water is clean, gray or sewage',
+            'text' => 'The call: we ask where the water is coming from, which rooms are wet and whether it\'s clean, gray or sewage.',
+            'links' => 
+            array (
+            ),
           ),
           1 => 
           array (
-            0 => 'Dispatch',
-            1 => 'A crew is dispatched immediately with extraction and drying equipment',
+            'text' => 'Arrival window: you get a time window before you hang up.',
+            'links' => 
+            array (
+            ),
           ),
           2 => 
           array (
-            0 => 'Arrival',
-            1 => 'The source is stopped, safety is checked and damage is photographed',
+            'text' => 'On site: the source is stopped, safety is checked and the damage is photographed.',
+            'links' => 
+            array (
+            ),
           ),
           3 => 
           array (
-            0 => 'Mapping',
-            1 => 'Thermal imaging and meters chart the moisture',
+            'text' => 'Mapping: thermal imaging and meters show where the moisture went.',
+            'links' => 
+            array (
+            ),
           ),
           4 => 
           array (
-            0 => 'Extraction and drying',
-            1 => 'Water is removed and drying equipment is set up the same visit',
+            'text' => 'Extraction and drying: water comes out and drying equipment goes in on the same visit.',
+            'links' => 
+            array (
+            ),
           ),
           5 => 
           array (
-            0 => 'Monitoring',
-            1 => 'Daily readings until the structure is dry',
+            'text' => 'Daily checks: readings each day until the structure is dry.',
+            'links' => 
+            array (
+            ),
           ),
           6 => 
           array (
-            0 => 'Repair',
-            1 => 'Drywall, flooring and finishes are restored',
+            'text' => 'Repair: drywall, flooring and finishes are put back.',
+            'links' => 
+            array (
+            ),
           ),
         ),
       ),
-      20 => 
+      21 => 
       array (
         'kind' => 'h2',
         'text' => 'Who we help',
       ),
-      21 => 
+      22 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -20604,12 +20633,12 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      22 => 
+      23 => 
       array (
         'kind' => 'h2',
         'text' => 'Why local knowledge matters',
       ),
-      23 => 
+      24 => 
       array (
         'kind' => 'para',
         'text' => 'Water damage in Acworth has local patterns. Lake Allatoona and its creeks keep ground saturated after long rains. Cobb County Water System maintains public mains while homeowners own their private lines, which matters for sewer backups and leak credits. Homes on the Cherokee County side of 30102 may be on septic. Knowing these details helps us explain what\'s happening, what to do next and what records you\'ll need.',
@@ -20617,76 +20646,106 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      24 => 
+      25 => 
       array (
         'kind' => 'h2',
         'text' => 'Our service area',
       ),
-      25 => 
+      26 => 
       array (
         'kind' => 'para',
-        'text' => 'We cover Acworth, Kennesaw, Woodstock, Cartersville, Dallas and Hiram. See all service areas',
+        'text' => 'We cover Acworth and these nearby cities:',
+        'links' => 
+        array (
+        ),
+      ),
+      27 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Kennesaw',
+            'links' => 
+            array (
+              0 => 
+              array (
+                'anchor' => 'Kennesaw',
+                'href' => '/locations/kennesaw-ga',
+                'pos' => 0,
+              ),
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Woodstock',
+            'links' => 
+            array (
+              0 => 
+              array (
+                'anchor' => 'Woodstock',
+                'href' => '/locations/woodstock-ga',
+                'pos' => 0,
+              ),
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Cartersville',
+            'links' => 
+            array (
+              0 => 
+              array (
+                'anchor' => 'Cartersville',
+                'href' => '/locations/cartersville-ga',
+                'pos' => 0,
+              ),
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Dallas',
+            'links' => 
+            array (
+              0 => 
+              array (
+                'anchor' => 'Dallas',
+                'href' => '/locations/dallas-ga',
+                'pos' => 0,
+              ),
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Hiram',
+            'links' => 
+            array (
+              0 => 
+              array (
+                'anchor' => 'Hiram',
+                'href' => '/locations/hiram-ga',
+                'pos' => 0,
+              ),
+            ),
+          ),
+        ),
+      ),
+      28 => 
+      array (
+        'kind' => 'para',
+        'text' => 'See all service areas',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'Acworth',
-            'href' => '/',
-            'pos' => 9,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-          1 => 
-          array (
-            'anchor' => 'Kennesaw',
-            'href' => '/locations/kennesaw-ga',
-            'pos' => 18,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-          2 => 
-          array (
-            'anchor' => 'Woodstock',
-            'href' => '/locations/woodstock-ga',
-            'pos' => 28,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-          3 => 
-          array (
-            'anchor' => 'Cartersville',
-            'href' => '/locations/cartersville-ga',
-            'pos' => 39,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-          4 => 
-          array (
-            'anchor' => 'Dallas',
-            'href' => '/locations/dallas-ga',
-            'pos' => 53,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-          5 => 
-          array (
-            'anchor' => 'Hiram',
-            'href' => '/locations/hiram-ga',
-            'pos' => 64,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-          6 => 
-          array (
             'anchor' => 'all service areas',
             'href' => '/locations',
-            'pos' => 75,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 4,
           ),
         ),
       ),
-      26 => 
+      29 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'FAQs',
@@ -20703,7 +20762,7 @@ $FULL_PAGES = array (
           1 => 
           array (
             'q' => 'Do you handle both drying and repairs?',
-            'a' => 'Yes. Extraction, drying and repairs can be handled by one crew, which keeps records and scheduling in one place.',
+            'a' => 'Yes. Extraction, drying and repairs can be handled by one crew, which keeps the records and scheduling in one place.',
             'links' => 
             array (
             ),
@@ -20711,22 +20770,38 @@ $FULL_PAGES = array (
           2 => 
           array (
             'q' => 'Do you work with insurance claims?',
-            'a' => 'We provide the photos, moisture logs and documentation your adjuster will ask for.',
+            'a' => 'We provide the photos, moisture logs and room-by-room records your adjuster will ask for.',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'q' => 'Which areas around Acworth do you cover?',
+            'a' => 'Acworth 30101 and 30102, plus Kennesaw, Woodstock, Cartersville, Dallas and Hiram across Cobb, Cherokee, Bartow and Paulding counties.',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'q' => 'Do you work with landlords and HOAs?',
+            'a' => 'Yes. We coordinate access with tenants and neighbors and send updates to owners, managers and HOA boards.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      27 => 
+      30 => 
       array (
         'kind' => 'h2',
         'text' => 'Water damage in your home or business?',
       ),
-      28 => 
+      31 => 
       array (
         'kind' => 'para',
-        'text' => 'Call and a crew is dispatched immediately, 24/7, across Acworth and nearby cities. Call (470) 672-2095.',
+        'text' => 'Tell us what happened and we\'ll tell you honestly what it needs. Call (470) 672-2095, any hour, from Acworth or any nearby city.',
         'links' => 
         array (
         ),
@@ -20745,7 +20820,7 @@ $FULL_PAGES = array (
       1 => 
       array (
         'q' => 'Do you handle both drying and repairs?',
-        'a' => 'Yes. Extraction, drying and repairs can be handled by one crew, which keeps records and scheduling in one place.',
+        'a' => 'Yes. Extraction, drying and repairs can be handled by one crew, which keeps the records and scheduling in one place.',
         'links' => 
         array (
         ),
@@ -20753,7 +20828,23 @@ $FULL_PAGES = array (
       2 => 
       array (
         'q' => 'Do you work with insurance claims?',
-        'a' => 'We provide the photos, moisture logs and documentation your adjuster will ask for.',
+        'a' => 'We provide the photos, moisture logs and room-by-room records your adjuster will ask for.',
+        'links' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'q' => 'Which areas around Acworth do you cover?',
+        'a' => 'Acworth 30101 and 30102, plus Kennesaw, Woodstock, Cartersville, Dallas and Hiram across Cobb, Cherokee, Bartow and Paulding counties.',
+        'links' => 
+        array (
+        ),
+      ),
+      4 => 
+      array (
+        'q' => 'Do you work with landlords and HOAs?',
+        'a' => 'Yes. We coordinate access with tenants and neighbors and send updates to owners, managers and HOA boards.',
         'links' => 
         array (
         ),
