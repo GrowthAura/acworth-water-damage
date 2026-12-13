@@ -16333,13 +16333,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'area',
     'tab' => 31,
-    'meta_title' => 'Rapid Water Damage Restoration Hiram GA | 24/7 Emergency Crew',
-    'meta_description' => 'Water damage in Hiram, GA 30141? Burst pipes, flooding & mold, crew dispatched 24/7. Call (470) 672-2095 now.',
+    'meta_title' => 'Water Extraction Hiram GA | 24/7 Emergency Water Removal',
+    'meta_description' => 'Standing water in your Hiram, GA home or business? Emergency water removal, extraction and drying across 30141 and the US-278 corridor. Call (470) 672-2095.',
     'eyebrow' => 'RAPID WATER DAMAGE RESTORATION • HIRAM, GEORGIA',
-    'h1' => 'Rapid Water Damage Restoration in Hiram, GA 30141',
+    'h1' => 'Emergency Water Removal and Extraction in Hiram, GA',
     'intro' => 
     array (
-      'text' => 'A burst pipe on a freezing night, a water heater that gave out or sewage coming up a floor drain: our crew handles emergency extraction, drying, sewage cleanup, mold remediation and repairs for homes, townhomes and businesses across Hiram, ZIP code 30141, along the US-278 corridor in Paulding County. Call now and a crew is dispatched immediately, any hour, to stop the water before it spreads.',
+      'text' => 'When water is standing on the floor, the clock is on the drywall, the subfloor and the cabinets. We pull the water out, set up drying the same visit and keep checking until the house reads dry, for homes, townhomes and businesses across Hiram 30141 and along US-278. Get off the wet floor, cut the power to that room if you can, and call (470) 672-2095.',
       'links' => 
       array (
       ),
@@ -16354,12 +16354,12 @@ $FULL_PAGES = array (
       0 => 
       array (
         'kind' => 'h2',
-        'text' => 'What should Hiram homeowners do first when a pipe bursts in winter?',
+        'text' => 'How fast does water need to come out of a Hiram home?',
       ),
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'Shut off the main valve, cut power to wet rooms, photograph the damage and get extraction started before water spreads under floors and into walls.',
+        'text' => 'As soon as possible. Water moves under flooring and up drywall within hours, and wet materials can grow mold in 24 to 48 hours.',
         'links' => 
         array (
         ),
@@ -16367,98 +16367,105 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'When a burst pipe in Hiram, GA starts spraying, every minute adds gallons to your floors and walls. Most pipe bursts happen in attics, crawl spaces, garages and exterior walls, where pipes are closest to cold air. The main shut-off is usually where the water line enters the house, near the water heater, in the garage or in a crawl space access. Knowing where yours is before you need it can save thousands in damage.',
+        'text' => 'Pulling standing water out first is what makes the rest of the job smaller. Every gallon the extractor takes is a gallon the dehumidifiers don\'t have to dry out of the walls and floors. That\'s why extraction and drying start in the same visit.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'kind' => 'h3',
-        'text' => 'Hiram Water Damage Quick Answers',
-      ),
-      4 => 
-      array (
-        'kind' => 'defs',
-        'items' => 
+        'kind' => 'para',
+        'text' => 'See emergency water extraction for how the drying works, or burst pipe water damage if a frozen line let go.',
+        'links' => 
         array (
           0 => 
           array (
-            'label' => 'ZIP code covered',
-            'text' => '30141',
-            'links' => 
-            array (
-            ),
+            'anchor' => 'emergency water extraction',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 4,
           ),
           1 => 
           array (
-            'label' => 'County',
-            'text' => 'Paulding County',
-            'links' => 
-            array (
-            ),
-          ),
-          2 => 
-          array (
-            'label' => 'Area',
-            'text' => 'US-278 (Jimmy Lee Smith Parkway) corridor, near Dallas and Powder Springs',
-            'links' => 
-            array (
-            ),
-          ),
-          3 => 
-          array (
-            'label' => 'Most common calls',
-            'text' => 'burst pipes, water heater leaks, sewage backups, appliance leaks',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'label' => 'Response',
-            'text' => 'crew dispatched immediately, 24/7',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'label' => 'Mold window',
-            'text' => '24 to 48 hours on wet materials (EPA)',
-            'links' => 
-            array (
-            ),
+            'anchor' => 'burst pipe water damage',
+            'href' => '/burst-pipe-water-damage-acworth-ga',
+            'pos' => 60,
           ),
         ),
       ),
-      5 => 
+      4 => 
       array (
         'kind' => 'h2',
-        'text' => 'Your first 10 minutes after water damage in Hiram',
+        'text' => 'Hiram at a glance',
       ),
-      6 => 
+      5 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Stop the water: close the main shut-off or the appliance valve.',
+            'text' => 'ZIP code: 30141',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Kill the power: switch off breakers to wet rooms if you can reach them from a dry spot.',
+            'text' => 'County: Paulding County',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Get people and pets clear of sagging ceilings and standing water.',
+            'text' => 'Main road: US-278 (Jimmy Lee Smith Parkway), between Dallas and Powder Springs',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Most common calls: burst lines, water heater leaks, sewage backups, washer and dishwasher leaks',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Mold can start: within 24 to 48 hours on wet materials (EPA)',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      6 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'What to do in the first ten minutes',
+      ),
+      7 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Close the main shut-off or the valve behind the appliance.',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Switch off breakers for wet rooms if you can reach them from a dry spot.',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Keep everyone clear of sagging ceilings and standing water.',
             'links' => 
             array (
             ),
@@ -16472,411 +16479,201 @@ $FULL_PAGES = array (
           ),
           4 => 
           array (
-            'text' => 'Move valuables off the floor.',
+            'text' => 'Lift rugs, electronics and anything valuable off the floor.',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Call for help: a crew is dispatched immediately for extraction and drying.',
+            'text' => 'Call for extraction.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      7 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Water Damage Services in Hiram, GA',
-      ),
       8 => 
       array (
-        'kind' => 'h3',
-        'text' => 'Emergency Water Extraction in Hiram',
+        'kind' => 'h2',
+        'text' => 'Emergency water removal: what we do on site',
       ),
       9 => 
       array (
-        'kind' => 'para',
-        'text' => 'Truck-mounted and portable extractors remove standing water from floors, carpet and subfloors. Emergency water extraction in Hiram starts the same visit as the call. See emergency water extraction',
-        'links' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
           0 => 
           array (
-            'anchor' => 'emergency water extraction',
-            'href' => '/emergency-water-extraction-acworth-ga',
-            'pos' => 170,
-            'status' => 'kept',
-            'truncated' => false,
+            'text' => 'Confirm the water is shut off and the power to wet areas is safe.',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Map the wet area with thermal imaging and moisture meters.',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Extract standing water from carpet, LVP, tile and subfloor.',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Remove only what can\'t be dried, like soaked pad or the bottom of the drywall.',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Set dehumidifiers and air movers.',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
+            'text' => 'Come back to take readings every day until everything is dry.',
+            'links' => 
+            array (
+            ),
           ),
         ),
       ),
       10 => 
       array (
-        'kind' => 'h3',
-        'text' => 'Burst Pipe Cleanup in Hiram',
+        'kind' => 'h2',
+        'text' => 'Who fixes the leak in Hiram?',
       ),
       11 => 
       array (
         'kind' => 'para',
-        'text' => 'Water removal, opening wet ceilings and walls, and structural drying after frozen or split pipes. See burst pipe water damage',
+        'text' => 'A plumber repairs the pipe, valve, water heater or drain. Our crew deals with the water that came out: extraction, drying, sewage cleanup and the repairs after. If you aren\'t sure which one you need, call us and we\'ll tell you.',
         'links' => 
         array (
-          0 => 
-          array (
-            'anchor' => 'burst pipe water damage',
-            'href' => '/burst-pipe-water-damage-acworth-ga',
-            'pos' => 102,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
         ),
       ),
       12 => 
       array (
-        'kind' => 'h3',
-        'text' => 'Water Mitigation & Drying in Hiram',
+        'kind' => 'para',
+        'text' => 'For a break in the public main or a backup in the street, call the water provider that serves your address. Pipes and the sewer line on your side of the meter are the homeowner\'s.',
+        'links' => 
+        array (
+        ),
       ),
       13 => 
       array (
-        'kind' => 'para',
-        'text' => 'Moisture mapping, commercial dehumidifiers and daily readings until everything reads dry. See water mitigation',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'water mitigation',
-            'href' => '/water-mitigation-acworth-ga',
-            'pos' => 94,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
+        'kind' => 'h2',
+        'text' => 'Sewage backup cleanup in Hiram',
       ),
       14 => 
       array (
-        'kind' => 'h3',
-        'text' => 'Sewage Cleanup in Hiram',
-      ),
-      15 => 
-      array (
         'kind' => 'para',
-        'text' => 'Category 3 cleanup with containment, removal of contaminated materials and disinfection. See sewage backup cleanup',
+        'text' => 'Sewage coming up through a floor drain or toilet is Category 3 water. Stop using water in the house so it doesn\'t get worse. The area is closed off, porous materials it touched are removed, and every surface is disinfected and dried. See sewage backup cleanup.',
         'links' => 
         array (
           0 => 
           array (
             'anchor' => 'sewage backup cleanup',
             'href' => '/sewage-backup-cleanup-acworth-ga',
-            'pos' => 93,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 238,
           ),
         ),
+      ),
+      15 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Water heater and appliance leaks',
       ),
       16 => 
       array (
-        'kind' => 'h3',
-        'text' => 'Mold Remediation in Hiram',
+        'kind' => 'para',
+        'text' => 'A failed water heater can empty its tank and keep refilling until the cold supply is closed. Washer hoses, dishwasher lines and ice maker lines leak slower but longer. Both soak the floor and the wall behind. See water heater and appliance leak cleanup.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'water heater and appliance leak cleanup',
+            'href' => '/water-heater-leak-cleanup-acworth-ga',
+            'pos' => 213,
+          ),
+        ),
       ),
       17 => 
       array (
-        'kind' => 'para',
-        'text' => 'Containment, HEPA filtration and removal, plus fixing the moisture source. See mold remediation',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'mold remediation',
-            'href' => '/mold-remediation-acworth-ga',
-            'pos' => 79,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
+        'kind' => 'h2',
+        'text' => 'Homes and businesses around Hiram',
       ),
       18 => 
       array (
-        'kind' => 'h3',
-        'text' => 'Water Heater & Appliance Leak Cleanup in Hiram',
-      ),
-      19 => 
-      array (
         'kind' => 'para',
-        'text' => 'Failed tanks, washer hoses, dishwasher and ice maker lines. See water heater leak cleanup',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'water heater leak cleanup',
-            'href' => '/water-heater-leak-cleanup-acworth-ga',
-            'pos' => 64,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
-      ),
-      20 => 
-      array (
-        'kind' => 'h3',
-        'text' => 'Flooded Basement & Crawl Space Water in Hiram',
-      ),
-      21 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Below-grade water pumped out and dried. See crawl space water removal',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'crawl space water removal',
-            'href' => '/crawl-space-water-removal-acworth-ga',
-            'pos' => 44,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
-      ),
-      22 => 
-      array (
-        'kind' => 'h3',
-        'text' => 'Ceiling & Storm Leak Repair in Hiram',
-      ),
-      23 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Upstairs leaks, attic AC overflows and storm damage. See ceiling water damage repair',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'ceiling water damage repair',
-            'href' => '/ceiling-water-damage-repair-acworth-ga',
-            'pos' => 57,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
-      ),
-      24 => 
-      array (
-        'kind' => 'h3',
-        'text' => 'Commercial Water Damage in Hiram',
-      ),
-      25 => 
-      array (
-        'kind' => 'para',
-        'text' => 'After-hours drying for retail, restaurants and offices along the US-278 corridor. See commercial water damage restoration',
+        'text' => 'Hiram has two-story homes, basements on sloped lots, crawl space homes and townhomes, plus the shopping centers and restaurants along US-278. In homes, upstairs bathroom and laundry leaks reach the ceilings below. In businesses, roof leaks, sprinkler breaks and kitchen drains are the usual causes, and we dry after hours so doors can stay open. See commercial water damage restoration.',
         'links' => 
         array (
           0 => 
           array (
             'anchor' => 'commercial water damage restoration',
             'href' => '/commercial-water-damage-acworth-ga',
-            'pos' => 86,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 350,
           ),
         ),
       ),
-      26 => 
-      array (
-        'kind' => 'h3',
-        'text' => 'Water Damage Repair in Hiram',
-      ),
-      27 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Drywall, insulation, flooring and paint restored after drying. See water damage repair',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'water damage repair',
-            'href' => '/water-damage-repair-acworth-ga',
-            'pos' => 67,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
-      ),
-      28 => 
+      19 => 
       array (
         'kind' => 'h2',
-        'text' => 'Leak source and your first move',
+        'text' => 'What makes a Hiram water job bigger or smaller?',
       ),
-      29 => 
+      20 => 
       array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Leak source',
-          1 => 'First move',
-          2 => 'Why it matters',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Burst supply pipe',
-            1 => 'Shut off the main water',
-            2 => 'Pressurized lines keep flowing until closed',
-          ),
-          1 => 
-          array (
-            0 => 'Water heater',
-            1 => 'Turn off power or gas, close the cold supply valve',
-            2 => 'A tank can release its full volume and keep refilling',
-          ),
-          2 => 
-          array (
-            0 => 'Washing machine hose',
-            1 => 'Close the valves behind the washer',
-            2 => 'Upstairs laundry leaks spread into ceilings below',
-          ),
-          3 => 
-          array (
-            0 => 'Toilet overflow',
-            1 => 'Close the valve behind the toilet',
-            2 => 'Overflow water is contaminated',
-          ),
-          4 => 
-          array (
-            0 => 'Sewage from a floor drain',
-            1 => 'Stop using all water in the house',
-            2 => 'Every flush or shower adds to the backup',
-          ),
-          5 => 
-          array (
-            0 => 'AC dripping from ceiling',
-            1 => 'Turn the AC off at the thermostat',
-            2 => 'Stops new condensate',
-          ),
-          6 => 
-          array (
-            0 => 'Roof leak in a storm',
-            1 => 'Catch drips, move belongings, call for tarping',
-            2 => 'Keeps more rain from getting in',
-          ),
-        ),
-      ),
-      30 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Water removal across Hiram\'s homes',
-      ),
-      31 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Hiram has a mix of established subdivisions, newer communities and townhomes along and around the US-278 corridor. Water removal in Hiram, GA looks different by home type:',
-        'links' => 
-        array (
-        ),
-      ),
-      32 => 
-      array (
-        'kind' => 'defs',
+        'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'label' => 'Two-story homes',
-            'text' => 'upstairs bathroom and laundry leaks that reach ceilings below.',
+            'text' => 'How many rooms or floors got wet',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'label' => 'Basement homes on sloped lots',
-            'text' => 'seepage and sump pump failures after heavy rain.',
+            'text' => 'Clean water, dirty water or sewage',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'label' => 'Crawl space homes',
-            'text' => 'standing water under the house and frozen pipes.',
+            'text' => 'Pad, drywall or insulation that has to come out',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'label' => 'Townhomes',
-            'text' => 'shared wall and upstairs neighbor leaks. See townhome water damage',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'townhome water damage',
-                'href' => '/townhome-water-damage-acworth-ga',
-                'pos' => 45,
-                'status' => 'kept',
-                'truncated' => false,
-              ),
-            ),
-          ),
-          4 => 
-          array (
-            'label' => 'Newer slab homes',
-            'text' => 'slab leaks and AC condensate overflows.',
+            'text' => 'How long the water sat before anyone found it',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      33 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Commercial water damage along the US-278 corridor',
-      ),
-      34 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Hiram is a retail hub for Paulding County, with shopping centers, restaurants and offices along US-278. Commercial water losses from roof leaks, sprinkler breaks, restroom overflows and kitchen drains are handled with after-hours drying and containment to keep businesses open. Restaurant water from floor drains or grease traps is treated as contaminated and disinfected before drying.',
-        'links' => 
-        array (
-        ),
-      ),
-      35 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Sewage and water lines in Hiram',
-      ),
-      36 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Public water and sewer mains in the Hiram area are maintained by the provider that serves your address. The homeowner is responsible for pipes on their side of the meter, including the private sewer line from the house. If sewage comes up through a drain, stop using water, keep everyone away and call for cleanup. For a break or backup in the public main, contact your water provider\'s emergency line.',
-        'links' => 
-        array (
-        ),
-      ),
-      37 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How much does water damage restoration cost in Hiram?',
-      ),
-      38 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Most water damage jobs in the area fall in a typical range of about $1,400 to $3,800 for extraction and drying. Small leaks cost less; sewage, finished basements and multi-room losses with rebuilding cost more. The size of the wet area, the type of water and how long it sat drive the final number.',
-        'links' => 
-        array (
-        ),
-      ),
-      39 => 
+      21 => 
       array (
         'kind' => 'h2',
         'text' => 'Insurance for Hiram water damage',
       ),
-      40 => 
+      22 => 
       array (
         'kind' => 'para',
-        'text' => 'Sudden leaks like burst pipes, water heater failures and appliance leaks are usually covered by homeowners policies. Outside flooding usually needs flood coverage, and sewer backup often needs an endorsement. Photos and drying logs help your claim. See water damage insurance claim help',
+        'text' => 'Sudden leaks like a burst line, failed water heater or appliance leak are usually covered by homeowners insurance. Outside flooding usually needs flood coverage, and sewer backup often needs an add-on. Our photos and drying logs go with your claim. See water damage insurance claim help.',
         'links' => 
         array (
           0 => 
@@ -16884,57 +16681,41 @@ $FULL_PAGES = array (
             'anchor' => 'water damage insurance claim help',
             'href' => '/water-damage-insurance-claim-acworth-ga',
             'pos' => 253,
-            'status' => 'kept',
-            'truncated' => false,
           ),
         ),
       ),
-      41 => 
+      23 => 
       array (
         'kind' => 'h2',
         'text' => 'Nearby areas',
       ),
-      42 => 
+      24 => 
       array (
         'kind' => 'para',
-        'text' => 'The same crew covers Dallas, Acworth and Kennesaw. See all service areas',
+        'text' => 'We also work in Dallas and Acworth. See all service areas.',
         'links' => 
         array (
           0 => 
           array (
             'anchor' => 'Dallas',
             'href' => '/locations/dallas-ga',
-            'pos' => 21,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 16,
           ),
           1 => 
           array (
             'anchor' => 'Acworth',
             'href' => '/',
-            'pos' => 29,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 27,
           ),
           2 => 
           array (
-            'anchor' => 'Kennesaw',
-            'href' => '/locations/kennesaw-ga',
-            'pos' => 41,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-          3 => 
-          array (
             'anchor' => 'all service areas',
             'href' => '/locations',
-            'pos' => 55,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 40,
           ),
         ),
       ),
-      43 => 
+      25 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Hiram Water Damage FAQs',
@@ -16942,23 +16723,23 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'q' => 'How quickly can a crew reach Hiram?',
-            'a' => 'A crew is dispatched immediately after your call, 24/7, to homes and businesses across Hiram 30141.',
+            'q' => 'Do you do emergency water removal in Hiram at night?',
+            'a' => 'Yes. We answer around the clock and can start extraction outside business hours.',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'q' => 'Who handles water service in Hiram?',
-            'a' => 'Public mains are maintained by the water provider for your address. Pipes on your side of the meter are the homeowner\'s responsibility.',
+            'q' => 'Do you fix pipes or clear drains?',
+            'a' => 'No. A plumber repairs pipes and clears drains. We remove the water, dry the house and clean up sewage inside.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'q' => 'Can a burst pipe in Hiram cause mold?',
+            'q' => 'Can a burst line in Hiram cause mold?',
             'a' => 'Yes, within 24 to 48 hours if wet materials aren\'t dried. Fast extraction and drying prevent it.',
             'links' => 
             array (
@@ -16974,31 +16755,23 @@ $FULL_PAGES = array (
           ),
           4 => 
           array (
-            'q' => 'Do you work with Hiram businesses?',
-            'a' => 'Yes. Retail, restaurants and offices get after-hours drying and phased work.',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
             'q' => 'How long does drying take?',
-            'a' => 'Usually 3 to 5 days, longer if basements, slabs or block walls are involved.',
+            'a' => 'Usually 3 to 5 days, longer when basements, slabs or block walls got wet.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      44 => 
+      26 => 
       array (
         'kind' => 'h2',
-        'text' => 'Water damage in Hiram right now?',
+        'text' => 'Standing water in your Hiram home?',
       ),
-      45 => 
+      27 => 
       array (
         'kind' => 'para',
-        'text' => 'Stop the water and call. Our rapid water damage restoration crew in Hiram, GA is ready 24/7 for burst pipes, water heater leaks, sewage backups and storm damage across 30141. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'Stop the water, step off the wet floor and ring (470) 672-2095. We handle extraction and drying across Hiram 30141.',
         'links' => 
         array (
         ),
@@ -17008,23 +16781,23 @@ $FULL_PAGES = array (
     array (
       0 => 
       array (
-        'q' => 'How quickly can a crew reach Hiram?',
-        'a' => 'A crew is dispatched immediately after your call, 24/7, to homes and businesses across Hiram 30141.',
+        'q' => 'Do you do emergency water removal in Hiram at night?',
+        'a' => 'Yes. We answer around the clock and can start extraction outside business hours.',
         'links' => 
         array (
         ),
       ),
       1 => 
       array (
-        'q' => 'Who handles water service in Hiram?',
-        'a' => 'Public mains are maintained by the water provider for your address. Pipes on your side of the meter are the homeowner\'s responsibility.',
+        'q' => 'Do you fix pipes or clear drains?',
+        'a' => 'No. A plumber repairs pipes and clears drains. We remove the water, dry the house and clean up sewage inside.',
         'links' => 
         array (
         ),
       ),
       2 => 
       array (
-        'q' => 'Can a burst pipe in Hiram cause mold?',
+        'q' => 'Can a burst line in Hiram cause mold?',
         'a' => 'Yes, within 24 to 48 hours if wet materials aren\'t dried. Fast extraction and drying prevent it.',
         'links' => 
         array (
@@ -17040,20 +16813,19 @@ $FULL_PAGES = array (
       ),
       4 => 
       array (
-        'q' => 'Do you work with Hiram businesses?',
-        'a' => 'Yes. Retail, restaurants and offices get after-hours drying and phased work.',
-        'links' => 
-        array (
-        ),
-      ),
-      5 => 
-      array (
         'q' => 'How long does drying take?',
-        'a' => 'Usually 3 to 5 days, longer if basements, slabs or block walls are involved.',
+        'a' => 'Usually 3 to 5 days, longer when basements, slabs or block walls got wet.',
         'links' => 
         array (
         ),
       ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Truck-mounted and portable extractors',
+      1 => 'Drying set up the same visit',
+      2 => 'Daily moisture readings',
+      3 => 'Open all night',
     ),
   ),
   '/resources/cobb-county-sewage-backup-who-pays' => 
