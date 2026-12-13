@@ -9421,12 +9421,12 @@ $FULL_PAGES = array (
     'type' => 'service',
     'tab' => 20,
     'meta_title' => 'Slab Leak Water Damage Acworth GA | Leak Detection & Drying',
-    'meta_description' => 'High water bill or warm floor in Acworth, GA 30101 & 30102? Hidden leak detection & drying. Call (470) 672-2095.',
+    'meta_description' => 'High water bill, warm floor or lifting flooring in Acworth, GA? We trace hidden leak moisture and dry slabs, floors and walls in 30101 & 30102. Call (470) 672-2095.',
     'eyebrow' => 'SLAB LEAK WATER DAMAGE • ACWORTH, GEORGIA',
-    'h1' => 'Slab Leak & Hidden Leak Water Damage in Acworth, GA',
+    'h1' => 'Slab Leak and Hidden Leak Water Damage in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'Some of the most expensive leaks never make a puddle. Water escapes under the slab, inside walls or along the yard line, showing up only as a high water bill, a warm spot on the floor or flooring that starts to lift. Our crew traces the moisture, dries floors and walls once the pipe is repaired and restores what was damaged for homes across Acworth 30101 and 30102. Call now to get it found and fixed.',
+      'text' => 'Some leaks never make a puddle. Water escapes under the slab, inside a wall or along the yard line, and the first sign is a bigger water bill, a warm patch of tile or flooring that starts to lift. We trace where the moisture has spread, dry the slab and walls once the pipe is fixed, and put the floors back for homes across Acworth 30101 and 30102. If the meter is spinning with everything off, call (470) 672-2095.',
       'links' => 
       array (
       ),
@@ -9441,12 +9441,12 @@ $FULL_PAGES = array (
       0 => 
       array (
         'kind' => 'h2',
-        'text' => 'How can an Acworth homeowner tell if a high water bill means a hidden leak?',
+        'text' => 'How do I know if a high water bill means a hidden leak in Acworth?',
       ),
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'Turn off every fixture and watch the meter; if it still moves, water is escaping somewhere, often under the slab, inside walls or in the yard line.',
+        'text' => 'Turn off every faucet and appliance, then look at the water meter. If the dial or the small leak indicator still moves, water is escaping somewhere.',
         'links' => 
         array (
         ),
@@ -9454,131 +9454,84 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'Most homes in Acworth are on Cobb County Water System meters. If your bill jumps with no change in how you use water, the meter test is the fastest way to know if something is leaking. Many meters have a small low-flow indicator, often a triangle or star, that spins with even a tiny leak. A high water bill leak that keeps going can quietly soak the slab, subfloor and walls for weeks.',
+        'text' => 'Most Acworth homes are on Cobb County Water System meters. Many have a small triangle or star that turns with even a slow leak. If it\'s turning, the leak may be under the slab, inside a wall or in the line between the meter and the house. A plumber finds and fixes the pipe. We find how far the water spread and dry it.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'kind' => 'h3',
-        'text' => 'Hidden Leak Quick Answers',
-      ),
-      4 => 
-      array (
-        'kind' => 'defs',
-        'items' => 
+        'kind' => 'para',
+        'text' => 'Floor already wet? See emergency water extraction in Acworth. Hardwood starting to cup? See hardwood floor water damage in Acworth.',
+        'links' => 
         array (
           0 => 
           array (
-            'label' => 'Fastest test',
-            'text' => 'turn off all water and check if the meter or leak indicator still moves',
-            'links' => 
-            array (
-            ),
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 23,
           ),
           1 => 
           array (
-            'label' => 'Common signs',
-            'text' => 'high bill, warm floor spot, damp flooring, sound of running water, musty smell',
-            'links' => 
-            array (
-            ),
-          ),
-          2 => 
-          array (
-            'label' => 'Where it hides',
-            'text' => 'under the slab, inside walls, in the yard service line, under cabinets',
-            'links' => 
-            array (
-            ),
-          ),
-          3 => 
-          array (
-            'label' => 'Who fixes the pipe',
-            'text' => 'a plumber; our crew handles drying and damage repair',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'label' => 'Cobb leak credit',
-            'text' => 'partial credit once per rolling 12 months, max 2 billing months, receipt required',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'label' => 'Homeowner responsibility',
-            'text' => 'pipes on your side of the meter',
-            'links' => 
-            array (
-            ),
+            'anchor' => 'hardwood floor water damage in Acworth',
+            'href' => '/hardwood-floor-water-damage-acworth-ga',
+            'pos' => 92,
           ),
         ),
       ),
-      5 => 
+      4 => 
       array (
         'kind' => 'h2',
-        'text' => 'Signs of a slab leak in Acworth, GA',
+        'text' => 'Signs of a slab leak',
       ),
-      6 => 
+      5 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'A warm floor spot, often from a hot water line leaking under the slab',
+            'text' => 'A warm spot on tile or the slab, often from a hot water line',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Damp or wet carpet with no visible source',
+            'text' => 'Damp carpet with no leak you can see',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Hardwood or LVP cupping, lifting or separating at seams',
+            'text' => 'Hardwood or LVP lifting, cupping or splitting at the seams',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'The sound of running water when nothing is on',
+            'text' => 'The sound of running water when everything is off',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Water heater running constantly',
+            'text' => 'A water heater that seems to run all the time',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Cracks in tile or flooring',
+            'text' => 'A musty smell or mold along the bottom of a wall',
             'links' => 
             array (
             ),
           ),
           6 => 
-          array (
-            'text' => 'Musty odor or mold at the base of walls',
-            'links' => 
-            array (
-            ),
-          ),
-          7 => 
           array (
             'text' => 'Low water pressure',
             'links' => 
@@ -9587,146 +9540,147 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      7 => 
+      6 => 
       array (
         'kind' => 'para',
-        'text' => 'A slab leak in Acworth, GA can be on the hot or cold side. Hot-side leaks often create that warm floor spot, while cold-side leaks show up mostly as moisture and a higher bill.',
+        'text' => 'A hot-side leak usually makes the warm spot. A cold-side leak shows up mostly as dampness and a bigger bill.',
         'links' => 
         array (
         ),
+      ),
+      7 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'How leak detection works',
       ),
       8 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Warm floor spot: why it matters',
+        'kind' => 'para',
+        'text' => 'Leak detection narrows down where the water is escaping before anything gets opened:',
+        'links' => 
+        array (
+        ),
       ),
       9 => 
-      array (
-        'kind' => 'para',
-        'text' => 'A warm floor spot on tile or a slab that feels warmer than the rest of the room is one of the most telling signs of a hot water line leaking under the slab. Hot water escaping into the concrete warms it from below. Pets lying in one spot more than usual can even be a clue. Thermal imaging confirms it by showing the heat pattern across the floor.',
-        'links' => 
-        array (
-        ),
-      ),
-      10 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How leak detection in Acworth works',
-      ),
-      11 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Leak detection in Acworth combines tools to narrow down where water is escaping before anything is opened up:',
-        'links' => 
-        array (
-        ),
-      ),
-      12 => 
-      array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Method',
-          1 => 'What it does',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Meter test',
-            1 => 'Confirms water is being lost somewhere',
-          ),
-          1 => 
-          array (
-            0 => 'Thermal imaging',
-            1 => 'Shows hot-water leaks and wet areas on floors and walls',
-          ),
-          2 => 
-          array (
-            0 => 'Moisture meters',
-            1 => 'Maps how far water has spread in flooring and drywall',
-          ),
-          3 => 
-          array (
-            0 => 'Acoustic listening',
-            1 => 'Picks up the sound of water escaping a pressurized pipe',
-          ),
-          4 => 
-          array (
-            0 => 'Pressure testing',
-            1 => 'Isolates hot and cold lines to find which one leaks',
-          ),
-        ),
-      ),
-      13 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Once the leak is located, a plumber repairs the under-slab pipe, either by spot repair, rerouting the line through walls or ceilings, or repiping. Our crew handles the water damage around it: drying the slab, removing wet flooring and restoring walls and floors.',
-        'links' => 
-        array (
-        ),
-      ),
-      14 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Under-slab pipe repairs: spot repair vs. reroute',
-      ),
-      15 => 
-      array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Option',
-          1 => 'When it\'s used',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Spot repair',
-            1 => 'Single leak, pipe in good condition, easy access',
-          ),
-          1 => 
-          array (
-            0 => 'Reroute',
-            1 => 'Pipe is aging or hard to reach; new line runs through walls or attic',
-          ),
-          2 => 
-          array (
-            0 => 'Repipe',
-            1 => 'Multiple leaks or old pipe material throughout the house',
-          ),
-        ),
-      ),
-      16 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Whichever repair is used for the under-slab pipe, the floors above still need drying, since concrete holds moisture for days.',
-        'links' => 
-        array (
-        ),
-      ),
-      17 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Hidden water leak inside walls and cabinets',
-      ),
-      18 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Not every hidden water leak in Acworth is under the slab. Others include:',
-        'links' => 
-        array (
-        ),
-      ),
-      19 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Shower valves and drains inside walls',
+            'text' => 'Meter test: confirms water is being lost somewhere',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Thermal imaging: shows hot water leaks and wet patches on floors and walls',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Moisture meters: map how far the water has spread into flooring and drywall',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Acoustic listening: picks up the hiss of water leaving a pressurized pipe',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Pressure testing: checks the hot and cold lines one at a time',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      10 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Our part is the moisture: thermal imaging and meters show where the floor and walls are wet, so only the right spot gets opened. The plumber\'s part is the pipe.',
+        'links' => 
+        array (
+        ),
+      ),
+      11 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Fixing the pipe under the slab',
+      ),
+      12 => 
+      array (
+        'kind' => 'para',
+        'text' => 'A plumber usually picks one of three repairs:',
+        'links' => 
+        array (
+        ),
+      ),
+      13 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Spot repair: one leak in pipe that\'s otherwise in good shape',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Reroute: a new line run through the walls or attic, leaving the old one under the slab',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Repipe: when there are several leaks or the old pipe is failing everywhere',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      14 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Whichever one is used, the floor above still has to be dried, because concrete holds water for days.',
+        'links' => 
+        array (
+        ),
+      ),
+      15 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Hidden leaks inside walls and cabinets',
+      ),
+      16 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Not every hidden leak is under the slab. Others we see in Acworth homes:',
+        'links' => 
+        array (
+        ),
+      ),
+      17 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Shower valves and drains inside the wall',
             'links' => 
             array (
             ),
@@ -9747,161 +9701,135 @@ $FULL_PAGES = array (
           ),
           3 => 
           array (
-            'text' => 'Ice maker lines behind the refrigerator',
+            'text' => 'Ice maker lines behind the fridge',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Leaking outdoor hose bibs that run back into the wall',
+            'text' => 'Outdoor hose bibs leaking back into the wall',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Yard service lines between the meter and the house',
+            'text' => 'The yard line between the meter and the house',
             'links' => 
             array (
-            ),
-          ),
-          6 => 
-          array (
-            'text' => 'These leaks often show as bubbling paint, swollen baseboards or a musty smell. See mold inspection in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'mold inspection in Acworth',
-                'href' => '/mold-inspection-acworth-ga',
-                'pos' => 83,
-                'status' => 'kept',
-                'truncated' => false,
-              ),
             ),
           ),
         ),
       ),
-      20 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Cobb County leak credit after a hidden leak',
-      ),
-      21 => 
+      18 => 
       array (
         'kind' => 'para',
-        'text' => 'If a hidden leak drove up your bill, Cobb County Water System offers a partial leak credit once in a rolling 12-month period, covering no more than two affected billing months. You\'ll need a repair receipt or proof of the repair, and you keep paying the bill while the credit is processed. Leaks that let water escape without entering the sewer may qualify for a partial wastewater credit. See Cobb County water leak credit guide',
+        'text' => 'They often show as bubbling paint, swollen baseboards or a musty smell. See mold inspection in Acworth.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'Cobb County water leak credit',
-            'href' => '/resources/cobb-county-water-leak-credit',
-            'pos' => 394,
-            'status' => 'kept',
-            'truncated' => true,
+            'anchor' => 'mold inspection in Acworth',
+            'href' => '/mold-inspection-acworth-ga',
+            'pos' => 76,
           ),
         ),
       ),
-      22 => 
+      19 => 
       array (
         'kind' => 'h2',
-        'text' => 'Drying after a slab leak',
+        'text' => 'Drying a slab after the leak is fixed',
       ),
-      23 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Concrete holds water a long time. After the pipe is repaired:',
-        'links' => 
-        array (
-        ),
-      ),
-      24 => 
+      20 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Wet carpet, pad and sometimes LVP or laminate are lifted or removed',
+            'text' => 'Carpet and pad, and sometimes LVP or laminate, are lifted or removed.',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Drywall at the base of walls is checked and removed if needed',
+            'text' => 'Drywall at the bottom of the walls is checked and cut out if it\'s wet.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Dehumidifiers and air movers dry the slab and walls',
+            'text' => 'Dehumidifiers and air movers dry the slab and walls.',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Readings are taken until the slab reaches normal levels',
+            'text' => 'We take readings until the slab is back to normal.',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Slabs can take a week or more to dry, so flooring shouldn\'t be reinstalled too soon. See hardwood floor water damage in Acworth',
+            'text' => 'New flooring goes down only after that, because flooring laid on a wet slab fails.',
             'links' => 
             array (
-              0 => 
-              array (
-                'anchor' => 'hardwood floor water damage in',
-                'href' => '/hardwood-floor-water-damage-acworth-ga',
-                'pos' => 89,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
             ),
           ),
         ),
       ),
-      25 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How much does slab leak water damage cost in Acworth?',
-      ),
-      26 => 
+      21 => 
       array (
         'kind' => 'para',
-        'text' => 'The cost has two parts: the plumbing repair and the water damage cleanup. Water damage cleanup after a slab leak often stays within the typical $1,400 to $3,800 range unless flooring across several rooms must be replaced. Rerouting or repiping is a separate plumbing cost.',
+        'text' => 'A slab can take a week or more to dry.',
         'links' => 
         array (
         ),
       ),
-      27 => 
+      22 => 
       array (
         'kind' => 'h2',
-        'text' => 'Is a slab leak covered by insurance?',
+        'text' => 'Cobb County leak credit',
       ),
-      28 => 
+      23 => 
       array (
         'kind' => 'para',
-        'text' => 'Many Georgia homeowners policies cover the sudden water damage from a slab leak and sometimes the cost of accessing the pipe, but not the pipe repair itself. Long-term leaks may be treated as gradual damage. See water damage insurance claim help in Acworth',
+        'text' => 'If a hidden leak ran up your water bill, Cobb County Water System may give a partial credit once in any 12-month period. You\'ll need proof the leak was repaired, and the credit is for water that leaked out and didn\'t go to the sewer. Keep paying the bill while it\'s reviewed. See the Cobb County water leak credit guide.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'water damage insurance claim help',
-            'href' => '/water-damage-insurance-claim-acworth-ga',
-            'pos' => 212,
-            'status' => 'kept',
-            'truncated' => true,
+            'anchor' => 'Cobb County water leak credit guide',
+            'href' => '/resources/cobb-county-water-leak-credit',
+            'pos' => 284,
           ),
         ),
       ),
-      29 => 
+      24 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Is a slab leak covered by insurance?',
+      ),
+      25 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Many Georgia homeowners policies cover the sudden water damage from a slab leak, and sometimes the cost of getting to the pipe, but not the pipe repair. A leak that went on for a long time may be treated as gradual damage. See water damage insurance claim help in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'water damage insurance claim help in Acworth',
+            'href' => '/water-damage-insurance-claim-acworth-ga',
+            'pos' => 227,
+          ),
+        ),
+      ),
+      26 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Slab Leak FAQs',
@@ -9917,16 +9845,16 @@ $FULL_PAGES = array (
           ),
           1 => 
           array (
-            'q' => 'Will Cobb County credit my bill for a leak?',
-            'a' => 'Possibly. Cobb offers a partial leak credit once per rolling 12 months with a repair receipt, covering up to two billing months.',
+            'q' => 'Do you do leak detection in Acworth?',
+            'a' => 'We find where the water has spread with thermal imaging and moisture meters. A plumber pinpoints and repairs the pipe.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'q' => 'Can a slab leak damage my foundation?',
-            'a' => 'Water under a slab over time can wash out soil beneath it, so leaks should be repaired quickly.',
+            'q' => 'Will Cobb County credit my bill for a leak?',
+            'a' => 'Possibly. Cobb offers a partial credit once in any 12-month period, with proof of the repair.',
             'links' => 
             array (
             ),
@@ -9934,30 +9862,30 @@ $FULL_PAGES = array (
           3 => 
           array (
             'q' => 'How long does a slab take to dry?',
-            'a' => 'Usually a week or more, depending on how long water leaked and how thick the slab is.',
+            'a' => 'Usually a week or more, depending on how long it leaked and how thick the slab is.',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'q' => 'Do you repair the pipe?',
-            'a' => 'A plumber repairs the pipe. Our crew handles drying and restoring floors and walls.',
+            'q' => 'Can a slab leak damage my foundation?',
+            'a' => 'Over time, water under a slab can wash out the soil beneath it, so get the leak repaired quickly.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      30 => 
+      27 => 
       array (
         'kind' => 'h2',
-        'text' => 'High water bill or warm floor in your Acworth home?',
+        'text' => 'Bill up, or a warm spot on the floor?',
       ),
-      31 => 
+      28 => 
       array (
         'kind' => 'para',
-        'text' => 'Don\'t let a hidden leak keep spreading. Our slab leak water damage crew in Acworth, GA traces moisture, dries slabs and restores floors and walls across 30101 and 30102. Call (470) 672-2095 to get started.',
+        'text' => 'Check the meter with everything off. If it\'s still moving, get a plumber for the pipe and call (470) 672-2095 for the floors and walls. We trace and dry slab leak damage across Acworth 30101 and 30102.',
         'links' => 
         array (
         ),
@@ -9975,16 +9903,16 @@ $FULL_PAGES = array (
       ),
       1 => 
       array (
-        'q' => 'Will Cobb County credit my bill for a leak?',
-        'a' => 'Possibly. Cobb offers a partial leak credit once per rolling 12 months with a repair receipt, covering up to two billing months.',
+        'q' => 'Do you do leak detection in Acworth?',
+        'a' => 'We find where the water has spread with thermal imaging and moisture meters. A plumber pinpoints and repairs the pipe.',
         'links' => 
         array (
         ),
       ),
       2 => 
       array (
-        'q' => 'Can a slab leak damage my foundation?',
-        'a' => 'Water under a slab over time can wash out soil beneath it, so leaks should be repaired quickly.',
+        'q' => 'Will Cobb County credit my bill for a leak?',
+        'a' => 'Possibly. Cobb offers a partial credit once in any 12-month period, with proof of the repair.',
         'links' => 
         array (
         ),
@@ -9992,21 +9920,28 @@ $FULL_PAGES = array (
       3 => 
       array (
         'q' => 'How long does a slab take to dry?',
-        'a' => 'Usually a week or more, depending on how long water leaked and how thick the slab is.',
+        'a' => 'Usually a week or more, depending on how long it leaked and how thick the slab is.',
         'links' => 
         array (
         ),
       ),
       4 => 
       array (
-        'q' => 'Do you repair the pipe?',
-        'a' => 'A plumber repairs the pipe. Our crew handles drying and restoring floors and walls.',
+        'q' => 'Can a slab leak damage my foundation?',
+        'a' => 'Over time, water under a slab can wash out the soil beneath it, so get the leak repaired quickly.',
         'links' => 
         array (
         ),
       ),
     ),
     'nav' => 'Slab Leak & Hidden Leak',
+    'trust' => 
+    array (
+      0 => 'Thermal imaging across the floor',
+      1 => 'Slab moisture readings',
+      2 => 'Flooring lifted and dried',
+      3 => 'Records for your claim',
+    ),
   ),
   '/carpet-water-damage-acworth-ga' => 
   array (
