@@ -175,8 +175,11 @@ function hero_buttons($formTarget = '#request-service', $label = 'Request Emerge
 
 function call_strip() {
     global $SITE;
+    // CONTENT UPDATE 2026-12-13 (§1 Change 15, sitewide): the strip line
+    // is the doc's exact footer line on every page; the unverifiable
+    // "crew is dispatched immediately" claim is gone sitewide.
     return '<section class="call-strip"><div class="container">' .
-        '<p>Call ' . esc($SITE['phone']) . ' now for water damage in Acworth, GA 30101 and 30102. A crew is dispatched immediately.</p>' .
+        '<p>24/7 water damage help in Acworth, GA 30101 and 30102: ' . esc($SITE['phone']) . '</p>' .
         '<a class="btn btn-navy" href="' . esc($SITE['phone_href']) . '">' . esc($SITE['phone']) . '</a>' .
         '</div></section>';
 }
@@ -525,6 +528,13 @@ function render_page($slug, $page) {
     <?= hero_buttons($formTarget, $btn2) ?>
   </div>
 </section>
+<?php endif; ?>
+<?php if (!empty($page['trust'])): ?>
+<section class="trust-band"><div class="container"><ul>
+  <?php foreach ($page['trust'] as $t): ?>
+  <li><span class="check" aria-hidden="true">&#10003;</span><?= esc($t) ?></li>
+  <?php endforeach; ?>
+</ul></div></section>
 <?php endif; ?>
 <section class="section section-doc"><div class="container content-block">
   <?= crumbs_html($crumbs) ?>

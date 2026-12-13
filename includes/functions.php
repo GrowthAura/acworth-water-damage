@@ -532,7 +532,8 @@ function ld_local_business($hasOfferCatalog = null) {
         '@type' => 'LocalBusiness',
         '@id' => site_url('/') . '#business',
         'name' => $SITE['brand'],
-        'description' => '24/7 emergency water damage restoration in Acworth, GA 30101 and 30102. Crew dispatched immediately.',
+        // CONTENT UPDATE 2026-12-13 (sitewide): exact doc description.
+        'description' => '24/7 water damage restoration in Acworth, GA 30101 and 30102: water removal, structural drying and repairs.',
         'telephone' => '+1-470-672-2095',
         'url' => site_url('/'),
         'address' => [

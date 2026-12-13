@@ -32,7 +32,7 @@ $map_src = 'https://www.google.com/maps?q=' . rawurlencode($SITE['map_query']) .
   <div class="container footer-cols">
     <div class="footer-col">
       <p class="footer-h"><?= esc($SITE['brand']) ?></p>
-      <p>24/7 emergency water damage restoration in Acworth, GA 30101 and 30102. Crew dispatched immediately.</p>
+      <p>24/7 emergency water damage restoration in Acworth, GA 30101 and 30102.</p>
       <p><a href="<?= esc($SITE['phone_href']) ?>"><?= esc($SITE['phone']) ?></a><br>
       Acworth, GA 30101 &amp; 30102<br>
       <span class="footer-hours">Open 24 hours, 7 days a week</span></p>
