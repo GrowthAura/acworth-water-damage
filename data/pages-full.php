@@ -8769,13 +8769,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'service',
     'tab' => 19,
-    'meta_title' => 'AC Leak Water Damage Acworth GA | Attic Overflow Cleanup',
-    'meta_description' => 'AC leaking through your Acworth ceiling in 30101 or 30102? Attic overflow cleanup & drying, 24/7. Call (470) 672-2095.',
+    'meta_title' => 'AC Leak Water Damage Acworth GA | Ceiling & Attic Drying',
+    'meta_description' => 'AC dripping through the ceiling in Acworth, GA? Attic insulation removal, ceiling drying and drywall repair after condensate overflows. Call (470) 672-2095.',
     'eyebrow' => 'AC LEAK WATER DAMAGE • ACWORTH, GEORGIA',
-    'h1' => '24/7 AC Leak Water Damage Cleanup in Acworth, GA',
+    'h1' => 'AC Leak Water Damage Cleanup in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'In a Georgia summer, your air conditioner pulls gallons of water out of the air every day. When that water can\'t drain, it ends up in your attic insulation and ceiling drywall. Our crew dries the attic, removes soaked insulation, repairs stained or sagging ceilings and helps prevent the mold that follows, for homes across Acworth 30101 and 30102. Call now and a crew is dispatched immediately.',
+      'text' => 'On a humid Georgia day your air conditioner pulls gallons of water out of the air. When that water can\'t drain, it lands in the attic insulation and then the ceiling drywall. Our crew dries the attic, pulls out soaked insulation and repairs stained or sagging ceilings for homes across Acworth 30101 and 30102. Turn the AC off at the thermostat and call (470) 672-2095.',
       'links' => 
       array (
       ),
@@ -8790,12 +8790,12 @@ $FULL_PAGES = array (
       0 => 
       array (
         'kind' => 'h2',
-        'text' => 'Why does an Acworth AC unit leak water through the ceiling in summer?',
+        'text' => 'Why is my AC leaking water through the ceiling?',
       ),
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'Attic air handlers produce gallons of condensate daily in humid Georgia summers; a clogged drain line or rusted pan overflows straight onto the ceiling.',
+        'text' => 'The drain line from the attic air handler is clogged, or the pan under it is full or rusted through, so the water spills onto the ceiling below.',
         'links' => 
         array (
         ),
@@ -8803,85 +8803,100 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'Most two-story Acworth homes have the air handler, the indoor part of the AC, in the attic. As warm, humid air passes over the cold coil, water condenses and drips into a pan, then drains out through a condensate line. Acworth\'s long, humid cooling season means that system runs hard for months. When algae or debris clogs the line, or the pan rusts through, water has one place to go: down.',
+        'text' => 'Most two-story Acworth homes have the air handler, the indoor part of the AC, in the attic. Warm, damp air passes over a cold coil, water forms on it, drips into a pan and leaves through a PVC drain line. Acworth\'s long cooling season keeps that system running for months. When algae or dust plugs the line, or the pan rusts out, the water has only one way to go: down.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'kind' => 'h3',
-        'text' => 'AC Leak Quick Answers',
+        'kind' => 'para',
+        'text' => 'Ceiling soft or bulging? See ceiling water damage repair in Acworth. Water on the floor too? See emergency water extraction in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'ceiling water damage repair in Acworth',
+            'href' => '/ceiling-water-damage-repair-acworth-ga',
+            'pos' => 29,
+          ),
+          1 => 
+          array (
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 97,
+          ),
+        ),
       ),
       4 => 
       array (
-        'kind' => 'defs',
+        'kind' => 'h2',
+        'text' => 'What should you do when the AC drips from the ceiling?',
+      ),
+      5 => 
+      array (
+        'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'label' => 'Main cause',
-            'text' => 'a clogged condensate line or overflowing drain pan in the attic',
+            'text' => 'Turn the AC off at the thermostat so it stops making water',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'label' => 'When it happens',
-            'text' => 'most often in summer when the AC runs constantly',
+            'text' => 'Put a bucket under the drip and move furniture and electronics',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'label' => 'First sign',
-            'text' => 'a brown stain or drip on the ceiling near the air handler or a hallway',
+            'text' => 'Switch off the breaker for ceiling lights or fans in the wet spot',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'label' => 'First step',
-            'text' => 'turn the AC off at the thermostat to stop condensate production',
+            'text' => 'Keep people out from under a sagging ceiling and don\'t poke it',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'label' => 'What gets damaged',
-            'text' => 'attic insulation, ceiling drywall, sometimes walls and floors below',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'label' => 'Mold risk',
-            'text' => 'high, because attics are warm and the water keeps coming daily',
+            'text' => 'Call an HVAC tech to clear the line, and call us for the water damage',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      5 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Clogged condensate line: the number one cause',
-      ),
       6 => 
       array (
         'kind' => 'para',
-        'text' => 'A clogged condensate line is behind most AC leaks. Over time, algae, mold, dust and debris build up inside the PVC drain line until water backs up into the pan. Signs of a clogged condensate line:',
+        'text' => 'A drip on the ceiling usually means the insulation above it is already wet, so the attic gets checked too, not only the ceiling.',
         'links' => 
         array (
         ),
       ),
       7 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'How does a clogged condensate line cause a leak?',
+      ),
+      8 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Algae, dust and debris build up inside the drain line until water backs up into the pan. Signs the line is clogged:',
+        'links' => 
+        array (
+        ),
+      ),
+      9 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -8895,101 +8910,54 @@ $FULL_PAGES = array (
           ),
           1 => 
           array (
-            'text' => 'A full or overflowing secondary pan',
+            'text' => 'A full or overflowing pan under the unit',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'The AC shutting off on its own (if a float switch is installed)',
+            'text' => 'The AC shutting off by itself (if it has a float switch)',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'A musty smell near vents',
+            'text' => 'A musty smell from the vents',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Water dripping from the outside drain pipe slowing or stopping',
+            'text' => 'Little or no water coming out of the drain pipe outside on a hot day',
             'links' => 
             array (
             ),
           ),
         ),
-      ),
-      8 => 
-      array (
-        'kind' => 'para',
-        'text' => 'HVAC technicians clear the line, often with a wet vac at the outside end or a cleaning flush. A float switch shuts the system down before the pan overflows.',
-        'links' => 
-        array (
-        ),
-      ),
-      9 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Drain pan overflow in the attic',
       ),
       10 => 
       array (
-        'kind' => 'bullets',
-        'items' => 
+        'kind' => 'para',
+        'text' => 'An HVAC tech clears the line, usually with a wet vac at the outside end or a flush. A float switch shuts the AC off before the pan spills.',
+        'links' => 
         array (
-          0 => 
-          array (
-            'text' => 'Attic air handlers usually have two pans: a primary pan built into the unit and a secondary pan underneath. A drain pan overflow happens when:',
-            'links' => 
-            array (
-            ),
-          ),
-          1 => 
-          array (
-            'text' => 'The primary line clogs and the secondary pan fills',
-            'links' => 
-            array (
-            ),
-          ),
-          2 => 
-          array (
-            'text' => 'The secondary pan is rusted, cracked or has no drain line',
-            'links' => 
-            array (
-            ),
-          ),
-          3 => 
-          array (
-            'text' => 'The unit isn\'t level, so water spills over one edge',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'text' => 'The float switch is missing or failed',
-            'links' => 
-            array (
-            ),
-          ),
         ),
       ),
       11 => 
       array (
-        'kind' => 'para',
-        'text' => 'Old galvanized pans in 1990s Acworth homes often rust through. A drain pan overflow can soak insulation for days before the stain shows on the ceiling.',
-        'links' => 
-        array (
-        ),
+        'kind' => 'h2',
+        'text' => 'Why does the drain pan overflow?',
       ),
       12 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Ceiling drip from AC: what to do',
+        'kind' => 'para',
+        'text' => 'Attic units usually have two pans: one built into the unit and a second one underneath. The second pan overflows when:',
+        'links' => 
+        array (
+        ),
       ),
       13 => 
       array (
@@ -8998,42 +8966,28 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'text' => 'Turn the AC off at the thermostat to stop making condensate.',
+            'text' => 'The main drain line clogs and the second pan fills up',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Put a bucket under the drip and move furniture and electronics.',
+            'text' => 'The pan is rusted, cracked or has no drain line',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Turn off power to any ceiling lights or fans in the wet area.',
+            'text' => 'The unit isn\'t level, so water spills over one side',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Don\'t poke a sagging ceiling; move people out from under it.',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'text' => 'Call an HVAC tech to clear the line, and call for water damage cleanup.',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'text' => 'A ceiling drip from AC usually means the attic insulation above is already soaked, so the attic needs to be checked, not just the ceiling.',
+            'text' => 'The float switch is missing or broken',
             'links' => 
             array (
             ),
@@ -9042,52 +8996,50 @@ $FULL_PAGES = array (
       ),
       14 => 
       array (
-        'kind' => 'h2',
-        'text' => 'HVAC water leak in Acworth: where water ends up',
+        'kind' => 'para',
+        'text' => 'Older metal pans in 1990s homes often rust through, and insulation can stay wet for days before the stain shows.',
+        'links' => 
+        array (
+        ),
       ),
       15 => 
       array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Location of the unit',
-          1 => 'Where the water damage shows',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Attic air handler',
-            1 => 'Ceiling drywall, insulation, walls below',
-          ),
-          1 => 
-          array (
-            0 => 'Closet air handler (upstairs)',
-            1 => 'Floor, ceiling of the room below',
-          ),
-          2 => 
-          array (
-            0 => 'Basement or crawl space unit',
-            1 => 'Basement floor, crawl space soil, subfloor',
-          ),
-          3 => 
-          array (
-            0 => 'Garage unit',
-            1 => 'Garage floor, shared walls',
-          ),
-          4 => 
-          array (
-            0 => 'Ductwork condensation',
-            1 => 'Spots on ceilings near vents',
-          ),
-        ),
+        'kind' => 'h2',
+        'text' => 'Where does the water go if the AC isn\'t in the attic?',
       ),
       16 => 
       array (
-        'kind' => 'para',
-        'text' => 'An HVAC water leak in Acworth can also come from sweating ducts in humid attics when insulation around them is missing or torn.',
-        'links' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
+          0 => 
+          array (
+            'text' => 'Upstairs closet unit: the floor, then the ceiling of the room below',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Basement or crawl space unit: the basement floor, crawl space soil or subfloor',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Garage unit: the garage floor and the shared wall into the house',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Sweating ducts: spots on ceilings near the vents, often where duct insulation is torn or missing',
+            'links' => 
+            array (
+            ),
+          ),
         ),
       ),
       17 => 
@@ -9097,61 +9049,45 @@ $FULL_PAGES = array (
       ),
       18 => 
       array (
-        'kind' => 'defs',
-        'items' => 
-        array (
-          0 => 
-          array (
-            'label' => 'Dispatch',
-            'text' => 'a crew is dispatched immediately.',
-            'links' => 
-            array (
-            ),
-          ),
-          1 => 
-          array (
-            'label' => 'Attic inspection',
-            'text' => 'finding the leak, wet insulation and how far water spread.',
-            'links' => 
-            array (
-            ),
-          ),
-        ),
-      ),
-      19 => 
-      array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Remove wet insulation that can\'t be dried.',
+            'text' => 'Check the attic: find the leak, the wet insulation and how far water spread.',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Release trapped water from sagging ceiling drywall.',
+            'text' => 'Pull wet insulation: insulation that can\'t be dried comes out.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Dry the attic and ceiling cavity with air movers and dehumidifiers.',
+            'text' => 'Release trapped water: a bulging ceiling is drained on purpose.',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Antimicrobial treatment on wet framing and decking.',
+            'text' => 'Dry: air movers and dehumidifiers dry the attic and ceiling cavity.',
             'links' => 
             array (
             ),
           ),
           4 => 
+          array (
+            'text' => 'Treat: wet framing and roof decking get an antimicrobial treatment.',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
           array (
             'text' => 'Repair: new insulation, ceiling drywall, texture and paint.',
             'links' => 
@@ -9160,132 +9096,154 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      20 => 
+      19 => 
       array (
         'kind' => 'para',
-        'text' => 'Attic air handler leaks in Acworth are repaired by an HVAC tech; our crew handles the water damage around them. See ceiling water damage repair in Acworth',
+        'text' => 'The AC itself is fixed by an HVAC tech. Our crew handles the water damage around it.',
         'links' => 
         array (
-          0 => 
-          array (
-            'anchor' => 'ceiling water damage repair in',
-            'href' => '/ceiling-water-damage-repair-acworth-ga',
-            'pos' => 116,
-            'status' => 'kept',
-            'truncated' => true,
-          ),
         ),
+      ),
+      20 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Can an AC leak lead to mold?',
       ),
       21 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Mold risk from AC leaks',
-      ),
-      22 => 
-      array (
         'kind' => 'para',
-        'text' => 'AC leaks are a mold magnet: the attic is warm, the insulation holds water and condensate keeps coming every day the AC runs. Mold can grow on ceiling drywall, roof decking and framing near the air handler. A musty smell from vents is a warning sign. See mold remediation in Acworth',
+        'text' => 'Yes. A warm attic, wet insulation and new water every day the AC runs give mold what it needs. A musty smell from the vents is a warning. See mold remediation in Acworth.',
         'links' => 
         array (
           0 => 
           array (
             'anchor' => 'mold remediation in Acworth',
             'href' => '/mold-remediation-acworth-ga',
-            'pos' => 254,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 142,
           ),
         ),
       ),
-      23 => 
+      22 => 
       array (
         'kind' => 'h2',
-        'text' => 'How to prevent AC leaks',
+        'text' => 'How do you stop the AC from leaking again?',
       ),
-      24 => 
+      23 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Have the AC serviced each spring before cooling season',
+            'text' => 'Have the AC serviced each spring before the heat',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Flush the condensate line a few times a year',
+            'text' => 'Flush the drain line a few times a year',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Install a float switch to shut the AC off if the pan fills',
+            'text' => 'Add a float switch that shuts the AC off if the pan fills',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Replace rusted secondary pans and make sure they drain',
+            'text' => 'Replace rusted pans and make sure the second pan drains',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Change air filters regularly to keep the coil clean',
+            'text' => 'Change air filters on schedule to keep the coil clean',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Check the outside condensate drain is flowing on hot days',
+            'text' => 'Check that water drips from the outside drain on hot days',
             'links' => 
             array (
             ),
           ),
         ),
       ),
+      24 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Does insurance cover AC leak water damage?',
+      ),
       25 => 
       array (
-        'kind' => 'h2',
-        'text' => 'How much does AC leak water damage cost in Acworth?',
-      ),
-      26 => 
-      array (
         'kind' => 'para',
-        'text' => 'A small stain caught early may only need attic drying and a little ceiling repair. A leak that soaked insulation across a large area and brought down ceiling drywall costs more, often within the typical $1,400 to $3,800 range for mitigation and repairs. Mold treatment adds to it.',
-        'links' => 
-        array (
-        ),
-      ),
-      27 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Is AC leak damage covered by insurance?',
-      ),
-      28 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Sudden water damage from an AC overflow may be covered, but many policies exclude damage from lack of maintenance or long-term leaks. The AC repair itself is usually not covered. See water damage insurance claim help in Acworth',
+        'text' => 'Sudden water damage from an overflow may be covered, but many policies leave out damage from poor maintenance or a long-running leak. The AC repair is usually not covered. See water damage insurance claim help in Acworth.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'water damage insurance claim help',
+            'anchor' => 'water damage insurance claim help in Acworth',
             'href' => '/water-damage-insurance-claim-acworth-ga',
-            'pos' => 183,
-            'status' => 'kept',
-            'truncated' => true,
+            'pos' => 176,
           ),
         ),
       ),
-      29 => 
+      26 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'What makes an AC leak job bigger or smaller?',
+      ),
+      27 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'How long water kept dripping before anyone noticed',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'How much attic insulation got soaked',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Whether the ceiling drywall sagged or came down',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Walls or floors below that took water',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Whether mold started on the framing',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      28 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'AC Leak FAQs',
@@ -9293,55 +9251,55 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'q' => 'How do I unclog an AC drain line?',
-            'a' => 'An HVAC tech usually clears it with a wet vac at the outdoor end or a flush. Some homeowners pour distilled vinegar into the cleanout to prevent buildup.',
+            'q' => 'Should I turn off my AC if it\'s leaking?',
+            'a' => 'Yes. Turning it off at the thermostat stops new water from forming until the drain line is cleared.',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'q' => 'Should I turn off my AC if it\'s leaking?',
-            'a' => 'Yes. Turning it off stops new condensate until the line is cleared.',
+            'q' => 'Why does my AC leak only in summer?',
+            'a' => 'That\'s when it pulls the most water out of the air. Higher humidity means more water in the pan and the drain line.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'q' => 'Why does my AC leak only in summer?',
-            'a' => 'That\'s when it produces the most condensate. High humidity means more water.',
+            'q' => 'Will wet attic insulation dry out?',
+            'a' => 'Thin damp spots sometimes do, but soaked insulation is usually replaced because it stops insulating and holds water against the ceiling.',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'q' => 'Will wet attic insulation dry out?',
-            'a' => 'Thin wet spots might, but soaked insulation is usually replaced because it loses its value and holds moisture.',
+            'q' => 'Who unclogs the AC drain line?',
+            'a' => 'An HVAC tech clears the line, usually with a wet vac at the outside end or a flush. Our crew handles the wet attic and ceiling.',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'q' => 'Can an AC leak cause mold?',
-            'a' => 'Yes, especially in warm attics. Drying within 24 to 48 hours is the best prevention.',
+            'q' => 'How long does an attic and ceiling take to dry after an AC leak?',
+            'a' => 'Usually 2 to 4 days once wet insulation is out and drying equipment is running. Soaked framing can take longer.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      30 => 
+      29 => 
       array (
         'kind' => 'h2',
-        'text' => 'AC leaking through your Acworth ceiling right now?',
+        'text' => 'AC dripping through your Acworth ceiling?',
       ),
-      31 => 
+      30 => 
       array (
         'kind' => 'para',
-        'text' => 'Turn the AC off and call. Our AC leak water damage crew in Acworth, GA is ready 24/7 for attic overflows, clogged condensate lines and ceiling damage across 30101 and 30102. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'The water keeps coming as long as the AC runs. Our crew dries attics, replaces wet insulation and repairs ceilings after condensate overflows across Acworth 30101 and 30102. Turn the AC off at the thermostat and call (470) 672-2095.',
         'links' => 
         array (
         ),
@@ -9351,44 +9309,51 @@ $FULL_PAGES = array (
     array (
       0 => 
       array (
-        'q' => 'How do I unclog an AC drain line?',
-        'a' => 'An HVAC tech usually clears it with a wet vac at the outdoor end or a flush. Some homeowners pour distilled vinegar into the cleanout to prevent buildup.',
+        'q' => 'Should I turn off my AC if it\'s leaking?',
+        'a' => 'Yes. Turning it off at the thermostat stops new water from forming until the drain line is cleared.',
         'links' => 
         array (
         ),
       ),
       1 => 
       array (
-        'q' => 'Should I turn off my AC if it\'s leaking?',
-        'a' => 'Yes. Turning it off stops new condensate until the line is cleared.',
+        'q' => 'Why does my AC leak only in summer?',
+        'a' => 'That\'s when it pulls the most water out of the air. Higher humidity means more water in the pan and the drain line.',
         'links' => 
         array (
         ),
       ),
       2 => 
       array (
-        'q' => 'Why does my AC leak only in summer?',
-        'a' => 'That\'s when it produces the most condensate. High humidity means more water.',
+        'q' => 'Will wet attic insulation dry out?',
+        'a' => 'Thin damp spots sometimes do, but soaked insulation is usually replaced because it stops insulating and holds water against the ceiling.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'q' => 'Will wet attic insulation dry out?',
-        'a' => 'Thin wet spots might, but soaked insulation is usually replaced because it loses its value and holds moisture.',
+        'q' => 'Who unclogs the AC drain line?',
+        'a' => 'An HVAC tech clears the line, usually with a wet vac at the outside end or a flush. Our crew handles the wet attic and ceiling.',
         'links' => 
         array (
         ),
       ),
       4 => 
       array (
-        'q' => 'Can an AC leak cause mold?',
-        'a' => 'Yes, especially in warm attics. Drying within 24 to 48 hours is the best prevention.',
+        'q' => 'How long does an attic and ceiling take to dry after an AC leak?',
+        'a' => 'Usually 2 to 4 days once wet insulation is out and drying equipment is running. Soaked framing can take longer.',
         'links' => 
         array (
         ),
       ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Attic insulation swapped',
+      1 => 'Ceiling cavity drying',
+      2 => 'Drywall and texture repair',
+      3 => 'Available around the clock',
     ),
   ),
   '/slab-leak-water-damage-acworth-ga' => 
