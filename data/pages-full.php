@@ -7108,13 +7108,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'service',
     'tab' => 15,
-    'meta_title' => 'Hardwood Floor Water Damage Acworth GA | Fast Drying',
-    'meta_description' => 'Wet or cupping hardwood in Acworth, GA 30101 & 30102? Floor drying & water removal, 24/7. Call (470) 672-2095 now.',
+    'meta_title' => 'Hardwood Floor Water Damage Acworth GA | Cupping & Drying',
+    'meta_description' => 'Wet, cupping or buckled hardwood in Acworth, GA? Floor drying mats, subfloor drying and LVP lift-and-dry for 30101 & 30102 homes. Call (470) 672-2095.',
     'eyebrow' => 'HARDWOOD FLOOR WATER DAMAGE • ACWORTH, GEORGIA',
-    'h1' => 'Rapid Hardwood Floor Water Damage Restoration in Acworth, GA',
+    'h1' => 'Hardwood Floor Water Damage Restoration in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'Hardwood reacts to water fast: boards swell, edges rise and finishes cloud within hours. Our crew removes water, sets specialty floor drying mats and dehumidification, and tracks moisture in the boards and subfloor for homes across Acworth 30101 and 30102, with the goal of saving the floor you already have. LVP, laminate and engineered floors are handled too. Call now and a crew is dispatched immediately.',
+      'text' => 'Hardwood reacts to water within hours: boards swell, edges rise and the finish turns cloudy. Our crew gets the water off, seals drying mats to the floor, runs dehumidifiers and tracks moisture in the boards and subfloor for homes across Acworth 30101 and 30102, aiming to save the floor you already have. Engineered wood, LVP and laminate are covered too. Call (470) 672-2095 while the boards can still be saved.',
       'links' => 
       array (
       ),
@@ -7129,12 +7129,12 @@ $FULL_PAGES = array (
       0 => 
       array (
         'kind' => 'h2',
-        'text' => 'Can water-damaged hardwood floors in an Acworth home be saved?',
+        'text' => 'Can water-damaged hardwood be saved?',
       ),
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'Often, if drying starts fast. Floor drying mats pull moisture out of boards; cupped floors can flatten, while buckled or delaminated boards need replacing.',
+        'text' => 'Often, if drying starts within a day or two. Cupped boards can settle back close to flat, but buckled or peeling boards need replacing.',
         'links' => 
         array (
         ),
@@ -7142,123 +7142,103 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'The biggest factor is time. Solid hardwood that\'s dried within the first day or two often settles back close to flat once moisture levels return to normal. The longer water sits, the more boards swell, the more the finish fails and the higher the chance of mold in the subfloor. That\'s why hardwood floor water damage in Acworth is treated as an emergency, not something to wait out.',
+        'text' => 'Time decides most of it. Solid hardwood dried quickly often flattens again once its moisture level drops back to normal. The longer water sits, the more the boards swell, the more the finish fails, and the more likely mold starts in the subfloor. Treat wet hardwood as urgent, not something to wait out.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Cupping vs crowning vs buckling',
-      ),
-      4 => 
-      array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Condition',
-          1 => 'What it looks like',
-          2 => 'What it means',
-        ),
-        'rows' => 
+        'kind' => 'para',
+        'text' => 'Still water on the floor? See emergency water extraction in Acworth. Water coming up from under the house? See crawl space water removal in Acworth.',
+        'links' => 
         array (
           0 => 
           array (
-            0 => 'Cupping',
-            1 => 'Board edges higher than the center',
-            2 => 'Bottom of the board holds more moisture than the top',
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 30,
           ),
           1 => 
           array (
-            0 => 'Crowning',
-            1 => 'Center higher than the edges',
-            2 => 'Often from sanding a cupped floor before it dried',
-          ),
-          2 => 
-          array (
-            0 => 'Buckling',
-            1 => 'Boards lifting off the subfloor',
-            2 => 'Severe swelling; usually needs replacement',
-          ),
-          3 => 
-          array (
-            0 => 'Gapping',
-            1 => 'Spaces between boards',
-            2 => 'Boards shrinking as they dry, often after over-drying or seasonal changes',
-          ),
-          4 => 
-          array (
-            0 => 'Finish whitening',
-            1 => 'Cloudy or white haze',
-            2 => 'Moisture trapped in the finish',
+            'anchor' => 'crawl space water removal in Acworth',
+            'href' => '/crawl-space-water-removal-acworth-ga',
+            'pos' => 111,
           ),
         ),
+      ),
+      4 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Is my floor cupping, crowning or buckling?',
       ),
       5 => 
       array (
-        'kind' => 'para',
-        'text' => 'Understanding cupping vs crowning matters: if a cupped floor is sanded flat while it\'s still wet, it can crown as it dries. Floors should be dried and allowed to settle before any refinishing decision.',
-        'links' => 
-        array (
-        ),
-      ),
-      6 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How floor drying mats work',
-      ),
-      7 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Floor drying mats are flat panels sealed to the floor surface and connected to a vacuum system. They pull moist air out from between the boards and from the subfloor, while dehumidifiers dry the room air. This targeted method dries wood from the bottom up, where most of the water sits, instead of just drying the surface. Floor drying mats combined with dehumidification are the main tool for saving solid hardwood.',
-        'links' => 
-        array (
-        ),
-      ),
-      8 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How does wet hardwood floor drying in Acworth work?',
-      ),
-      9 => 
-      array (
-        'kind' => 'defs',
+        'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'label' => 'Dispatch and source control',
-            'text' => 'the leak is stopped and a crew is dispatched immediately.',
+            'text' => 'Cupping: board edges sit higher than the middle, because the underside holds more water than the top',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'label' => 'Extraction',
-            'text' => 'surface water is removed, including from between boards.',
+            'text' => 'Crowning: the middle sits higher than the edges, often from sanding a cupped floor before it dried',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'label' => 'Moisture readings',
-            'text' => 'pin meters measure moisture in the boards and subfloor; readings from dry areas set the target.',
+            'text' => 'Buckling: boards lift right off the subfloor; this usually means replacement',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'label' => 'Floor drying mats and dehumidifiers',
-            'text' => 'set up over wet areas.',
+            'text' => 'Gapping: spaces open between boards as they shrink, often after over-drying',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'White haze: moisture trapped in the finish',
             'links' => 
             array (
             ),
           ),
         ),
+      ),
+      6 => 
+      array (
+        'kind' => 'para',
+        'text' => 'A cupped floor sanded flat while still wet will crown as it dries. Dry it first, let it settle, then decide about sanding or refinishing.',
+        'links' => 
+        array (
+        ),
+      ),
+      7 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'How do floor drying mats save hardwood?',
+      ),
+      8 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Drying mats are flat panels sealed to the floor and hooked to a vacuum system. They pull damp air out from between the boards and from the subfloor, while dehumidifiers dry the room air. That dries the wood from the bottom up, where most of the water sits, instead of only the surface.',
+        'links' => 
+        array (
+        ),
+      ),
+      9 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'How does hardwood floor drying work?',
       ),
       10 => 
       array (
@@ -7267,21 +7247,49 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'text' => 'Baseboard removal where needed so moisture can escape at wall edges.',
+            'text' => 'Stop the leak: the source is shut off before drying starts.',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Daily monitoring: readings are tracked until boards return to normal levels.',
+            'text' => 'Extract: surface water and water between the boards comes out.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Settling period: dried floors are given time to settle before deciding on sanding, refinishing or replacement.',
+            'text' => 'Measure: pin meters read the boards and subfloor, and dry rooms set the target number.',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Set mats and dehumidifiers over the wet area.',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Pull baseboards where needed so moisture can escape at the walls.',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
+            'text' => 'Read daily: numbers are logged until boards reach normal levels.',
+            'links' => 
+            array (
+            ),
+          ),
+          6 => 
+          array (
+            'text' => 'Let it settle: dried floors get time before any sanding, refinishing or replacement decision.',
             'links' => 
             array (
             ),
@@ -7291,7 +7299,7 @@ $FULL_PAGES = array (
       11 => 
       array (
         'kind' => 'para',
-        'text' => 'Wet hardwood floor drying in Acworth usually takes several days to a week or more, depending on the wood species, thickness and how long water sat.',
+        'text' => 'Most hardwood takes several days to a week or more, depending on the wood, its thickness and how long the water sat.',
         'links' => 
         array (
         ),
@@ -7299,12 +7307,12 @@ $FULL_PAGES = array (
       12 => 
       array (
         'kind' => 'h2',
-        'text' => 'Buckled floor water damage in Acworth',
+        'text' => 'What if the boards have buckled?',
       ),
       13 => 
       array (
         'kind' => 'para',
-        'text' => 'When boards lift off the subfloor, swelling has gone beyond what drying alone can fix. Buckled floor water damage in Acworth usually means those boards need to come out. Sometimes only the buckled section is replaced and woven into the existing floor; other times a full room is replaced to keep the look consistent. The subfloor underneath still needs to be dried and checked for mold before new flooring goes down.',
+        'text' => 'Boards that lifted off the subfloor have swollen past what drying can fix. Usually only the buckled section is cut out and new boards are woven into the old floor; sometimes a whole room is replaced so it matches. The subfloor underneath is dried and checked for mold before anything new goes down.',
         'links' => 
         array (
         ),
@@ -7312,134 +7320,125 @@ $FULL_PAGES = array (
       14 => 
       array (
         'kind' => 'h2',
-        'text' => 'LVP water damage and laminate floors',
+        'text' => 'What about LVP, laminate and engineered floors?',
       ),
       15 => 
       array (
         'kind' => 'para',
-        'text' => 'Luxury vinyl plank (LVP) is water-resistant on top, but water still runs through the seams and gets trapped underneath on the subfloor or slab, where it can\'t evaporate. LVP water damage often shows up as a musty smell, mold at the edges or planks that lift at the seams. Click-together LVP can often be lifted, dried and reinstalled if planks aren\'t damaged.',
+        'text' => 'LVP is water-resistant on top, but water runs through the seams and gets stuck on the subfloor or slab, where it can\'t dry. It shows up as a musty smell, mold at the edges or planks lifting at the seams. Laminate has a fiberboard core that swells and doesn\'t go back.',
         'links' => 
         array (
         ),
       ),
       16 => 
       array (
-        'kind' => 'para',
-        'text' => 'Laminate is less forgiving. Its fiberboard core swells when wet and usually doesn\'t go back, so wet laminate is typically replaced.',
-        'links' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
+          0 => 
+          array (
+            'text' => 'Solid hardwood: often saved with fast drying',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Engineered hardwood: sometimes saved, though the layers can separate',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'LVP: usually lifted, dried and put back if the planks aren\'t damaged',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Laminate: usually replaced',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Tile: usually fine; the subfloor and grout get checked',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
+            'text' => 'Carpet: often dried, pad usually replaced; see carpet water damage in Acworth',
+            'links' => 
+            array (
+              0 => 
+              array (
+                'anchor' => 'carpet water damage in Acworth',
+                'href' => '/carpet-water-damage-acworth-ga',
+                'pos' => 47,
+              ),
+            ),
+          ),
         ),
       ),
       17 => 
       array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Floor type',
-          1 => 'After water damage',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Solid hardwood',
-            1 => 'Often saved with fast drying',
-          ),
-          1 => 
-          array (
-            0 => 'Engineered hardwood',
-            1 => 'Sometimes saved; layers can separate',
-          ),
-          2 => 
-          array (
-            0 => 'LVP',
-            1 => 'Usually lifted, dried and reinstalled',
-          ),
-          3 => 
-          array (
-            0 => 'Laminate',
-            1 => 'Usually replaced',
-          ),
-          4 => 
-          array (
-            0 => 'Tile',
-            1 => 'Usually fine; check subfloor and grout',
-          ),
-          5 => 
-          array (
-            0 => 'Carpet',
-            1 => 'Often dried; pad usually replaced',
-          ),
-        ),
+        'kind' => 'h2',
+        'text' => 'What usually gets hardwood wet in Acworth homes?',
       ),
       18 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Common causes of hardwood water damage in Acworth homes',
-      ),
-      19 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Dishwasher and refrigerator ice maker leaks in kitchens. See appliance leak water damage in Acworth',
+            'text' => 'Dishwasher and fridge ice maker leaks in the kitchen; see water heater and appliance leak cleanup in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'appliance leak water damage in',
-                'href' => '/appliance-leak-water-damage-acworth-ga',
-                'pos' => 61,
-                'status' => 'kept',
-                'truncated' => true,
+                'anchor' => 'water heater and appliance leak cleanup in Acworth',
+                'href' => '/water-heater-leak-cleanup-acworth-ga',
+                'pos' => 58,
               ),
             ),
           ),
           1 => 
           array (
-            'text' => 'Hidden slab and supply line leaks. See slab leak water damage in Acworth',
+            'text' => 'Hidden supply line and slab leaks; see slab leak water damage in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'slab leak water damage in',
+                'anchor' => 'slab leak water damage in Acworth',
                 'href' => '/slab-leak-water-damage-acworth-ga',
                 'pos' => 39,
-                'status' => 'kept',
-                'truncated' => true,
               ),
             ),
           ),
           2 => 
           array (
-            'text' => 'Burst pipes. See burst pipe water damage in Acworth',
+            'text' => 'Burst pipes; see burst pipe water damage in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'burst pipe water damage in',
+                'anchor' => 'burst pipe water damage in Acworth',
                 'href' => '/burst-pipe-water-damage-acworth-ga',
                 'pos' => 17,
-                'status' => 'kept',
-                'truncated' => true,
               ),
             ),
           ),
           3 => 
           array (
-            'text' => 'Wet crawl spaces under the floor. See crawl space water removal in Acworth',
+            'text' => 'A wet crawl space under the floor',
             'links' => 
             array (
-              0 => 
-              array (
-                'anchor' => 'crawl space water removal in',
-                'href' => '/crawl-space-water-removal-acworth-ga',
-                'pos' => 38,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
             ),
           ),
           4 => 
@@ -7451,44 +7450,84 @@ $FULL_PAGES = array (
           ),
           5 => 
           array (
-            'text' => 'High summer humidity in homes without enough AC',
+            'text' => 'Summer humidity in homes without enough AC',
             'links' => 
             array (
             ),
           ),
         ),
       ),
+      19 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Does insurance cover wet hardwood floors?',
+      ),
       20 => 
       array (
-        'kind' => 'h2',
-        'text' => 'How much does hardwood floor water damage cost in Acworth?',
-      ),
-      21 => 
-      array (
         'kind' => 'para',
-        'text' => 'Drying a floor with mats and dehumidifiers costs far less than replacing it, which is why fast drying matters. Drying a single room typically stays near the lower end, while multiple rooms or floors that need partial replacement and refinishing cost more. Full replacement of solid hardwood across several rooms is usually the most expensive outcome.',
-        'links' => 
-        array (
-        ),
-      ),
-      22 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Is hardwood floor water damage covered by insurance?',
-      ),
-      23 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Sudden leaks like a burst pipe or appliance failure are usually covered, including drying and, if needed, replacement. Damage from a slow leak, ongoing humidity or wear is often excluded. Keep photos of the floor before and after drying and the moisture readings. See water damage insurance claim help in Acworth',
+        'text' => 'A sudden leak such as a burst pipe or appliance failure is usually covered, including drying and replacement if it\'s needed. A slow leak, ongoing humidity or wear is often left out. Keep photos of the floor before and after drying, along with the moisture readings. See water damage insurance claim help in Acworth.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'water damage insurance claim help',
+            'anchor' => 'water damage insurance claim help in Acworth',
             'href' => '/water-damage-insurance-claim-acworth-ga',
-            'pos' => 268,
-            'status' => 'kept',
-            'truncated' => true,
+            'pos' => 270,
+          ),
+        ),
+      ),
+      21 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'What makes a floor job bigger or smaller?',
+      ),
+      22 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Drying a floor in place is a much smaller job than tearing it out, which is why calling fast matters.',
+        'links' => 
+        array (
+        ),
+      ),
+      23 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'How many rooms of flooring got wet',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'How long the water sat before drying started',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Solid, engineered, LVP or laminate',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Whether boards buckled and need replacing',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Refinishing to blend old and new boards',
+            'links' => 
+            array (
+            ),
           ),
         ),
       ),
@@ -7500,32 +7539,32 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'q' => 'Will cupped hardwood flatten on its own?',
-            'a' => 'Often, once moisture is removed and the boards dry evenly. Floors should be dried and given time to settle before sanding.',
+            'q' => 'Will cupped hardwood flatten by itself?',
+            'a' => 'Often, once the water is out and the boards dry evenly. Give the floor time to settle before any sanding.',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'q' => 'How long do hardwood floors take to dry?',
-            'a' => 'Usually several days to a week or more, depending on species, thickness and how long water sat.',
+            'q' => 'How long does hardwood take to dry?',
+            'a' => 'Usually several days to a week or more, depending on the type of wood, its thickness and how long the water sat.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'q' => 'Should I sand my floor after it cups?',
-            'a' => 'Not until moisture readings are back to normal and the floor has settled. Sanding too early can cause crowning.',
+            'q' => 'Should I sand the floor after it cups?',
+            'a' => 'Not until moisture readings are back to normal and the floor has settled. Sanding too early can leave the floor crowned.',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'q' => 'Can mold grow under hardwood?',
-            'a' => 'Yes, if the subfloor stays wet. Drying both the boards and the subfloor is key.',
+            'q' => 'Can mold grow under a hardwood floor?',
+            'a' => 'Yes, if the subfloor stays wet. Both the boards and the subfloor have to be dried.',
             'links' => 
             array (
             ),
@@ -7533,7 +7572,7 @@ $FULL_PAGES = array (
           4 => 
           array (
             'q' => 'Is LVP waterproof?',
-            'a' => 'The planks resist water, but water can still get under them through seams and stay trapped on the subfloor.',
+            'a' => 'The planks resist water, but water gets under them through the seams and stays trapped on the subfloor unless the planks are lifted.',
             'links' => 
             array (
             ),
@@ -7548,7 +7587,7 @@ $FULL_PAGES = array (
       26 => 
       array (
         'kind' => 'para',
-        'text' => 'Speed decides whether the floor is saved. Our hardwood floor water damage crew in Acworth, GA is ready 24/7 with floor drying mats and dehumidifiers across 30101 and 30102. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'Every hour of water makes the boards swell more. Our crew sets drying mats and dehumidifiers on hardwood, engineered wood and LVP across Acworth 30101 and 30102, day or night. Call (470) 672-2095 while the boards can still be saved.',
         'links' => 
         array (
         ),
@@ -7558,32 +7597,32 @@ $FULL_PAGES = array (
     array (
       0 => 
       array (
-        'q' => 'Will cupped hardwood flatten on its own?',
-        'a' => 'Often, once moisture is removed and the boards dry evenly. Floors should be dried and given time to settle before sanding.',
+        'q' => 'Will cupped hardwood flatten by itself?',
+        'a' => 'Often, once the water is out and the boards dry evenly. Give the floor time to settle before any sanding.',
         'links' => 
         array (
         ),
       ),
       1 => 
       array (
-        'q' => 'How long do hardwood floors take to dry?',
-        'a' => 'Usually several days to a week or more, depending on species, thickness and how long water sat.',
+        'q' => 'How long does hardwood take to dry?',
+        'a' => 'Usually several days to a week or more, depending on the type of wood, its thickness and how long the water sat.',
         'links' => 
         array (
         ),
       ),
       2 => 
       array (
-        'q' => 'Should I sand my floor after it cups?',
-        'a' => 'Not until moisture readings are back to normal and the floor has settled. Sanding too early can cause crowning.',
+        'q' => 'Should I sand the floor after it cups?',
+        'a' => 'Not until moisture readings are back to normal and the floor has settled. Sanding too early can leave the floor crowned.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'q' => 'Can mold grow under hardwood?',
-        'a' => 'Yes, if the subfloor stays wet. Drying both the boards and the subfloor is key.',
+        'q' => 'Can mold grow under a hardwood floor?',
+        'a' => 'Yes, if the subfloor stays wet. Both the boards and the subfloor have to be dried.',
         'links' => 
         array (
         ),
@@ -7591,11 +7630,18 @@ $FULL_PAGES = array (
       4 => 
       array (
         'q' => 'Is LVP waterproof?',
-        'a' => 'The planks resist water, but water can still get under them through seams and stay trapped on the subfloor.',
+        'a' => 'The planks resist water, but water gets under them through the seams and stays trapped on the subfloor unless the planks are lifted.',
         'links' => 
         array (
         ),
       ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Floor drying mats',
+      1 => 'Board and subfloor readings',
+      2 => 'LVP lifted and dried',
+      3 => 'Help any hour',
     ),
   ),
   '/commercial-water-damage-acworth-ga' => 
