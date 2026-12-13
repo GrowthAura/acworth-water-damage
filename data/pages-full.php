@@ -2415,12 +2415,12 @@ $FULL_PAGES = array (
     'type' => 'service',
     'tab' => 5,
     'meta_title' => 'Flooded Basement Cleanup Acworth GA | 24/7 Water Removal',
-    'meta_description' => 'Flooded or wet basement in Acworth? 24/7 extraction & drying for 30101 & 30102 homes. Call (470) 672-2095 now.',
+    'meta_description' => 'Flooded or wet basement in Acworth? 24/7 basement water removal, pumping and drying for 30101 & 30102 homes. Call (470) 672-2095 tonight.',
     'eyebrow' => 'FLOODED BASEMENT CLEANUP • ACWORTH, GEORGIA',
     'h1' => 'Emergency Flooded Basement Cleanup in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'Water in your basement after a storm, a failed sump pump or a burst water heater? Our crew pumps it out, removes soaked carpet and drywall, sanitizes when needed and dries finished, partial and walkout basements across Acworth 30101 and 30102. Basements are where water settles first, and where mold starts fastest. Call now and a crew is dispatched immediately, day or night.',
+      'text' => 'Water in your basement after a storm, a failed sump pump or a burst water heater? Our crew pumps it out, removes soaked carpet and drywall, sanitizes when needed and dries finished, partial and walkout basements across Acworth 30101 and 30102. Basements are where water settles first, and where mold starts fastest. Ring (470) 672-2095 before the water reaches the drywall.',
       'links' => 
       array (
       ),
@@ -2440,7 +2440,7 @@ $FULL_PAGES = array (
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'Many Acworth homes sit on sloped lots with finished, partial or walkout basements, so heavy rain, saturated clay soil and failed sump pumps push water inside.',
+        'text' => 'Many Acworth homes sit on sloped lots with finished, partial or walkout basements, so heavy rain, wet clay soil and a failed sump pump push water inside. Basement water removal starts with pumping it out and drying the walls and slab, not just the floor.',
         'links' => 
         array (
         ),
@@ -2448,75 +2448,96 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
+        'text' => 'Need the water out now? See emergency water extraction in Acworth. Water came in from the creek or the yard? See flood damage restoration in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 28,
+          ),
+          1 => 
+          array (
+            'anchor' => 'flood damage restoration in Acworth',
+            'href' => '/flood-damage-restoration-acworth-ga',
+            'pos' => 113,
+          ),
+        ),
+      ),
+      3 => 
+      array (
+        'kind' => 'para',
         'text' => 'Georgia\'s red clay drains slowly. After a few days of rain, the ground around a basement stays full of water, and that water presses against block walls and the joint where the wall meets the slab. Add a sump pump that can\'t keep up, a downspout dumping next to the foundation or a window well that fills, and a dry basement becomes a wet one in hours. Homeowners across 30101 and 30102 report the same problems: water where the wall meets the floor, cinder-block walls leaking and finished basements that still smell musty after the AC runs.',
         'links' => 
         array (
         ),
       ),
-      3 => 
+      4 => 
       array (
         'kind' => 'h2',
         'text' => 'Where does basement water come from?',
       ),
-      4 => 
+      5 => 
       array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Source',
-          1 => 'What you\'ll notice',
-          2 => 'Water category',
-        ),
-        'rows' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
           0 => 
           array (
-            0 => 'Groundwater seepage',
-            1 => 'Water along the wall-floor joint or through block walls after rain',
-            2 => 'Category 2 or 3',
+            'text' => 'Groundwater seepage: water along the wall-floor joint or through block walls after rain (Category 2 or 3)',
+            'links' => 
+            array (
+            ),
           ),
           1 => 
           array (
-            0 => 'Sump pump failure',
-            1 => 'Water spreading from the sump pit',
-            2 => 'Category 2 or 3',
+            'text' => 'Sump pump failure: water spreading out from the sump pit (Category 2 or 3)',
+            'links' => 
+            array (
+            ),
           ),
           2 => 
           array (
-            0 => 'Burst pipe or supply line',
-            1 => 'Sudden water from ceiling or wall',
-            2 => 'Category 1',
+            'text' => 'Burst pipe or supply line: sudden water from a ceiling or wall (Category 1)',
+            'links' => 
+            array (
+            ),
           ),
           3 => 
           array (
-            0 => 'Water heater failure',
-            1 => 'Water spreading from the tank area',
-            2 => 'Category 1',
+            'text' => 'Water heater failure: water spreading from the tank area (Category 1)',
+            'links' => 
+            array (
+            ),
           ),
           4 => 
           array (
-            0 => 'Washer or utility sink overflow',
-            1 => 'Water near the laundry area',
-            2 => 'Category 2',
+            'text' => 'Washer or utility sink overflow: water near the laundry area (Category 2)',
+            'links' => 
+            array (
+            ),
           ),
           5 => 
           array (
-            0 => 'Sewer backup',
-            1 => 'Water and odor from floor drains or toilet',
-            2 => 'Category 3',
+            'text' => 'Sewer backup: water and odor coming up from a floor drain or toilet (Category 3)',
+            'links' => 
+            array (
+            ),
           ),
           6 => 
           array (
-            0 => 'Window well or stairwell flooding',
-            1 => 'Water coming in at windows or doors',
-            2 => 'Category 3',
+            'text' => 'Window well or stairwell flooding: water coming in at windows or doors (Category 3)',
+            'links' => 
+            array (
+            ),
           ),
         ),
       ),
-      5 => 
+      6 => 
       array (
         'kind' => 'para',
-        'text' => 'The source decides how the cleanup is done. Clean water can often be dried in place; outside water and sewage mean more materials come out. See sewage backup cleanup in Acworth',
+        'text' => 'The source decides how the cleanup is done. Clean water can often be dried in place; outside water and sewage mean more materials come out. See sewage backup cleanup in Acworth.',
         'links' => 
         array (
           0 => 
@@ -2524,24 +2545,22 @@ $FULL_PAGES = array (
             'anchor' => 'sewage backup cleanup in Acworth',
             'href' => '/sewage-backup-cleanup-acworth-ga',
             'pos' => 144,
-            'status' => 'kept',
-            'truncated' => false,
           ),
         ),
       ),
-      6 => 
+      7 => 
       array (
         'kind' => 'h2',
         'text' => 'How does flooded basement cleanup in Acworth work?',
       ),
-      7 => 
+      8 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Dispatch: a crew is dispatched immediately with pumps, extractors and drying equipment.',
+            'text' => 'First call: we ask where the water is coming from and how deep it is, then head out with pumps, extractors and drying equipment.',
             'links' => 
             array (
             ),
@@ -2597,12 +2616,12 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      8 => 
+      9 => 
       array (
         'kind' => 'h2',
         'text' => 'Finished basement drying: what stays and what goes',
       ),
-      9 => 
+      10 => 
       array (
         'kind' => 'para',
         'text' => 'Finished basement drying is different from drying a bare concrete basement. Here\'s what usually happens to each part:',
@@ -2610,7 +2629,7 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      10 => 
+      11 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -2664,21 +2683,22 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          7 => 
-          array (
-            'text' => 'The goal of finished basement drying is to save every material that can be dried and remove only what can\'t.',
-            'links' => 
-            array (
-            ),
-          ),
         ),
       ),
-      11 => 
+      12 => 
+      array (
+        'kind' => 'para',
+        'text' => 'The goal of finished basement drying is to save every material that can be dried and remove only what can\'t.',
+        'links' => 
+        array (
+        ),
+      ),
+      13 => 
       array (
         'kind' => 'h2',
         'text' => 'What to do when your sump pump fails',
       ),
-      12 => 
+      14 => 
       array (
         'kind' => 'para',
         'text' => 'Sump pump failure is one of the most common reasons for basement flooding in Acworth during storms. It usually happens because:',
@@ -2686,7 +2706,7 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      13 => 
+      15 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -2728,7 +2748,7 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      14 => 
+      16 => 
       array (
         'kind' => 'para',
         'text' => 'If your pump stops: unplug it before touching the pit, move belongings off the floor and call for extraction. After the cleanup, a battery backup pump and a discharge line that carries water well away from the foundation help prevent the next one.',
@@ -2736,12 +2756,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      15 => 
+      17 => 
       array (
         'kind' => 'h2',
         'text' => 'Cinder block wall seepage and efflorescence',
       ),
-      16 => 
+      18 => 
       array (
         'kind' => 'para',
         'text' => 'Many Acworth basements have cinder-block walls. Block is porous, so water from saturated soil moves through it. Cinder block wall seepage shows up as:',
@@ -2749,7 +2769,7 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      17 => 
+      19 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -2791,7 +2811,7 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      18 => 
+      20 => 
       array (
         'kind' => 'para',
         'text' => 'Our work is the emergency side: removing the water, drying the block and preventing mold. Long-term cinder block wall seepage fixes like drainage systems and wall repair are handled by waterproofing and foundation contractors after the basement is dry.',
@@ -2799,36 +2819,34 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      19 => 
+      21 => 
       array (
         'kind' => 'h2',
         'text' => 'Walkout basements and lake homes',
       ),
-      20 => 
+      22 => 
       array (
         'kind' => 'para',
-        'text' => 'Walkout basements are common on hillside lots in Brookstone, Cedarcrest and along the Lake Allatoona shoreline. The uphill side sits against soil while the downhill side opens to the yard, so water pushes in from the buried walls and runs toward the doors. Lake homes add another factor: long stretches of high water keep the ground saturated for weeks. See Lake Allatoona water damage restoration',
+        'text' => 'Walkout basements are common on hillside lots in Brookstone, Cedarcrest and along the Lake Allatoona shoreline. The uphill side sits against soil while the downhill side opens to the yard, so water pushes in from the buried walls and runs toward the doors. Lake homes add another factor: long stretches of high water keep the ground saturated for weeks. See high water and lake home basements.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'Lake Allatoona water damage restoration',
-            'href' => '/lake-allatoona-water-damage',
+            'anchor' => 'high water and lake home basements',
+            'href' => '/resources/lake-allatoona-high-water-basement',
             'pos' => 358,
-            'status' => 'kept',
-            'truncated' => false,
           ),
         ),
       ),
-      21 => 
+      23 => 
       array (
         'kind' => 'h2',
         'text' => 'Basement flooding in Acworth and mold',
       ),
-      22 => 
+      24 => 
       array (
         'kind' => 'para',
-        'text' => 'Basements are cool, dark and humid, the exact conditions mold likes. After basement flooding in Acworth, mold can start within 24 to 48 hours on wet drywall, carpet and wood. Warning signs afterward include a musty smell, spots at the bottom of walls and stains on the back of baseboards. Fast drying with dehumidification is the best prevention. See mold remediation in Acworth',
+        'text' => 'Basements are cool, dark and humid, the exact conditions mold likes. After basement flooding in Acworth, mold can start within 24 to 48 hours on wet drywall, carpet and wood. Warning signs afterward include a musty smell, spots at the bottom of walls and stains on the back of baseboards. Fast drying with dehumidification is the best prevention. See mold remediation in Acworth.',
         'links' => 
         array (
           0 => 
@@ -2836,61 +2854,65 @@ $FULL_PAGES = array (
             'anchor' => 'mold remediation in Acworth',
             'href' => '/mold-remediation-acworth-ga',
             'pos' => 351,
-            'status' => 'kept',
-            'truncated' => false,
           ),
-        ),
-      ),
-      23 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How much does flooded basement cleanup cost in Acworth?',
-      ),
-      24 => 
-      array (
-        'kind' => 'para',
-        'text' => 'A small, clean-water basement leak caught quickly stays near the lower end. A typical finished basement with wet carpet and lower drywall often lands in the $1,400 to $3,800 range for extraction and drying, with rebuilding on top. Outside floodwater, sewage or a large finished space can push the total much higher.',
-        'links' => 
-        array (
         ),
       ),
       25 => 
       array (
         'kind' => 'para',
-        'text' => 'What changes the cost:',
+        'text' => 'Not sure if the smell means water damage? Read the musty basement signs worth checking for.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'musty basement signs worth checking for',
+            'href' => '/resources/musty-basement-water-damage-signs',
+            'pos' => 51,
+          ),
+        ),
+      ),
+      26 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'What makes a basement cleanup bigger or smaller?',
+      ),
+      27 => 
+      array (
+        'kind' => 'para',
+        'text' => 'A small clean-water leak caught early is a short job. A finished basement soaked by outside water takes longer.',
         'links' => 
         array (
         ),
       ),
-      26 => 
+      28 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Square footage of the wet basement',
+            'text' => 'How much of the basement got wet',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Clean water vs. groundwater vs. sewage',
+            'text' => 'Clean water, groundwater or sewage',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'How much carpet, pad, drywall and insulation must be removed',
+            'text' => 'How much carpet, pad, drywall and insulation must come out',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Days of drying for slab and block walls',
+            'text' => 'Days of drying for the slab and block walls',
             'links' => 
             array (
             ),
@@ -2904,33 +2926,31 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      27 => 
+      29 => 
       array (
         'kind' => 'h2',
         'text' => 'Is a wet basement covered by insurance?',
       ),
-      28 => 
+      30 => 
       array (
         'kind' => 'para',
-        'text' => 'It depends on the source. A burst pipe or failed water heater is usually covered by a homeowners policy. Groundwater seepage and outside flooding usually are not, and need flood coverage. Sump pump failure and sewer backup often need a specific endorsement on the policy. A wet basement in Acworth from a slow, ongoing leak is often treated as gradual damage. See water damage insurance claim help in Acworth',
+        'text' => 'It depends on the source. A burst pipe or failed water heater is usually covered by a homeowners policy. Groundwater seepage and outside flooding usually are not, and need flood coverage. Sump pump failure and sewer backup often need a specific endorsement on the policy. A wet basement in Acworth from a slow, ongoing leak is often treated as gradual damage. See water damage insurance claim help in Acworth.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'water damage insurance claim help',
+            'anchor' => 'water damage insurance claim help in Acworth',
             'href' => '/water-damage-insurance-claim-acworth-ga',
             'pos' => 364,
-            'status' => 'kept',
-            'truncated' => true,
           ),
         ),
       ),
-      29 => 
+      31 => 
       array (
         'kind' => 'h2',
         'text' => 'Related basement services in Acworth',
       ),
-      30 => 
+      32 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -2945,8 +2965,6 @@ $FULL_PAGES = array (
                 'anchor' => 'Emergency water extraction in Acworth',
                 'href' => '/emergency-water-extraction-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
@@ -2957,11 +2975,9 @@ $FULL_PAGES = array (
             array (
               0 => 
               array (
-                'anchor' => 'Water heater leak cleanup in',
+                'anchor' => 'Water heater leak cleanup in Acworth',
                 'href' => '/water-heater-leak-cleanup-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => true,
               ),
             ),
           ),
@@ -2975,8 +2991,6 @@ $FULL_PAGES = array (
                 'anchor' => 'Carpet water damage in Acworth',
                 'href' => '/carpet-water-damage-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
@@ -2990,29 +3004,25 @@ $FULL_PAGES = array (
                 'anchor' => 'Mold inspection in Acworth',
                 'href' => '/mold-inspection-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
           4 => 
           array (
-            'text' => 'Water damage repair in Acworth',
+            'text' => 'Water damage restoration and repair in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'Water damage repair in Acworth',
-                'href' => '/water-damage-repair-acworth-ga',
+                'anchor' => 'Water damage restoration and repair in Acworth',
+                'href' => '/',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
         ),
       ),
-      31 => 
+      33 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Flooded Basement FAQs',
@@ -3060,15 +3070,15 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      32 => 
+      34 => 
       array (
         'kind' => 'h2',
         'text' => 'Water in your Acworth basement right now?',
       ),
-      33 => 
+      35 => 
       array (
         'kind' => 'para',
-        'text' => 'Don\'t let it sit. Our flooded basement cleanup crew in Acworth, GA is ready 24/7 for sump pump failures, groundwater seepage, burst pipes and water heater leaks across 30101 and 30102. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'Basement water doesn\'t drain on its own, and it climbs into drywall by the hour. Our crew handles sump pump failures, seepage through block walls, burst pipes and water heater leaks across 30101 and 30102, day or night. Ring (470) 672-2095 and we\'ll get the pumps going.',
         'links' => 
         array (
         ),
@@ -3116,6 +3126,13 @@ $FULL_PAGES = array (
         array (
         ),
       ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Basement pumps on the truck',
+      1 => 'Finished basement drying',
+      2 => 'Block and slab moisture checks',
+      3 => 'Open 24/7',
     ),
   ),
   '/sewage-backup-cleanup-acworth-ga' => 
