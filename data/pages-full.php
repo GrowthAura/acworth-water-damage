@@ -5441,13 +5441,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'service',
     'tab' => 13,
-    'meta_title' => 'Crawl Space Water Removal Acworth GA | Emergency Drying',
-    'meta_description' => 'Standing water under your Acworth house in 30101 or 30102? Crawl space water removal & drying, 24/7. Call (470) 672-2095.',
+    'meta_title' => 'Crawl Space Water Removal Acworth GA | Pump-Out & Drying',
+    'meta_description' => 'Water standing under your Acworth house? Crawl space pump-out, wet insulation removal and drying for 30101 & 30102, 24/7. Call (470) 672-2095.',
     'eyebrow' => 'CRAWL SPACE WATER REMOVAL • ACWORTH, GEORGIA',
-    'h1' => 'Emergency Crawl Space Water Removal in Acworth, GA',
+    'h1' => 'Crawl Space Water Removal in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'Water under the house doesn\'t stay there. It soaks insulation, rots floor joists and sends humid air up into your living space. Our crew pumps out standing water, removes wet insulation and debris, and dries the crawl space with commercial dehumidifiers for homes across Acworth 30101 and 30102, including older homes along Bells Ferry Road and lake properties. Call now and a crew is dispatched immediately.',
+      'text' => 'Water under the house rarely stays put. It soaks the insulation, keeps the floor joists damp and sends humid air up into the rooms you live in. Our crew crawls in, pumps out the standing water, pulls out wet insulation and torn plastic, and dries the space with commercial dehumidifiers for homes across Acworth 30101 and 30102. Call (470) 672-2095 and we\'ll get under the house.',
       'links' => 
       array (
       ),
@@ -5462,12 +5462,12 @@ $FULL_PAGES = array (
       0 => 
       array (
         'kind' => 'h2',
-        'text' => 'Why does standing water collect under homes in Acworth after storms?',
+        'text' => 'Why does water collect under houses in Acworth?',
       ),
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'Red-clay soil drains slowly, so storm runoff and plumbing leaks pool on crawl space floors, and vented crawls then pull in humid air that feeds mold.',
+        'text' => 'Georgia clay drains slowly, so rain and plumbing leaks pool on the crawl space floor with nowhere to go, and vents keep pulling in humid outside air.',
         'links' => 
         array (
         ),
@@ -5475,398 +5475,441 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'Many Acworth homes built in the 1980s and 1990s sit on vented crawl spaces. When heavy rain saturates the clay soil, water seeps through foundation walls or rises up from the ground, and there\'s nowhere for it to drain. Gutters that dump next to the foundation and yards that slope toward the house make it worse. Standing water under house floors can sit unnoticed for weeks, while humidity climbs and wood stays damp.',
+        'text' => 'A lot of Acworth homes from the 1980s and 1990s sit on vented crawl spaces. After a few days of heavy rain, the soil around the foundation is full of water, and it seeps through the block walls or comes up through the ground. Downspouts that empty next to the house and yards that slope toward it add more. Since nobody goes down there, water can sit for weeks before anyone knows.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Signs of a wet crawl space in Acworth, GA',
+        'kind' => 'para',
+        'text' => 'Water inside the house too? See emergency water extraction in Acworth. A pipe split under the floor? See burst pipe water damage in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 32,
+          ),
+          1 => 
+          array (
+            'anchor' => 'burst pipe water damage in Acworth',
+            'href' => '/burst-pipe-water-damage-acworth-ga',
+            'pos' => 105,
+          ),
+        ),
       ),
       4 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'How do you know the crawl space is wet?',
+      ),
+      5 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'A musty smell inside the house, especially on humid days',
+            'text' => 'A musty smell in the house, worst on humid days',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Floors that feel soft, spongy or uneven',
+            'text' => 'Floors that feel soft, bouncy or uneven',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Cupping hardwood or gaps in flooring above the crawl',
+            'text' => 'Hardwood above the crawl that cups or gaps',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Higher humidity, sticky air or condensation on windows',
+            'text' => 'Sticky indoor air or fogged windows',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Insects like termites or camel crickets increasing',
+            'text' => 'More termites, camel crickets or other bugs',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Sagging or wet insulation hanging from joists',
+            'text' => 'Insulation sagging or falling from the joists',
             'links' => 
             array (
             ),
           ),
           6 => 
           array (
-            'text' => 'Visible water or mud when you look through the access door',
-            'links' => 
-            array (
-            ),
-          ),
-          7 => 
-          array (
-            'text' => 'A wet crawl space in Acworth, GA affects the whole house, because air from the crawl space rises into the living areas above.',
+            'text' => 'Water or mud showing at the access door',
             'links' => 
             array (
             ),
           ),
         ),
-      ),
-      5 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'What causes crawl space flooding in Acworth?',
       ),
       6 => 
       array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Cause',
-          1 => 'What happens',
-          2 => 'Water type',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Heavy rain and saturated soil',
-            1 => 'Groundwater seeps through walls or rises through the floor',
-            2 => 'Category 2 or 3',
-          ),
-          1 => 
-          array (
-            0 => 'Gutters and downspouts',
-            1 => 'Roof water dumps next to the foundation',
-            2 => 'Category 2 or 3',
-          ),
-          2 => 
-          array (
-            0 => 'Yard grading toward the house',
-            1 => 'Runoff flows into foundation vents',
-            2 => 'Category 3',
-          ),
-          3 => 
-          array (
-            0 => 'Burst supply pipe',
-            1 => 'Water sprays or runs from a pipe under the floor',
-            2 => 'Category 1',
-          ),
-          4 => 
-          array (
-            0 => 'Leaking drain line',
-            1 => 'Wastewater drips from a cracked drain pipe',
-            2 => 'Category 3',
-          ),
-          5 => 
-          array (
-            0 => 'HVAC condensate',
-            1 => 'Crawl space air handler drains onto the floor',
-            2 => 'Category 1 or 2',
-          ),
-          6 => 
-          array (
-            0 => 'Water heater failure',
-            1 => 'Tank in or above the crawl leaks',
-            2 => 'Category 1',
-          ),
-        ),
-      ),
-      7 => 
-      array (
         'kind' => 'para',
-        'text' => 'Crawl space flooding in Acworth from outside water or a broken drain line is treated as contaminated, so cleaning and disinfecting come before drying.',
+        'text' => 'Air from a crawl space rises into the home, so a wet one affects every room above it.',
         'links' => 
         array (
         ),
       ),
-      8 => 
+      7 => 
       array (
         'kind' => 'h2',
-        'text' => 'How does crawl space water removal work?',
+        'text' => 'What puts water in an Acworth crawl space?',
       ),
-      9 => 
+      8 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Dispatch: a crew is dispatched immediately with pumps and drying gear.',
+            'text' => 'Heavy rain and soaked soil: groundwater seeps in through walls or up from the dirt floor',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Inspection: the crawl space is checked for the water source, depth and structural concerns.',
+            'text' => 'Gutters and downspouts: roof water empties right at the foundation',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Pump-out: submersible pumps remove standing water.',
+            'text' => 'Yard sloping toward the house: runoff flows in through the foundation vents',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Remove debris and wet materials: soaked insulation, torn vapor barrier and mud are removed.',
+            'text' => 'A burst supply pipe: clean water sprays or runs under the floor',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Clean and treat: surfaces are cleaned and treated with antimicrobial, especially after outside or drain water.',
+            'text' => 'A cracked drain line: wastewater drips onto the ground',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Crawl space drying: commercial dehumidifiers and air movers dry joists, subfloor and soil surface.',
+            'text' => 'An HVAC unit in the crawl: condensate drains onto the floor',
             'links' => 
             array (
             ),
           ),
           6 => 
           array (
-            'text' => 'Monitor: wood moisture readings are tracked until joists and subfloor reach dry levels.',
+            'text' => 'A water heater leak: the tank in or above the crawl lets go',
             'links' => 
             array (
             ),
           ),
-          7 => 
+        ),
+      ),
+      9 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Rain runoff and drain line water count as contaminated, so the space is cleaned and treated before drying starts. A cracked drain line is also a sewage job; see sewage backup cleanup in Acworth.',
+        'links' => 
+        array (
+          0 => 
           array (
-            'text' => 'Restore: insulation and vapor barrier are replaced once the space is dry.',
-            'links' => 
-            array (
-            ),
-          ),
-          8 => 
-          array (
-            'text' => 'Crawl space drying in Acworth takes longer than drying a room upstairs because the space is tight, humid and in contact with soil.',
-            'links' => 
-            array (
-            ),
+            'anchor' => 'sewage backup cleanup in Acworth',
+            'href' => '/sewage-backup-cleanup-acworth-ga',
+            'pos' => 161,
           ),
         ),
       ),
       10 => 
       array (
         'kind' => 'h2',
-        'text' => 'Vapor barrier water: what to do with a soaked liner',
+        'text' => 'How does crawl space water removal work?',
       ),
       11 => 
       array (
-        'kind' => 'para',
-        'text' => 'A vapor barrier is the plastic sheeting on the crawl space floor that keeps ground moisture from rising. When vapor barrier water pools on top of the plastic, it can\'t drain or evaporate, and it sits right under the floor framing. If water gets under the barrier, the plastic traps it against the soil.',
-        'links' => 
-        array (
-        ),
-      ),
-      12 => 
-      array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Torn, muddy or contaminated barriers are removed and replaced.',
+            'text' => 'Look first: the source, the depth and any sagging framing are checked before anyone goes in.',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Intact barriers may be lifted, drained, cleaned and reset once the soil is dry.',
+            'text' => 'Pump out: submersible pumps take the standing water out.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Seams and edges should be sealed so vapor barrier water doesn\'t reach the framing again.',
-            'links' => 
-            array (
-            ),
-          ),
-        ),
-      ),
-      13 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Crawl space mold',
-      ),
-      14 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Crawl spaces are dark, humid and full of wood, the perfect setup for mold. Crawl space mold usually shows up as white, gray or black growth on floor joists and the underside of the subfloor, often with a musty smell upstairs. Because mold in the crawl space can affect indoor air, it\'s handled with containment and removal, then the moisture problem is corrected so it doesn\'t return. See mold remediation in Acworth',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'mold remediation in Acworth',
-            'href' => '/mold-remediation-acworth-ga',
-            'pos' => 389,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
-      ),
-      15 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Standing water under house floors: is it an emergency?',
-      ),
-      16 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Yes, if there\'s more than a little dampness. Standing water under house floors raises humidity throughout the home, soaks insulation and keeps wood at moisture levels where rot and mold thrive. It can also attract termites and weaken floor framing over time. A burst pipe in a crawl space can put hundreds of gallons under the home quickly.',
-        'links' => 
-        array (
-        ),
-      ),
-      17 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'After drying: keeping the crawl space dry',
-      ),
-      18 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Removing the water is the emergency step. Keeping it dry is the long-term fix. Common options include:',
-        'links' => 
-        array (
-        ),
-      ),
-      19 => 
-      array (
-        'kind' => 'bullets',
-        'items' => 
-        array (
-          0 => 
-          array (
-            'text' => 'Extending downspouts and correcting yard grading',
-            'links' => 
-            array (
-            ),
-          ),
-          1 => 
-          array (
-            'text' => 'Installing or replacing the vapor barrier',
-            'links' => 
-            array (
-            ),
-          ),
-          2 => 
-          array (
-            'text' => 'Adding a sump pump for crawl spaces that take on groundwater',
+            'text' => 'Pull wet materials: soaked insulation, torn plastic and mud come out.',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Crawl space encapsulation with a sealed liner and dehumidifier',
+            'text' => 'Clean and treat: surfaces get an antimicrobial treatment, especially after outside or drain water.',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Fixing plumbing and drain leaks under the floor',
+            'text' => 'Dry: commercial dehumidifiers and air movers dry the joists, subfloor and soil surface.',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Permanent waterproofing and encapsulation are done by crawl space contractors once the space is dry.',
+            'text' => 'Measure: wood moisture readings are taken until joists and subfloor reach normal levels.',
+            'links' => 
+            array (
+            ),
+          ),
+          6 => 
+          array (
+            'text' => 'Put it back: insulation and vapor barrier go back once the space reads dry.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      20 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How much does crawl space water removal cost in Acworth?',
-      ),
-      21 => 
+      12 => 
       array (
         'kind' => 'para',
-        'text' => 'Cost depends on how much water there is, how easy the crawl space is to get into, how much insulation and vapor barrier must be removed and how long drying takes. Tight crawl spaces with low clearance take more labor. Small, clean-water jobs stay at the lower end, while contaminated water, full insulation removal and mold treatment raise the total.',
+        'text' => 'A crawl space dries slower than a room upstairs, because it is tight, damp and sitting on soil.',
         'links' => 
         array (
         ),
       ),
-      22 => 
+      13 => 
       array (
         'kind' => 'h2',
-        'text' => 'Related services',
+        'text' => 'What happens to a soaked vapor barrier?',
       ),
-      23 => 
+      14 => 
+      array (
+        'kind' => 'para',
+        'text' => 'The vapor barrier is the plastic sheet on the crawl space floor. Water that pools on top of it can\'t drain or dry, and it sits right under the floor framing. Water that gets under it stays trapped against the soil.',
+        'links' => 
+        array (
+        ),
+      ),
+      15 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Burst pipe water damage in Acworth',
+            'text' => 'Torn, muddy or dirty plastic is removed and replaced',
             'links' => 
             array (
-              0 => 
-              array (
-                'anchor' => 'Burst pipe water damage in',
-                'href' => '/burst-pipe-water-damage-acworth-ga',
-                'pos' => 0,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
             ),
           ),
           1 => 
+          array (
+            'text' => 'Plastic in good shape can be lifted, drained, cleaned and laid back down once the soil is dry',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Seams and edges are sealed so water doesn\'t reach the framing again',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      16 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Is standing water under the house an emergency?',
+      ),
+      17 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Yes, if it\'s more than a damp spot. It raises humidity in the whole house, keeps the wood wet enough for rot and mold, and draws termites. A burst pipe under a home can put hundreds of gallons down there in a short time.',
+        'links' => 
+        array (
+        ),
+      ),
+      18 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Can a wet crawl space grow mold?',
+      ),
+      19 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Yes. Joists and the underside of the subfloor can grow white, gray or black mold within days of staying wet, and a musty smell upstairs is often the first clue. Mold there is contained and removed, then the moisture problem is fixed so it doesn\'t come back. See mold remediation in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'mold remediation in Acworth',
+            'href' => '/mold-remediation-acworth-ga',
+            'pos' => 262,
+          ),
+        ),
+      ),
+      20 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'How do you keep the crawl space dry afterward?',
+      ),
+      21 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Getting the water out is the urgent part. Keeping it out is the long-term part:',
+        'links' => 
+        array (
+        ),
+      ),
+      22 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Extend downspouts and fix grading that sends water toward the house',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Lay a new vapor barrier',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Add a sump pump if groundwater keeps coming in',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Seal the space with a liner and dehumidifier (encapsulation)',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Fix plumbing and drain leaks under the floor',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      23 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Encapsulation and waterproofing are done by crawl space contractors once the space is dry.',
+        'links' => 
+        array (
+        ),
+      ),
+      24 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'What makes a crawl space job bigger or smaller?',
+      ),
+      25 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'How much water is down there',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'How low and tight the crawl space is',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'How much insulation and plastic has to come out',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Clean pipe water or contaminated outside or drain water',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Whether mold has started on the framing',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      26 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Related services in Acworth:',
+        'links' => 
+        array (
+        ),
+      ),
+      27 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
           array (
             'text' => 'Flood damage restoration in Acworth',
             'links' => 
@@ -5876,44 +5919,38 @@ $FULL_PAGES = array (
                 'anchor' => 'Flood damage restoration in Acworth',
                 'href' => '/flood-damage-restoration-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
-          2 => 
+          1 => 
           array (
             'text' => 'Mobile home water damage in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'Mobile home water damage in',
+                'anchor' => 'Mobile home water damage in Acworth',
                 'href' => '/mobile-home-water-damage-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => true,
               ),
             ),
           ),
-          3 => 
+          2 => 
           array (
             'text' => 'Hardwood floor water damage in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'Hardwood floor water damage in',
+                'anchor' => 'Hardwood floor water damage in Acworth',
                 'href' => '/hardwood-floor-water-damage-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => true,
               ),
             ),
           ),
         ),
       ),
-      24 => 
+      28 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Crawl Space Water FAQs',
@@ -5922,7 +5959,7 @@ $FULL_PAGES = array (
           0 => 
           array (
             'q' => 'Can a wet crawl space cause mold upstairs?',
-            'a' => 'Yes. Humid air from the crawl space moves up into the home, which can raise indoor humidity and contribute to musty odors and mold.',
+            'a' => 'It can. Damp air from the crawl space rises into the house, which raises indoor humidity and can lead to musty odors and mold in the rooms above.',
             'links' => 
             array (
             ),
@@ -5930,46 +5967,46 @@ $FULL_PAGES = array (
           1 => 
           array (
             'q' => 'How long does it take to dry a crawl space?',
-            'a' => 'Usually several days to a week, depending on how much water there was and how humid it is.',
+            'a' => 'Usually several days to about a week, depending on how much water there was, how tight the space is and how humid the weather is.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'q' => 'Do I need to replace crawl space insulation after water?',
-            'a' => 'Usually yes. Wet insulation sags, loses its value and holds moisture against the subfloor.',
+            'q' => 'Does wet crawl space insulation have to be replaced?',
+            'a' => 'Usually, yes. Wet insulation sags, stops insulating and holds moisture against the subfloor, so it is removed and replaced after drying.',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'q' => 'Should I add a vapor barrier?',
-            'a' => 'A properly installed vapor barrier helps keep ground moisture out. It should go in once the crawl space is dry.',
+            'q' => 'Should I put down a new vapor barrier?',
+            'a' => 'A sealed vapor barrier helps keep ground moisture out. It should go in only after the crawl space and soil surface are dry.',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'q' => 'Is water in my crawl space covered by insurance?',
-            'a' => 'A burst pipe under the house is often covered. Groundwater seepage and outside flooding usually are not.',
+            'q' => 'Does insurance cover water in a crawl space?',
+            'a' => 'A burst pipe under the house is often covered by a homeowners policy. Groundwater seepage and outside flooding usually are not.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      25 => 
+      29 => 
       array (
         'kind' => 'h2',
-        'text' => 'Water under your Acworth home right now?',
+        'text' => 'Water sitting under your Acworth home?',
       ),
-      26 => 
+      30 => 
       array (
         'kind' => 'para',
-        'text' => 'Don\'t let it sit. Our crawl space water removal crew in Acworth, GA is ready 24/7 for standing water, crawl space flooding and burst pipes under the floor across 30101 and 30102. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'The longer it stays down there, the wetter the joists and subfloor get. Our crew handles standing water, soaked insulation and burst pipes under the floor across Acworth 30101 and 30102, any hour. Call (470) 672-2095 and we\'ll get under the house.',
         'links' => 
         array (
         ),
@@ -5980,7 +6017,7 @@ $FULL_PAGES = array (
       0 => 
       array (
         'q' => 'Can a wet crawl space cause mold upstairs?',
-        'a' => 'Yes. Humid air from the crawl space moves up into the home, which can raise indoor humidity and contribute to musty odors and mold.',
+        'a' => 'It can. Damp air from the crawl space rises into the house, which raises indoor humidity and can lead to musty odors and mold in the rooms above.',
         'links' => 
         array (
         ),
@@ -5988,35 +6025,42 @@ $FULL_PAGES = array (
       1 => 
       array (
         'q' => 'How long does it take to dry a crawl space?',
-        'a' => 'Usually several days to a week, depending on how much water there was and how humid it is.',
+        'a' => 'Usually several days to about a week, depending on how much water there was, how tight the space is and how humid the weather is.',
         'links' => 
         array (
         ),
       ),
       2 => 
       array (
-        'q' => 'Do I need to replace crawl space insulation after water?',
-        'a' => 'Usually yes. Wet insulation sags, loses its value and holds moisture against the subfloor.',
+        'q' => 'Does wet crawl space insulation have to be replaced?',
+        'a' => 'Usually, yes. Wet insulation sags, stops insulating and holds moisture against the subfloor, so it is removed and replaced after drying.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'q' => 'Should I add a vapor barrier?',
-        'a' => 'A properly installed vapor barrier helps keep ground moisture out. It should go in once the crawl space is dry.',
+        'q' => 'Should I put down a new vapor barrier?',
+        'a' => 'A sealed vapor barrier helps keep ground moisture out. It should go in only after the crawl space and soil surface are dry.',
         'links' => 
         array (
         ),
       ),
       4 => 
       array (
-        'q' => 'Is water in my crawl space covered by insurance?',
-        'a' => 'A burst pipe under the house is often covered. Groundwater seepage and outside flooding usually are not.',
+        'q' => 'Does insurance cover water in a crawl space?',
+        'a' => 'A burst pipe under the house is often covered by a homeowners policy. Groundwater seepage and outside flooding usually are not.',
         'links' => 
         array (
         ),
       ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Pumps for tight crawl spaces',
+      1 => 'Wet insulation pulled out',
+      2 => 'Joist moisture readings',
+      3 => 'Phones answered 24/7',
     ),
   ),
   '/water-heater-leak-cleanup-acworth-ga' => 
