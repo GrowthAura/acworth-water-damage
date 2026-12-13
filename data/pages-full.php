@@ -1650,13 +1650,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'service',
     'tab' => 4,
-    'meta_title' => 'Burst Pipe Water Damage Acworth GA | 24/7 Emergency Cleanup',
-    'meta_description' => 'Burst pipe flooding your Acworth home? 24/7 water removal & drying for 30101 & 30102. Call (470) 672-2095 now.',
+    'meta_title' => 'Burst Pipe Water Damage Acworth GA | 24/7 Cleanup & Drying',
+    'meta_description' => 'Pipe burst or froze in your Acworth home? 24/7 water removal, wet ceiling and wall drying and repairs for 30101 & 30102. Call (470) 672-2095.',
     'eyebrow' => 'BURST PIPE CLEANUP • ACWORTH, GEORGIA',
     'h1' => '24/7 Burst Pipe Water Damage Cleanup in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'A burst pipe can put gallons of water into your floors, walls and ceilings every minute. Our crew handles the cleanup from the first call: water extraction, opening wet walls, structural drying and repairs for homes across Acworth 30101 and 30102, from frozen attic lines to split supply hoses. Call now and a crew is dispatched immediately, day or night.',
+      'text' => 'A burst pipe can put gallons of water into your floors, walls and ceilings every minute. Our crew handles the cleanup from the first call: water extraction, opening wet walls, structural drying and repairs for homes across Acworth 30101 and 30102, from frozen attic lines to split supply hoses. Shut the main valve, then call (470) 672-2095 and we\'ll start on the water.',
       'links' => 
       array (
       ),
@@ -1691,10 +1691,30 @@ $FULL_PAGES = array (
       ),
       3 => 
       array (
+        'kind' => 'para',
+        'text' => 'Once the valve is closed, standing water comes out first. See emergency water extraction in Acworth. Water dripping through a ceiling below? See ceiling water damage repair in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 62,
+          ),
+          1 => 
+          array (
+            'anchor' => 'ceiling water damage repair in Acworth',
+            'href' => '/ceiling-water-damage-repair-acworth-ga',
+            'pos' => 145,
+          ),
+        ),
+      ),
+      4 => 
+      array (
         'kind' => 'h2',
         'text' => 'Where do pipes burst in Acworth homes?',
       ),
-      4 => 
+      5 => 
       array (
         'kind' => 'para',
         'text' => 'Many Acworth homes were built in the 1980s and 1990s, in neighborhoods like Bells Ferry Place, Bennett Farms and Abbotts Glen, and their plumbing runs through spaces that get cold:',
@@ -1702,7 +1722,7 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      5 => 
+      6 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -1742,58 +1762,57 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          5 => 
+        ),
+      ),
+      7 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Attic leaks do the most damage, because the water comes down through ceiling drywall, insulation and light fixtures into the rooms below.',
+        'links' => 
+        array (
+        ),
+      ),
+      8 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Is it a frozen pipe or a failed supply line?',
+      ),
+      9 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
           array (
-            'text' => 'Frozen pipes in attic areas are especially costly, because the water comes down through ceiling drywall, insulation and light fixtures into the rooms below.',
+            'text' => 'Frozen pipe burst: ice splits the pipe, and water runs once it thaws, often hours after the cold snap',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Supply line failure: a hose to a toilet, sink, washer or ice maker ruptures, any day and often without warning',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Fitting or joint failure: a crimp ring, solder joint or compression fitting lets go, often in older plumbing',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Pinhole leak: a slow drip inside a wall that shows up weeks later as stains, odor or a high water bill',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      6 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Frozen pipe burst vs. supply line failure',
-      ),
-      7 => 
-      array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Cause',
-          1 => 'How it happens',
-          2 => 'When it shows up',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Frozen pipe burst',
-            1 => 'Ice expands and splits the pipe; water flows once it thaws',
-            2 => 'Often hours after the cold snap, when temperatures rise',
-          ),
-          1 => 
-          array (
-            0 => 'Supply line failure',
-            1 => 'Braided or rubber hose to a toilet, sink, washer or ice maker ruptures',
-            2 => 'Any time, often with no warning',
-          ),
-          2 => 
-          array (
-            0 => 'Fitting or joint failure',
-            1 => 'Crimp ring, solder joint or compression fitting lets go',
-            2 => 'Any time, often in older plumbing',
-          ),
-          3 => 
-          array (
-            0 => 'Pinhole leak',
-            1 => 'Small leak that runs slowly inside a wall',
-            2 => 'Weeks later: stains, odor, high water bill',
-          ),
-        ),
-      ),
-      8 => 
+      10 => 
       array (
         'kind' => 'para',
         'text' => 'A frozen pipe burst in Acworth usually reveals itself as the day warms up, which is why many calls come mid-morning after an overnight freeze. Supply line failure can happen any day of the year.',
@@ -1801,19 +1820,19 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      9 => 
+      11 => 
       array (
         'kind' => 'h2',
         'text' => 'How does burst pipe cleanup in Acworth, GA work?',
       ),
-      10 => 
+      12 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Dispatch: a crew is dispatched immediately with extraction and drying equipment.',
+            'text' => 'Answer the call: we talk you through the shut-off on the phone and head out with extraction and drying equipment.',
             'links' => 
             array (
             ),
@@ -1860,29 +1879,22 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          7 => 
-          array (
-            'text' => 'The broken pipe itself is repaired by a plumber; our crew handles the water damage around it. See emergency water extraction in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'emergency water extraction in Acworth',
-                'href' => '/emergency-water-extraction-acworth-ga',
-                'pos' => 98,
-                'status' => 'kept',
-                'truncated' => false,
-              ),
-            ),
-          ),
         ),
       ),
-      11 => 
+      13 => 
+      array (
+        'kind' => 'para',
+        'text' => 'The broken pipe itself is fixed by a plumber, and our crew handles the water damage around it: floors, walls, ceilings and insulation.',
+        'links' => 
+        array (
+        ),
+      ),
+      14 => 
       array (
         'kind' => 'h2',
         'text' => 'Signs of a hidden pipe leak in your Acworth home',
       ),
-      12 => 
+      15 => 
       array (
         'kind' => 'para',
         'text' => 'Not every pipe leak water damage case in Acworth starts with a burst. Slow leaks hide inside walls and under floors:',
@@ -1890,7 +1902,7 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      13 => 
+      16 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -1944,29 +1956,28 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          7 => 
+        ),
+      ),
+      17 => 
+      array (
+        'kind' => 'para',
+        'text' => 'A leak under a concrete floor has its own steps. See slab leak and hidden leak water damage in Acworth.',
+        'links' => 
+        array (
+          0 => 
           array (
-            'text' => 'See slab leak and hidden leak water damage in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'slab leak and hidden leak',
-                'href' => '/slab-leak-water-damage-acworth-ga',
-                'pos' => 4,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
-            ),
+            'anchor' => 'slab leak and hidden leak water damage in Acworth',
+            'href' => '/slab-leak-water-damage-acworth-ga',
+            'pos' => 53,
           ),
         ),
       ),
-      14 => 
+      18 => 
       array (
         'kind' => 'h2',
         'text' => 'Who pays for a burst pipe: you or Cobb County?',
       ),
-      15 => 
+      19 => 
       array (
         'kind' => 'para',
         'text' => 'Cobb County Water System is responsible for the public water mains. Pipes on your side of the meter, inside and outside the house, belong to the homeowner. If the break is in the street or at the main, call Cobb Water\'s Emergency Dispatch at 770-419-6201.',
@@ -1974,70 +1985,62 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      16 => 
+      20 => 
       array (
         'kind' => 'para',
-        'text' => 'If a burst pipe on your property drove your water bill up, Cobb County Water System has a leak credit policy:',
+        'text' => 'If a burst pipe on your property drove your water bill up, Cobb County Water System may give a partial credit:',
         'links' => 
         array (
         ),
       ),
-      17 => 
+      21 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'A partial credit once in a rolling 12-month period',
+            'text' => 'Once in any 12-month span',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Covers no more than two affected billing months',
+            'text' => 'Only after the repair is documented, so keep the plumber\'s receipt',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Requires a plumbing repair receipt or proof of the repair',
+            'text' => 'For water that leaked out and didn\'t go down the sewer',
             'links' => 
             array (
-            ),
-          ),
-          3 => 
-          array (
-            'text' => 'You still pay the bill while the credit is processed',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'text' => 'Save every receipt from the plumber and the restoration work. See Cobb County water leak credit guide',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'Cobb County water leak credit',
-                'href' => '/resources/cobb-county-water-leak-credit',
-                'pos' => 66,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
             ),
           ),
         ),
       ),
-      18 => 
+      22 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Details in our Cobb County water leak credit guide.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'Cobb County water leak credit guide',
+            'href' => '/resources/cobb-county-water-leak-credit',
+            'pos' => 15,
+          ),
+        ),
+      ),
+      23 => 
       array (
         'kind' => 'h2',
         'text' => 'Does homeowners insurance cover burst pipe water damage in Acworth?',
       ),
-      19 => 
+      24 => 
       array (
         'kind' => 'para',
         'text' => 'Most Georgia homeowners policies cover sudden and accidental burst pipes, including the water damage to walls, floors and ceilings. What often isn\'t covered:',
@@ -2045,7 +2048,7 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      20 => 
+      25 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -2071,29 +2074,28 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          3 => 
+        ),
+      ),
+      26 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Photos, moisture readings and drying logs from the job back up the claim. See water damage insurance claim help in Acworth.',
+        'links' => 
+        array (
+          0 => 
           array (
-            'text' => 'Document everything with photos and keep moisture readings and drying logs. See water damage insurance claim help in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'water damage insurance claim help',
-                'href' => '/water-damage-insurance-claim-acworth-ga',
-                'pos' => 80,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
-            ),
+            'anchor' => 'water damage insurance claim help in Acworth',
+            'href' => '/water-damage-insurance-claim-acworth-ga',
+            'pos' => 78,
           ),
         ),
       ),
-      21 => 
+      27 => 
       array (
         'kind' => 'h2',
         'text' => 'Burst pipes in vacant lake homes and second homes',
       ),
-      22 => 
+      28 => 
       array (
         'kind' => 'para',
         'text' => 'Second homes near Lake Allatoona and homes left empty over the holidays are the riskiest. A pipe can freeze, split and run for days before anyone notices, soaking multiple floors and starting mold. If a home will sit empty in winter:',
@@ -2101,7 +2103,7 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      23 => 
+      29 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -2136,28 +2138,26 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      24 => 
+      30 => 
       array (
         'kind' => 'para',
-        'text' => 'When bringing a winterized home back into use, follow the right steps. Cobb County Water System warns that restoring water to a home that wasn\'t properly de-winterized can cause leaking pipes. See Lake Allatoona water damage restoration',
+        'text' => 'When bringing a winterized home back into use, follow the right steps. Cobb County Water System warns that restoring water to a home that wasn\'t properly de-winterized can cause leaking pipes. See high water and lake home basements',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'Lake Allatoona water damage restoration',
-            'href' => '/lake-allatoona-water-damage',
+            'anchor' => 'high water and lake home basements',
+            'href' => '/resources/lake-allatoona-high-water-basement',
             'pos' => 197,
-            'status' => 'kept',
-            'truncated' => false,
           ),
         ),
       ),
-      25 => 
+      31 => 
       array (
         'kind' => 'h2',
         'text' => 'How to prevent the next burst pipe',
       ),
-      26 => 
+      32 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -2204,37 +2204,78 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          6 => 
+        ),
+      ),
+      33 => 
+      array (
+        'kind' => 'para',
+        'text' => 'More cold-weather steps in frozen pipe prevention for Acworth homes.',
+        'links' => 
+        array (
+          0 => 
           array (
-            'text' => 'See frozen pipe prevention for Acworth homes',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'frozen pipe prevention for Acworth',
-                'href' => '/resources/acworth-frozen-pipe-prevention',
-                'pos' => 4,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
-            ),
+            'anchor' => 'frozen pipe prevention for Acworth homes',
+            'href' => '/resources/acworth-frozen-pipe-prevention',
+            'pos' => 27,
           ),
         ),
       ),
-      27 => 
+      34 => 
       array (
         'kind' => 'h2',
-        'text' => 'How much does burst pipe cleanup cost in Acworth?',
+        'text' => 'What makes a burst pipe cleanup bigger or smaller?',
       ),
-      28 => 
+      35 => 
       array (
         'kind' => 'para',
-        'text' => 'A small leak caught quickly may only need extraction and a few days of drying, which keeps it near the lower end. A burst pipe that soaked a ceiling and two floors often lands in the typical $1,400 to $3,800 range for mitigation, with ceiling and drywall repair on top. Pipes that ran for days in a vacant home can cost much more.',
+        'text' => 'A pipe caught in minutes is a much smaller job than one that ran overnight.',
         'links' => 
         array (
         ),
       ),
-      29 => 
+      36 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'How long the water ran before the valve was closed',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Whether it came through a ceiling or stayed on one floor',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'How much drywall, insulation and flooring got soaked',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'How many days the drying takes',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Whether mold had time to start',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      37 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Burst Pipe Water Damage FAQs',
@@ -2267,7 +2308,7 @@ $FULL_PAGES = array (
           3 => 
           array (
             'q' => 'Will mold grow after a burst pipe?',
-            'a' => 'It can within 24 to 48 hours if wet materials aren\'t dried. Fast extraction and measured drying are the best prevention. See mold remediation in Acworth',
+            'a' => 'It can within 24 to 48 hours if wet materials aren\'t dried. Fast extraction and measured drying are the best prevention. See mold remediation in Acworth.',
             'links' => 
             array (
               0 => 
@@ -2275,8 +2316,6 @@ $FULL_PAGES = array (
                 'anchor' => 'mold remediation in Acworth',
                 'href' => '/mold-remediation-acworth-ga',
                 'pos' => 125,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
@@ -2288,17 +2327,25 @@ $FULL_PAGES = array (
             array (
             ),
           ),
+          5 => 
+          array (
+            'q' => 'Where is the main water shut-off in most Acworth homes?',
+            'a' => 'Usually where the water line enters the house: a basement, utility room, garage, crawl space access or near the water heater. Many homes also have a shut-off in the meter box by the street.',
+            'links' => 
+            array (
+            ),
+          ),
         ),
       ),
-      30 => 
+      38 => 
       array (
         'kind' => 'h2',
         'text' => 'Pipe burst in your Acworth home right now?',
       ),
-      31 => 
+      39 => 
       array (
         'kind' => 'para',
-        'text' => 'Shut off the main water valve and call. Our burst pipe cleanup crew in Acworth, GA is ready 24/7 for frozen pipes, supply line failures and hidden leaks across 30101 and 30102. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'Close the main valve first, then pick up the phone. Our burst pipe crew covers Acworth 30101 and 30102 day and night for frozen lines, split supply hoses and leaks hiding in walls. Call (470) 672-2095 and we\'ll talk you through the next few minutes.',
         'links' => 
         array (
         ),
@@ -2333,17 +2380,9 @@ $FULL_PAGES = array (
       3 => 
       array (
         'q' => 'Will mold grow after a burst pipe?',
-        'a' => 'It can within 24 to 48 hours if wet materials aren\'t dried. Fast extraction and measured drying are the best prevention. See mold remediation in Acworth',
+        'a' => 'It can within 24 to 48 hours if wet materials aren\'t dried. Fast extraction and measured drying are the best prevention.',
         'links' => 
         array (
-          0 => 
-          array (
-            'anchor' => 'mold remediation in Acworth',
-            'href' => '/mold-remediation-acworth-ga',
-            'pos' => 125,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
         ),
       ),
       4 => 
@@ -2354,6 +2393,21 @@ $FULL_PAGES = array (
         array (
         ),
       ),
+      5 => 
+      array (
+        'q' => 'Where is the main water shut-off in most Acworth homes?',
+        'a' => 'Usually where the water line enters the house: a basement, utility room, garage, crawl space access or near the water heater. Many homes also have a shut-off in the meter box by the street.',
+        'links' => 
+        array (
+        ),
+      ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Frozen pipe calls 24/7',
+      1 => 'Ceiling and wall drying',
+      2 => 'Plumber-ready leak isolation',
+      3 => 'Photos for your claim',
     ),
   ),
   '/flooded-basement-cleanup-acworth-ga' => 
