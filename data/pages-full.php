@@ -12736,13 +12736,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'service',
     'tab' => 26,
-    'meta_title' => 'Fire and Water Damage Restoration Acworth GA | 24/7 Response',
-    'meta_description' => 'Fire, smoke & firefighting water damage in Acworth, GA 30101 & 30102? 24/7 cleanup. Call (470) 672-2095 now.',
+    'meta_title' => 'Fire Damage Restoration Acworth GA | Smoke, Soot & Water',
+    'meta_description' => 'Fire damage restoration in Acworth, GA: board-up, firefighting water removal, soot cleanup and smoke odor treatment for homes and businesses in 30101 & 30102. Call (470) 672-2095.',
     'eyebrow' => 'FIRE & WATER DAMAGE • ACWORTH, GEORGIA',
-    'h1' => '24/7 Fire Damage Restoration in Acworth, GA',
+    'h1' => 'Fire Damage Restoration in Acworth, GA: Smoke, Soot and Water',
     'intro' => 
     array (
-      'text' => 'After a fire, the flames are only part of the damage. Smoke and soot spread through the house, and the water used to put the fire out soaks floors, walls and ceilings. Our crew secures the property, removes water, cleans soot, treats smoke odor and restores what was damaged for homes and businesses across Acworth 30101 and 30102. Call now and a crew is dispatched immediately, day or night.',
+      'text' => 'Once the fire trucks leave, three kinds of damage are left in the house: what burned, the soot and smoke that drifted into every room, and the water used to put the fire out. We board up and tarp the property, pull out the firefighting water, clean the soot, treat the smoke smell and rebuild for homes and businesses in Acworth 30101 and 30102. When the fire department clears the house, call (470) 672-2095 and we\'ll talk you through the first steps.',
       'links' => 
       array (
       ),
@@ -12757,12 +12757,12 @@ $FULL_PAGES = array (
       0 => 
       array (
         'kind' => 'h2',
-        'text' => 'Why does a house fire in Acworth also leave water damage behind?',
+        'text' => 'What does fire damage restoration in Acworth include?',
       ),
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'Firefighting water soaks walls, floors and insulation, so after a fire the home needs water extraction and drying as well as soot cleanup.',
+        'text' => 'Fire damage restoration covers securing the home, removing the firefighting water, cleaning soot, removing smoke odor and rebuilding what burned. Water and soot both need attention in the first day or two.',
         'links' => 
         array (
         ),
@@ -12770,208 +12770,204 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'Fire hoses put out a lot of water fast, and sprinkler systems add more. That water runs through ceilings, soaks insulation and pools on floors, often in rooms the fire never reached. Left alone, it leads to mold and structural damage on top of the fire loss. That\'s why fire damage restoration in Acworth starts with two things at once: stopping water damage and stopping smoke and soot from causing more harm.',
+        'text' => 'The water from hoses and sprinklers runs through ceilings and into rooms the fire never touched, and wet drywall and insulation can grow mold within 24 to 48 hours. Soot is acidic, so it can stain and etch surfaces the longer it sits. That\'s why the work on water and soot starts together, not one after the other.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'kind' => 'h3',
-        'text' => 'Fire & Water Damage Quick Answers',
-      ),
-      4 => 
-      array (
-        'kind' => 'defs',
-        'items' => 
+        'kind' => 'para',
+        'text' => 'Rooms soaked from the hoses? See emergency water extraction in Acworth. Insurance questions? See water damage insurance claim help in Acworth.',
+        'links' => 
         array (
           0 => 
           array (
-            'label' => 'Three problems',
-            'text' => 'fire damage, smoke and soot, and firefighting water',
-            'links' => 
-            array (
-            ),
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 33,
           ),
           1 => 
           array (
-            'label' => 'First step',
-            'text' => 'wait for the fire department to clear the home before going in',
-            'links' => 
-            array (
-            ),
-          ),
-          2 => 
-          array (
-            'label' => 'Water urgency',
-            'text' => 'mold can start within 24 to 48 hours in wet materials',
-            'links' => 
-            array (
-            ),
-          ),
-          3 => 
-          array (
-            'label' => 'Soot urgency',
-            'text' => 'soot is acidic and can stain and corrode surfaces over time',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'label' => 'Smoke odor',
-            'text' => 'needs cleaning of surfaces and air, not just air fresheners',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'label' => 'Insurance',
-            'text' => 'fire is generally covered by standard homeowners policies; check your policy',
-            'links' => 
-            array (
-            ),
+            'anchor' => 'water damage insurance claim help in Acworth',
+            'href' => '/water-damage-insurance-claim-acworth-ga',
+            'pos' => 97,
           ),
         ),
       ),
-      5 => 
+      4 => 
       array (
         'kind' => 'h2',
-        'text' => 'Firefighting water: the hidden half of a fire loss',
+        'text' => 'First steps after a fire in your Acworth home',
       ),
-      6 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Firefighting water damage follows the same rules as any water loss: extract it, dry it and remove materials that can\'t be saved. Because it mixes with soot and debris, it\'s dirtier than clean tap water.',
-        'links' => 
-        array (
-        ),
-      ),
-      7 => 
+      5 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Standing water is extracted from every level',
+            'text' => 'Go back in only when the fire department says it\'s safe.',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Soaked insulation and ceiling drywall are removed',
+            'text' => 'Call your insurance company and write down the claim number.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Wet carpet and pad are usually removed after a fire',
+            'text' => 'Leave the HVAC off, so soot doesn\'t travel through the ducts.',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Floors, walls and framing are dried with dehumidifiers and air movers',
+            'text' => 'Don\'t wipe soot off walls or furniture, because it smears and sets.',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Moisture is monitored until materials are dry',
+            'text' => 'Take photos of every room before anything is moved.',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'See water mitigation in Acworth',
+            'text' => 'Take out valuables and medicines only if it\'s safe to do so.',
             'links' => 
             array (
-              0 => 
-              array (
-                'anchor' => 'water mitigation in Acworth',
-                'href' => '/water-mitigation-acworth-ga',
-                'pos' => 4,
-                'status' => 'kept',
-                'truncated' => false,
-              ),
+            ),
+          ),
+          6 => 
+          array (
+            'text' => 'Get the openings boarded up and the water removed to stop more damage.',
+            'links' => 
+            array (
             ),
           ),
         ),
       ),
-      8 => 
+      6 => 
       array (
         'kind' => 'h2',
-        'text' => 'Soot cleanup and smoke damage cleanup in Acworth',
+        'text' => 'The water left behind by firefighting',
       ),
-      9 => 
+      7 => 
       array (
         'kind' => 'para',
-        'text' => 'Soot is fine, oily and acidic. It settles on walls, ceilings, cabinets and belongings and can stain and corrode surfaces if it stays. Smoke damage cleanup in Acworth depends on what burned:',
+        'text' => 'Firefighting water is treated like any other water loss, except it\'s dirtier, because it carries soot, ash and debris.',
         'links' => 
         array (
         ),
       ),
-      10 => 
+      8 => 
       array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Smoke type',
-          1 => 'What it\'s like',
-          2 => 'Cleaning approach',
-        ),
-        'rows' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
           0 => 
           array (
-            0 => 'Dry smoke',
-            1 => 'Fast, hot fires; powdery soot',
-            2 => 'Dry sponge cleaning, HEPA vacuuming',
+            'text' => 'Standing water is pulled out on every floor',
+            'links' => 
+            array (
+            ),
           ),
           1 => 
           array (
-            0 => 'Wet smoke',
-            1 => 'Low, smoldering fires; sticky, smeary residue',
-            2 => 'Specialized cleaners, more labor',
+            'text' => 'Wet ceiling drywall and insulation come out',
+            'links' => 
+            array (
+            ),
           ),
           2 => 
           array (
-            0 => 'Protein residue',
-            1 => 'Kitchen fires; nearly invisible film, strong odor',
-            2 => 'Degreasing cleaners, odor treatment',
+            'text' => 'Carpet and pad soaked with sooty water are usually removed',
+            'links' => 
+            array (
+            ),
           ),
           3 => 
           array (
-            0 => 'Fuel or oil residue',
-            1 => 'Furnace puff-backs; dense black soot',
-            2 => 'Specialty cleaning',
+            'text' => 'Framing and subfloors are dried with dehumidifiers and air movers',
+            'links' => 
+            array (
+            ),
           ),
+          4 => 
+          array (
+            'text' => 'Moisture readings are taken until each material is dry',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      9 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Soot and smoke cleanup depends on what burned',
+      ),
+      10 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Different fires leave different residue, and the wrong cleaner can push soot deeper. So we test a spot before cleaning.',
+        'links' => 
+        array (
         ),
       ),
       11 => 
       array (
-        'kind' => 'para',
-        'text' => 'The wrong cleaning method can smear soot deeper into surfaces, so testing comes before scrubbing.',
-        'links' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
+          0 => 
+          array (
+            'text' => 'Dry smoke: hot, fast fires leave a powdery soot that comes off with dry sponges and HEPA vacuums',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Wet smoke: slow, smoldering fires leave a sticky, smeary film that takes more work and stronger cleaners',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Protein residue: kitchen fires leave a film you can barely see, with a strong smell, that needs degreasers and odor treatment',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Fuel oil soot: a furnace puff-back can coat the whole house in heavy black soot that needs specialty cleaning',
+            'links' => 
+            array (
+            ),
+          ),
         ),
       ),
       12 => 
       array (
         'kind' => 'h2',
-        'text' => 'Smoke odor removal',
+        'text' => 'Getting the smoke smell out',
       ),
       13 => 
       array (
         'kind' => 'para',
-        'text' => 'Smoke odor gets into drywall, insulation, carpet, fabrics and HVAC systems. Smoke odor removal usually combines:',
+        'text' => 'Smoke smell soaks into drywall, insulation, carpet, fabric and ductwork. Air fresheners only hide it for a while. Removing it takes:',
         'links' => 
         array (
         ),
@@ -12983,49 +12979,42 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'text' => 'Removing materials that can\'t be cleaned',
+            'text' => 'Taking out materials that can\'t be cleaned',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Cleaning every surface soot touched',
+            'text' => 'Cleaning every surface the soot reached',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'HEPA air scrubbing to remove fine particles',
+            'text' => 'HEPA air scrubbers to pull fine particles from the air',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Thermal fogging or hydroxyl treatment to neutralize odor',
+            'text' => 'Thermal fogging or hydroxyl treatment where the smell has gone into the structure',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Cleaning or replacing HVAC filters and checking ductwork',
+            'text' => 'Changing HVAC filters and checking the ducts',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Sealing cleaned framing with odor-blocking primer before rebuild',
-            'links' => 
-            array (
-            ),
-          ),
-          6 => 
-          array (
-            'text' => 'Air fresheners only cover the smell for a short time; the source has to be cleaned or removed.',
+            'text' => 'Sealing cleaned framing with an odor-blocking primer before new drywall goes up',
             'links' => 
             array (
             ),
@@ -13035,185 +13024,35 @@ $FULL_PAGES = array (
       15 => 
       array (
         'kind' => 'h2',
-        'text' => 'How does fire and water damage restoration work?',
+        'text' => 'Kitchen fires and puff-backs',
       ),
       16 => 
       array (
-        'kind' => 'bullets',
-        'items' => 
+        'kind' => 'para',
+        'text' => 'Plenty of fires never reach the frame of the house. A grease fire on the stove, a small electrical fire or a furnace puff-back can still leave every room smelling of smoke and coated in film. These jobs are mostly soot and odor work, and they still need proper cleaning, because kitchen residue is hard to see and puff-back soot spreads everywhere.',
+        'links' => 
         array (
-          0 => 
-          array (
-            'text' => 'Dispatch: a crew is dispatched immediately.',
-            'links' => 
-            array (
-            ),
-          ),
-          1 => 
-          array (
-            'text' => 'Secure the property: board-up of windows and doors, roof tarping where needed.',
-            'links' => 
-            array (
-            ),
-          ),
-          2 => 
-          array (
-            'text' => 'Water extraction and drying from firefighting water.',
-            'links' => 
-            array (
-            ),
-          ),
-          3 => 
-          array (
-            'text' => 'Remove debris and materials too damaged to save.',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'text' => 'Soot cleanup on walls, ceilings and surfaces.',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'text' => 'Contents handling: salvageable belongings are cleaned or documented.',
-            'links' => 
-            array (
-            ),
-          ),
-          6 => 
-          array (
-            'text' => 'Smoke odor removal throughout the home.',
-            'links' => 
-            array (
-            ),
-          ),
-          7 => 
-          array (
-            'text' => 'Rebuild: drywall, insulation, flooring and finishes restored.',
-            'links' => 
-            array (
-            ),
-          ),
         ),
       ),
       17 => 
       array (
         'kind' => 'h2',
-        'text' => 'What to do after a fire in your Acworth home',
+        'text' => 'Does homeowners insurance cover fire damage?',
       ),
       18 => 
       array (
-        'kind' => 'bullets',
-        'items' => 
+        'kind' => 'para',
+        'text' => 'Standard Georgia homeowners policies generally cover fire, smoke and the water used to fight the fire. Many also pay for a place to stay while the home can\'t be lived in, under additional living expense coverage. Limits and deductibles vary, so check your own policy. We keep photos, moisture logs and a room-by-room list to support the claim.',
+        'links' => 
         array (
-          0 => 
-          array (
-            'text' => 'Wait for the fire department to say it\'s safe to go in.',
-            'links' => 
-            array (
-            ),
-          ),
-          1 => 
-          array (
-            'text' => 'Contact your insurer right away.',
-            'links' => 
-            array (
-            ),
-          ),
-          2 => 
-          array (
-            'text' => 'Don\'t turn on the HVAC, which can spread soot through the ducts.',
-            'links' => 
-            array (
-            ),
-          ),
-          3 => 
-          array (
-            'text' => 'Don\'t wipe soot off walls or furniture; it can smear and set.',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'text' => 'Photograph everything before cleanup.',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'text' => 'Remove valuables only if it\'s safe.',
-            'links' => 
-            array (
-            ),
-          ),
-          6 => 
-          array (
-            'text' => 'Call for board-up and water removal to stop further damage.',
-            'links' => 
-            array (
-            ),
-          ),
         ),
       ),
       19 => 
       array (
         'kind' => 'h2',
-        'text' => 'Kitchen fires and smaller fires',
-      ),
-      20 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Not every fire is a total loss. Kitchen fires, small electrical fires and furnace puff-backs can fill a home with soot and odor while doing little structural damage. These still need professional soot cleanup, because protein residue from kitchen fires is nearly invisible and holds a strong odor, and puff-back soot can coat an entire house.',
-        'links' => 
-        array (
-        ),
-      ),
-      21 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How much does fire and water damage restoration cost in Acworth?',
-      ),
-      22 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Cost depends on how much of the home was affected by fire, smoke and water. A small kitchen fire with soot cleanup costs far less than a structure fire with water throughout. Larger fire losses often run well into five figures once rebuilding is included.',
-        'links' => 
-        array (
-        ),
-      ),
-      23 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Is fire damage covered by insurance?',
-      ),
-      24 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Standard Georgia homeowners policies generally cover fire, smoke and the water damage from putting the fire out, along with temporary living costs under additional living expense coverage. Check your policy for limits and deductibles. See water damage insurance claim help in Acworth',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'water damage insurance claim help',
-            'href' => '/water-damage-insurance-claim-acworth-ga',
-            'pos' => 239,
-            'status' => 'kept',
-            'truncated' => true,
-          ),
-        ),
-      ),
-      25 => 
-      array (
-        'kind' => 'h2',
         'text' => 'Related services',
       ),
-      26 => 
+      20 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -13228,8 +13067,6 @@ $FULL_PAGES = array (
                 'anchor' => 'Emergency water extraction in Acworth',
                 'href' => '/emergency-water-extraction-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
@@ -13243,100 +13080,81 @@ $FULL_PAGES = array (
                 'anchor' => 'Mold remediation in Acworth',
                 'href' => '/mold-remediation-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
           2 => 
           array (
-            'text' => 'Water damage repair in Acworth',
+            'text' => 'Storm water damage cleanup in Acworth (Purana "Water damage repair" link hatayein, woh page homepage mein merge ho raha hai.)',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'Water damage repair in Acworth',
-                'href' => '/water-damage-repair-acworth-ga',
-                'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
-              ),
-            ),
-          ),
-          3 => 
-          array (
-            'text' => 'Storm water damage cleanup in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'Storm water damage cleanup in',
+                'anchor' => 'Storm water damage cleanup in Acworth',
                 'href' => '/storm-roof-leak-water-damage-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => true,
               ),
             ),
           ),
         ),
       ),
-      27 => 
+      21 => 
       array (
         'kind' => 'faq_section',
-        'h2' => 'Fire and Water Damage FAQs',
+        'h2' => 'Fire Damage Restoration FAQs',
         'items' => 
         array (
           0 => 
           array (
-            'q' => 'How soon should soot be cleaned?',
-            'a' => 'As soon as possible. Soot is acidic and can permanently stain and corrode surfaces if left for days.',
+            'q' => 'How soon should soot be cleaned after a fire?',
+            'a' => 'As soon as possible. Soot is acidic, and left for days it can stain and etch surfaces for good.',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'q' => 'Can smoke smell be removed?',
-            'a' => 'Yes, by removing damaged materials, cleaning surfaces, scrubbing the air and treating odor at the source.',
+            'q' => 'Why is there water damage after a house fire?',
+            'a' => 'Fire hoses and sprinklers put a lot of water into the home, and it soaks floors, walls and ceilings, even in rooms the fire didn\'t reach.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'q' => 'Do I need to dry my home after a fire?',
-            'a' => 'Yes. Firefighting water soaks the structure, and it needs extraction and drying to prevent mold.',
+            'q' => 'Can the smoke smell really be removed?',
+            'a' => 'Yes. It takes removing damaged materials, cleaning every surface, scrubbing the air and treating the odor where it has soaked in.',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'q' => 'Can I stay in my home after a fire?',
-            'a' => 'Only if the fire department and your insurer say it\'s safe. Smoke and soot can make even undamaged rooms unhealthy.',
+            'q' => 'Is it safe to stay in the house after a small fire?',
+            'a' => 'Only once the fire department says so. Smoke and soot can make rooms unhealthy even when they look undamaged.',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'q' => 'Can my belongings be saved?',
-            'a' => 'Many can be cleaned, especially hard items. Porous items with heavy smoke damage may need to be replaced.',
+            'q' => 'Can my belongings be cleaned?',
+            'a' => 'Many hard items can be. Soft items with heavy smoke damage may need to be replaced and listed for the insurance claim.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      28 => 
+      22 => 
       array (
         'kind' => 'h2',
-        'text' => 'Fire and water damage in your Acworth home?',
+        'text' => 'Smoke, soot or water damage after a fire in Acworth?',
       ),
-      29 => 
+      23 => 
       array (
         'kind' => 'para',
-        'text' => 'Stop the damage from spreading. Our fire and water damage crew in Acworth, GA is ready 24/7 for firefighting water, soot cleanup and smoke odor removal across 30101 and 30102. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'Once the fire department has cleared the house, call (470) 672-2095. We\'ll secure the property and start on the water and soot the same day, across Acworth 30101 and 30102.',
         'links' => 
         array (
         ),
@@ -13346,46 +13164,53 @@ $FULL_PAGES = array (
     array (
       0 => 
       array (
-        'q' => 'How soon should soot be cleaned?',
-        'a' => 'As soon as possible. Soot is acidic and can permanently stain and corrode surfaces if left for days.',
+        'q' => 'How soon should soot be cleaned after a fire?',
+        'a' => 'As soon as possible. Soot is acidic, and left for days it can stain and etch surfaces for good.',
         'links' => 
         array (
         ),
       ),
       1 => 
       array (
-        'q' => 'Can smoke smell be removed?',
-        'a' => 'Yes, by removing damaged materials, cleaning surfaces, scrubbing the air and treating odor at the source.',
+        'q' => 'Why is there water damage after a house fire?',
+        'a' => 'Fire hoses and sprinklers put a lot of water into the home, and it soaks floors, walls and ceilings, even in rooms the fire didn\'t reach.',
         'links' => 
         array (
         ),
       ),
       2 => 
       array (
-        'q' => 'Do I need to dry my home after a fire?',
-        'a' => 'Yes. Firefighting water soaks the structure, and it needs extraction and drying to prevent mold.',
+        'q' => 'Can the smoke smell really be removed?',
+        'a' => 'Yes. It takes removing damaged materials, cleaning every surface, scrubbing the air and treating the odor where it has soaked in.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'q' => 'Can I stay in my home after a fire?',
-        'a' => 'Only if the fire department and your insurer say it\'s safe. Smoke and soot can make even undamaged rooms unhealthy.',
+        'q' => 'Is it safe to stay in the house after a small fire?',
+        'a' => 'Only once the fire department says so. Smoke and soot can make rooms unhealthy even when they look undamaged.',
         'links' => 
         array (
         ),
       ),
       4 => 
       array (
-        'q' => 'Can my belongings be saved?',
-        'a' => 'Many can be cleaned, especially hard items. Porous items with heavy smoke damage may need to be replaced.',
+        'q' => 'Can my belongings be cleaned?',
+        'a' => 'Many hard items can be. Soft items with heavy smoke damage may need to be replaced and listed for the insurance claim.',
         'links' => 
         array (
         ),
       ),
     ),
     'nav' => 'Fire Damage Restoration',
+    'trust' => 
+    array (
+      0 => 'Board-up and roof tarping',
+      1 => 'Firefighting water removed',
+      2 => 'Soot tested before cleaning',
+      3 => 'Photo records for your insurer',
+    ),
   ),
   '/locations/kennesaw-ga' => 
   array (
