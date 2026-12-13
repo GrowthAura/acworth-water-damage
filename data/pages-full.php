@@ -13738,13 +13738,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'area',
     'tab' => 27,
-    'meta_title' => 'Emergency Water Damage Restoration Kennesaw GA | 24/7 Crew',
-    'meta_description' => 'Water damage in Kennesaw, GA 30144 or 30152? Crew dispatched 24/7. Call (470) 672-2095 for help now.',
+    'meta_title' => 'Water Damage Repair Kennesaw GA | 24/7 Flood Cleanup',
+    'meta_description' => 'Water damage repairs, flood cleanup and water extraction in Kennesaw, GA 30144 & 30152. Basements, crawl spaces, sewage and storm leaks. Call (470) 672-2095.',
     'eyebrow' => 'EMERGENCY WATER DAMAGE RESTORATION • KENNESAW, GEORGIA',
-    'h1' => 'Emergency Water Damage Restoration in Kennesaw, GA 30144',
+    'h1' => 'Water Damage Restoration and Repair in Kennesaw, GA',
     'intro' => 
     array (
-      'text' => 'Burst pipe, flooded basement, sewage backup or a ceiling dripping after a storm? Our crew handles water extraction, structural drying, mold prevention and repairs for homes, rentals and businesses across Kennesaw ZIP codes 30144 and 30152, from Town Center to the neighborhoods around Kennesaw Mountain. Call now and a crew is dispatched immediately, day or night, to stop the water and protect your home.',
+      'text' => 'A pipe that let go overnight, a basement that took on water in the last storm or a toilet backing up into the hall bath: we pull the water out, dry the house and repair the drywall, flooring and ceilings it damaged. We work across Kennesaw 30144 and 30152, from Town Center and the Kennesaw State area to homes near Kennesaw Mountain. Shut the water off at the main, then call (470) 672-2095 from wherever you are in Kennesaw.',
       'links' => 
       array (
       ),
@@ -13759,12 +13759,12 @@ $FULL_PAGES = array (
       0 => 
       array (
         'kind' => 'h2',
-        'text' => 'Which Kennesaw areas see basement water after heavy rain near Noonday and Butler Creek?',
+        'text' => 'What water damage repairs do Kennesaw homes need most?',
       ),
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'Homes on low ground near Noonday and Butler Creek and on sloped lots around Kennesaw Mountain see the most basement and crawl space water after heavy storms.',
+        'text' => 'Most Kennesaw calls are for wet drywall, ruined carpet pad, swollen baseboards and stained ceilings after a burst pipe, a basement leak or an upstairs bathroom overflow.',
         'links' => 
         array (
         ),
@@ -13772,645 +13772,376 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'Kennesaw sits on rolling terrain with creeks that drain toward Lake Allatoona, and many homes are built into hillsides with basements or crawl spaces. When heavy rain soaks the clay soil, water pushes into lower levels from the uphill side, and low-lying lots near the creeks collect runoff. Add older plumbing, attic air handlers and finished basements, and you get the mix of calls we see most in Kennesaw.',
+        'text' => 'Repairs only last if the house is dry first. So every job starts with getting the water out and drying the framing, subfloor and wall cavities. Once the readings say dry, we replace the drywall, insulation, trim and flooring that couldn\'t be saved, and match paint and ceiling texture.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'kind' => 'h3',
-        'text' => 'Kennesaw Water Damage Quick Answers',
-      ),
-      4 => 
-      array (
-        'kind' => 'defs',
-        'items' => 
-        array (
-          0 => 
-          array (
-            'label' => 'ZIP codes covered',
-            'text' => '30144 and 30152',
-            'links' => 
-            array (
-            ),
-          ),
-          1 => 
-          array (
-            'label' => 'Response',
-            'text' => 'crew dispatched immediately, 24/7, including nights and holidays',
-            'links' => 
-            array (
-            ),
-          ),
-          2 => 
-          array (
-            'label' => 'Most common calls',
-            'text' => 'flooded basements, burst pipes, AC and appliance leaks, sewage backups',
-            'links' => 
-            array (
-            ),
-          ),
-          3 => 
-          array (
-            'label' => 'Local water features',
-            'text' => 'Noonday Creek, Butler Creek and drainage toward Lake Allatoona',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'label' => 'Mold window',
-            'text' => 'mold can start within 24 to 48 hours on wet materials (EPA)',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'label' => 'Typical drying time',
-            'text' => 'about 3 to 5 days',
-            'links' => 
-            array (
-            ),
-          ),
-        ),
-      ),
-      5 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Water Damage Services in Kennesaw, GA',
-      ),
-      6 => 
-      array (
         'kind' => 'para',
-        'text' => 'Every service below is available 24/7 across Kennesaw 30144 and 30152.',
-        'links' => 
-        array (
-        ),
-      ),
-      7 => 
-      array (
-        'kind' => 'h3',
-        'text' => 'Emergency Water Extraction in Kennesaw',
-      ),
-      8 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Standing water removed from carpet, hardwood, tile and subfloors with truck-mounted and portable extractors. See emergency water extraction',
+        'text' => 'Water still on the floor? See emergency water extraction. Water came in from outside? See flood damage restoration.',
         'links' => 
         array (
           0 => 
           array (
             'anchor' => 'emergency water extraction',
             'href' => '/emergency-water-extraction-acworth-ga',
-            'pos' => 113,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 30,
           ),
-        ),
-      ),
-      9 => 
-      array (
-        'kind' => 'h3',
-        'text' => 'Water Mitigation & Structural Drying in Kennesaw',
-      ),
-      10 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Moisture mapping, commercial dehumidifiers and daily readings until walls, floors and framing are truly dry. See water mitigation',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'water mitigation',
-            'href' => '/water-mitigation-acworth-ga',
-            'pos' => 113,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
-      ),
-      11 => 
-      array (
-        'kind' => 'h3',
-        'text' => 'Flooded Basement Cleanup in Kennesaw',
-      ),
-      12 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Finished, partial and walkout basements pumped out, dried and restored after seepage or sump failure. See flooded basement cleanup',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'flooded basement cleanup',
-            'href' => '/flooded-basement-cleanup-acworth-ga',
-            'pos' => 106,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
-      ),
-      13 => 
-      array (
-        'kind' => 'h3',
-        'text' => 'Burst Pipe Cleanup in Kennesaw',
-      ),
-      14 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Frozen attic and crawl space lines, split supply hoses and failed fittings handled fast. See burst pipe water damage',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'burst pipe water damage',
-            'href' => '/burst-pipe-water-damage-acworth-ga',
-            'pos' => 93,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
-      ),
-      15 => 
-      array (
-        'kind' => 'h3',
-        'text' => 'Flood Damage Restoration in Kennesaw',
-      ),
-      16 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Creek water and storm runoff removed, contaminated materials taken out and every surface sanitized. See flood damage restoration',
-        'links' => 
-        array (
-          0 => 
+          1 => 
           array (
             'anchor' => 'flood damage restoration',
             'href' => '/flood-damage-restoration-acworth-ga',
-            'pos' => 104,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 90,
           ),
         ),
       ),
-      17 => 
-      array (
-        'kind' => 'h3',
-        'text' => 'Sewage Backup Cleanup in Kennesaw',
-      ),
-      18 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Category 3 cleanup with containment, removal and disinfection. See sewage backup cleanup',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'sewage backup cleanup',
-            'href' => '/sewage-backup-cleanup-acworth-ga',
-            'pos' => 67,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
-      ),
-      19 => 
-      array (
-        'kind' => 'h3',
-        'text' => 'Mold Remediation in Kennesaw',
-      ),
-      20 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Containment, HEPA filtration and removal, plus fixing the moisture that caused it. See mold remediation',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'mold remediation',
-            'href' => '/mold-remediation-acworth-ga',
-            'pos' => 87,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
-      ),
-      21 => 
-      array (
-        'kind' => 'h3',
-        'text' => 'Ceiling, AC & Appliance Leak Cleanup in Kennesaw',
-      ),
-      22 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Upstairs bathroom leaks, attic AC overflows and washer or dishwasher leaks dried and repaired. See ceiling water damage repair',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'ceiling water damage repair',
-            'href' => '/ceiling-water-damage-repair-acworth-ga',
-            'pos' => 99,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
-      ),
-      23 => 
-      array (
-        'kind' => 'h3',
-        'text' => 'Crawl Space Water Removal in Kennesaw',
-      ),
-      24 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Standing water under the home pumped out, wet insulation removed and the crawl space dried. See crawl space water removal',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'crawl space water removal',
-            'href' => '/crawl-space-water-removal-acworth-ga',
-            'pos' => 96,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
-      ),
-      25 => 
-      array (
-        'kind' => 'h3',
-        'text' => 'Commercial Water Damage in Kennesaw',
-      ),
-      26 => 
-      array (
-        'kind' => 'para',
-        'text' => 'After-hours drying for offices, retail and restaurants around Town Center and along I-75. See commercial water damage restoration',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'commercial water damage restoration',
-            'href' => '/commercial-water-damage-acworth-ga',
-            'pos' => 94,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
-      ),
-      27 => 
-      array (
-        'kind' => 'h3',
-        'text' => 'Water Damage Repair in Kennesaw',
-      ),
-      28 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Drywall, insulation, flooring and paint restored once everything is dry. See water damage repair',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'water damage repair',
-            'href' => '/water-damage-repair-acworth-ga',
-            'pos' => 77,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
-      ),
-      29 => 
+      4 => 
       array (
         'kind' => 'h2',
-        'text' => 'Water damage by Kennesaw home type',
+        'text' => 'Kennesaw at a glance',
       ),
-      30 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Kennesaw has a wide mix of housing, and each type has its own weak spots.',
-        'links' => 
-        array (
-        ),
-      ),
-      31 => 
-      array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Home type',
-          1 => 'Where you\'ll find it',
-          2 => 'Most common water problem',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Two-story homes with finished basements',
-            1 => 'Established subdivisions across 30144 and 30152',
-            2 => 'Basement flooding after heavy rain, sump pump failures',
-          ),
-          1 => 
-          array (
-            0 => 'Older homes on crawl spaces',
-            1 => 'Neighborhoods near downtown Kennesaw and older roads off Cobb Parkway',
-            2 => 'Crawl space water, frozen pipes, soft floors',
-          ),
-          2 => 
-          array (
-            0 => 'Townhomes and condos',
-            1 => 'Around Town Center and along Chastain Road',
-            2 => 'Upstairs neighbor leaks, shared wall leaks',
-          ),
-          3 => 
-          array (
-            0 => 'Apartments and student rentals',
-            1 => 'Near Kennesaw State University',
-            2 => 'Appliance leaks, toilet overflows, vacant-unit leaks',
-          ),
-          4 => 
-          array (
-            0 => 'Newer slab homes',
-            1 => 'Newer developments in 30144 and 30152',
-            2 => 'Slab leaks, upstairs laundry leaks, AC condensate overflows',
-          ),
-        ),
-      ),
-      32 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Flooded basement in Kennesaw: why it happens so often',
-      ),
-      33 => 
-      array (
-        'kind' => 'para',
-        'text' => 'A flooded basement in Kennesaw usually comes down to slope, soil and water management. Homes built into hillsides have buried walls on one side, and Georgia clay holds water against them after storms. When gutters dump next to the foundation or the sump pump can\'t keep up, water finds the joint where the wall meets the slab. In finished basements, carpet, pad and lower drywall soak it up quickly, and basement flooding can turn into mold within two days if drying doesn\'t start. Fast pumping, extraction and dehumidification save most of the structure.',
-        'links' => 
-        array (
-        ),
-      ),
-      34 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How the water damage restoration process works in Kennesaw, GA',
-      ),
-      35 => 
-      array (
-        'kind' => 'defs',
-        'items' => 
-        array (
-          0 => 
-          array (
-            'label' => 'Call and dispatch',
-            'text' => 'a crew is dispatched immediately with extraction and drying equipment.',
-            'links' => 
-            array (
-            ),
-          ),
-          1 => 
-          array (
-            'label' => 'Stop the source',
-            'text' => 'the leak is isolated, and power to wet areas is checked.',
-            'links' => 
-            array (
-            ),
-          ),
-          2 => 
-          array (
-            'label' => 'Moisture mapping',
-            'text' => 'thermal imaging and meters show how far water traveled.',
-            'links' => 
-            array (
-            ),
-          ),
-          3 => 
-          array (
-            'label' => 'Extraction',
-            'text' => 'standing water removed from every affected area.',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'label' => 'Controlled removal',
-            'text' => 'only materials that can\'t be dried are taken out.',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'label' => 'Drying',
-            'text' => 'dehumidifiers and air movers run with daily moisture readings.',
-            'links' => 
-            array (
-            ),
-          ),
-          6 => 
-          array (
-            'label' => 'Sanitizing',
-            'text' => 'antimicrobial treatment where needed to help prevent mold after leak events.',
-            'links' => 
-            array (
-            ),
-          ),
-          7 => 
-          array (
-            'label' => 'Repair',
-            'text' => 'drywall, flooring and finishes restored.',
-            'links' => 
-            array (
-            ),
-          ),
-        ),
-      ),
-      36 => 
-      array (
-        'kind' => 'para',
-        'text' => 'This same water damage restoration process in Kennesaw, GA is used for a single leaking water heater or a full basement flood; only the scale changes.',
-        'links' => 
-        array (
-        ),
-      ),
-      37 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Water removal for Kennesaw rentals and student housing',
-      ),
-      38 => 
-      array (
-        'kind' => 'para',
-        'text' => 'With Kennesaw State University nearby, Kennesaw has a large number of rentals, apartments and student housing. Water removal in Kennesaw, GA rentals often involves an absentee owner, a property manager and tenants who need to stay in the unit. Leaks from washers, dishwashers, toilets and burst pipe failures in vacant units between semesters are common. Photo updates and moisture logs keep owners informed without a site visit. See rental property water damage',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'rental property water damage',
-            'href' => '/rental-property-water-damage-acworth-ga',
-            'pos' => 434,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
-      ),
-      39 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Who handles water lines and sewer in Kennesaw?',
-      ),
-      40 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Depending on your address, water and sewer service in Kennesaw comes from the City of Kennesaw or Cobb County Water System. In either case, the utility maintains public mains, and the homeowner is responsible for pipes on their side of the meter, including the private sewer line. For a break in the street or a suspected main problem, contact your water provider\'s emergency line. For water damage inside your home, call for cleanup right away.',
-        'links' => 
-        array (
-        ),
-      ),
-      41 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Kennesaw businesses and commercial properties',
-      ),
-      42 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Kennesaw\'s commercial areas, from Town Center and Barrett Parkway to Chastain Road and the Cobb Parkway corridor, include offices, retail, restaurants, medical suites and multi-tenant buildings. Commercial water losses are handled with after-hours drying, containment and phased work so businesses can stay open. Water from restaurant floor drains or grease traps is treated as contaminated and cleaned before drying.',
-        'links' => 
-        array (
-        ),
-      ),
-      43 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How much does water damage restoration cost in Kennesaw?',
-      ),
-      44 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Cost depends on how much area got wet, the type of water and how long it sat. Most jobs across the northwest Cobb area fall in a typical range of about $1,400 to $3,800 for extraction and drying, with small leaks lower and major floods or sewage losses that need rebuilding much higher.',
-        'links' => 
-        array (
-        ),
-      ),
-      45 => 
-      array (
-        'kind' => 'para',
-        'text' => 'What changes the price:',
-        'links' => 
-        array (
-        ),
-      ),
-      46 => 
+      5 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Square footage and number of rooms affected',
+            'text' => 'ZIP codes: 30144 and 30152',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Clean water vs. gray water vs. sewage',
+            'text' => 'County: Cobb County',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Carpet, pad, drywall and insulation that must be removed',
+            'text' => 'Creeks: Noonday Creek and its branches, which drain north toward Lake Allatoona',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Days of drying equipment',
+            'text' => 'Most common calls: flooded basements, burst pipes, AC drain leaks, sewage backups',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Whether repairs are needed afterward',
+            'text' => 'Mold can start: within 24 to 48 hours on wet materials (EPA)',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
+            'text' => 'Usual drying time: about 3 to 5 days',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      47 => 
+      6 => 
       array (
         'kind' => 'h2',
-        'text' => 'Insurance and water damage in Kennesaw',
+        'text' => 'Flood damage cleanup in Kennesaw',
       ),
-      48 => 
+      7 => 
       array (
         'kind' => 'para',
-        'text' => 'Most Georgia homeowners policies cover sudden, accidental water damage like a burst pipe or appliance failure. Outside flooding from creeks or storm runoff usually needs a separate flood policy, and sewer backup often needs a water backup endorsement. Photos, moisture maps and drying logs help your claim. See water damage insurance claim help',
+        'text' => 'Heavy storms push runoff off Kennesaw\'s hills and into low yards near Noonday Creek and its feeder streams. When that water gets into a basement or garage, it\'s treated as Category 3, because it carries soil, sewage and bacteria. Wet carpet, pad, insulation and the lower part of the drywall come out, every surface it touched is cleaned and sanitized, and then the drying starts.',
+        'links' => 
+        array (
+        ),
+      ),
+      8 => 
+      array (
+        'kind' => 'para',
+        'text' => 'If the water came through a pipe, an appliance or the roof instead, it\'s not flood water, and a lot more can usually be dried and kept.',
+        'links' => 
+        array (
+        ),
+      ),
+      9 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Water extraction and water removal in Kennesaw',
+      ),
+      10 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Standing water gets pulled first, with truck-mounted and portable extractors, from carpet, hardwood, tile, LVP and concrete. Getting the water out in the first visit is what shortens drying time and keeps the repair list short. After that, dehumidifiers and air movers run while we take moisture readings each day.',
+        'links' => 
+        array (
+        ),
+      ),
+      11 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Basement and crawl space water in Kennesaw',
+      ),
+      12 => 
+      array (
+        'kind' => 'para',
+        'text' => 'A lot of Kennesaw homes are built into slopes, with a finished or partial basement on the low side and a crawl space under older sections. After a long rain, the clay around the uphill wall holds water against the foundation, and it comes in at the joint where wall meets slab. A sump pump that stops during a power cut makes it worse.',
+        'links' => 
+        array (
+        ),
+      ),
+      13 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Finished basements: carpet pad and the bottom of the drywall usually come out, framing is dried',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Partial and walkout basements: the slab and block walls need the longest drying',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Crawl spaces: water is pumped out, wet insulation pulled down and joists dried',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      14 => 
+      array (
+        'kind' => 'para',
+        'text' => 'See flooded basement cleanup and crawl space water removal.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'flooded basement cleanup',
+            'href' => '/flooded-basement-cleanup-acworth-ga',
+            'pos' => 4,
+          ),
+          1 => 
+          array (
+            'anchor' => 'crawl space water removal',
+            'href' => '/crawl-space-water-removal-acworth-ga',
+            'pos' => 33,
+          ),
+        ),
+      ),
+      15 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Sewage cleanup in Kennesaw',
+      ),
+      16 => 
+      array (
+        'kind' => 'para',
+        'text' => 'When a floor drain, toilet or tub backs up with sewage, stop using water in the house and keep everyone away from it. Sewage is Category 3 water. The area is closed off, porous materials it touched are removed, everything is disinfected and then dried.',
+        'links' => 
+        array (
+        ),
+      ),
+      17 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Your water and sewer service comes from the City of Kennesaw or Cobb County Water System, depending on your address. Either way, the utility looks after the main in the street and the homeowner owns the line from the house. See sewage backup cleanup.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'sewage backup cleanup',
+            'href' => '/sewage-backup-cleanup-acworth-ga',
+            'pos' => 228,
+          ),
+        ),
+      ),
+      18 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Storm damage cleanup in Kennesaw',
+      ),
+      19 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Wind-driven rain, a limb through the roof or a leak around flashing can soak attic insulation and ceilings in a single night. We tarp openings to keep more rain out, dry the attic, ceilings and walls, and repair the inside of the house. Roof replacement is a roofer\'s job. See storm damage cleanup.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'storm damage cleanup',
+            'href' => '/storm-roof-leak-water-damage-acworth-ga',
+            'pos' => 277,
+          ),
+        ),
+      ),
+      20 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Rentals and student housing near Kennesaw State',
+      ),
+      21 => 
+      array (
+        'kind' => 'para',
+        'text' => 'With Kennesaw State University in town, many homes and apartments are rentals. When an owner lives somewhere else, we send photos, moisture readings and daily updates so they can follow the job without driving over. Units left empty between semesters are the ones where a leak runs longest. See rental property water damage.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'rental property water damage',
+            'href' => '/rental-property-water-damage-acworth-ga',
+            'pos' => 295,
+          ),
+        ),
+      ),
+      22 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Businesses around Town Center and Barrett Parkway',
+      ),
+      23 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Offices, shops and restaurants around Town Center, Barrett Parkway, Chastain Road and Cobb Parkway get containment and after-hours drying so they can stay open. See commercial water damage restoration.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'commercial water damage restoration',
+            'href' => '/commercial-water-damage-acworth-ga',
+            'pos' => 165,
+          ),
+        ),
+      ),
+      24 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'What makes a Kennesaw water job bigger or smaller?',
+      ),
+      25 => 
+      array (
+        'kind' => 'para',
+        'text' => 'A clean leak found the same day is a short job. A finished basement soaked by storm water takes longer.',
+        'links' => 
+        array (
+        ),
+      ),
+      26 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'How many rooms got wet',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Clean water, storm water or sewage',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'How much drywall, pad and insulation has to come out',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'How long the water sat before it was found',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Whether repairs follow the drying',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      27 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Insurance for Kennesaw water damage',
+      ),
+      28 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Sudden leaks like a burst pipe or failed water heater are usually covered by a homeowners policy. Water from a creek or storm runoff usually needs flood coverage, and a sewer backup often needs a water backup add-on. Our photos, moisture maps and drying logs go with your claim. See water damage insurance claim help.',
         'links' => 
         array (
           0 => 
           array (
             'anchor' => 'water damage insurance claim help',
             'href' => '/water-damage-insurance-claim-acworth-ga',
-            'pos' => 311,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 283,
           ),
         ),
       ),
-      49 => 
+      29 => 
       array (
         'kind' => 'h2',
-        'text' => 'Nearby areas we also serve',
+        'text' => 'Nearby areas',
       ),
-      50 => 
+      30 => 
       array (
         'kind' => 'para',
-        'text' => 'The same 24/7 crew covers Kennesaw\'s neighbors, including Acworth, Woodstock and Cartersville. See all service areas',
+        'text' => 'We also work in Acworth, Woodstock and Cartersville. See all service areas.',
         'links' => 
         array (
           0 => 
           array (
             'anchor' => 'Acworth',
             'href' => '/',
-            'pos' => 58,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 16,
           ),
           1 => 
           array (
             'anchor' => 'Woodstock',
             'href' => '/locations/woodstock-ga',
-            'pos' => 67,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 25,
           ),
           2 => 
           array (
             'anchor' => 'Cartersville',
             'href' => '/locations/cartersville-ga',
-            'pos' => 81,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 39,
           ),
           3 => 
           array (
             'anchor' => 'all service areas',
             'href' => '/locations',
-            'pos' => 99,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 57,
           ),
         ),
       ),
-      51 => 
+      31 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Kennesaw Water Damage FAQs',
@@ -14418,63 +14149,63 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'q' => 'How fast can a crew reach my home in Kennesaw?',
-            'a' => 'A crew is dispatched immediately after your call, 24/7, to homes across Kennesaw 30144 and 30152.',
+            'q' => 'Do you do water damage repairs in Kennesaw, or only drying?',
+            'a' => 'Both. We remove the water, dry the house and then replace the drywall, insulation, trim and flooring that couldn\'t be saved.',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'q' => 'What should I do first when I find water damage in Kennesaw?',
-            'a' => 'Shut off the water at the main or appliance valve, turn off power to wet rooms if safe, take photos and call for extraction.',
+            'q' => 'Is storm water in my basement treated as flood water?',
+            'a' => 'Yes. Water that comes in from outside is treated as contaminated, so porous materials it touched are removed and the area is sanitized.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'q' => 'Can a flooded basement in Kennesaw be saved?',
-            'a' => 'Often, yes. Framing, block walls and many floors can be dried. Carpet pad, insulation and the lower part of the drywall are usually replaced.',
+            'q' => 'What should I do first when I find water in my Kennesaw home?',
+            'a' => 'Shut off the water at the main or the fixture, turn off power to wet rooms if it\'s safe, take photos and call for extraction.',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'q' => 'Do you handle water damage in Kennesaw apartments and rentals?',
-            'a' => 'Yes. Rentals, condos and student housing are covered, with updates for owners and property managers.',
+            'q' => 'Who fixes a sewer line in Kennesaw?',
+            'a' => 'The City of Kennesaw or Cobb County Water System handles the main in the street. The line from your house is yours, and a plumber repairs it. We clean up inside.',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'q' => 'Will mold grow after water damage?',
-            'a' => 'It can within 24 to 48 hours if wet materials aren\'t dried. Fast extraction and measured drying are the best prevention.',
+            'q' => 'Do you work with landlords of Kennesaw rentals?',
+            'a' => 'Yes. Owners and property managers get photos, moisture readings and updates through the whole job.',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'q' => 'Do you work nights and weekends in Kennesaw?',
-            'a' => 'Yes. The crew is available 24/7, including holidays.',
+            'q' => 'Are you open nights and weekends?',
+            'a' => 'Yes. We answer 24/7, holidays included.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      52 => 
+      32 => 
       array (
         'kind' => 'h2',
-        'text' => 'Water damage in your Kennesaw home right now?',
+        'text' => 'Water in your Kennesaw home right now?',
       ),
-      53 => 
+      33 => 
       array (
         'kind' => 'para',
-        'text' => 'Don\'t wait for it to spread. Our emergency water damage restoration crew in Kennesaw, GA is ready 24/7 for burst pipes, flooded basements, sewage backups and storm leaks across 30144 and 30152. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'Close the main valve, keep people away from any sagging ceiling and call (470) 672-2095. We handle extraction, drying and repairs across Kennesaw 30144 and 30152.',
         'links' => 
         array (
         ),
@@ -14484,52 +14215,59 @@ $FULL_PAGES = array (
     array (
       0 => 
       array (
-        'q' => 'How fast can a crew reach my home in Kennesaw?',
-        'a' => 'A crew is dispatched immediately after your call, 24/7, to homes across Kennesaw 30144 and 30152.',
+        'q' => 'Do you do water damage repairs in Kennesaw, or only drying?',
+        'a' => 'Both. We remove the water, dry the house and then replace the drywall, insulation, trim and flooring that couldn\'t be saved.',
         'links' => 
         array (
         ),
       ),
       1 => 
       array (
-        'q' => 'What should I do first when I find water damage in Kennesaw?',
-        'a' => 'Shut off the water at the main or appliance valve, turn off power to wet rooms if safe, take photos and call for extraction.',
+        'q' => 'Is storm water in my basement treated as flood water?',
+        'a' => 'Yes. Water that comes in from outside is treated as contaminated, so porous materials it touched are removed and the area is sanitized.',
         'links' => 
         array (
         ),
       ),
       2 => 
       array (
-        'q' => 'Can a flooded basement in Kennesaw be saved?',
-        'a' => 'Often, yes. Framing, block walls and many floors can be dried. Carpet pad, insulation and the lower part of the drywall are usually replaced.',
+        'q' => 'What should I do first when I find water in my Kennesaw home?',
+        'a' => 'Shut off the water at the main or the fixture, turn off power to wet rooms if it\'s safe, take photos and call for extraction.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'q' => 'Do you handle water damage in Kennesaw apartments and rentals?',
-        'a' => 'Yes. Rentals, condos and student housing are covered, with updates for owners and property managers.',
+        'q' => 'Who fixes a sewer line in Kennesaw?',
+        'a' => 'The City of Kennesaw or Cobb County Water System handles the main in the street. The line from your house is yours, and a plumber repairs it. We clean up inside.',
         'links' => 
         array (
         ),
       ),
       4 => 
       array (
-        'q' => 'Will mold grow after water damage?',
-        'a' => 'It can within 24 to 48 hours if wet materials aren\'t dried. Fast extraction and measured drying are the best prevention.',
+        'q' => 'Do you work with landlords of Kennesaw rentals?',
+        'a' => 'Yes. Owners and property managers get photos, moisture readings and updates through the whole job.',
         'links' => 
         array (
         ),
       ),
       5 => 
       array (
-        'q' => 'Do you work nights and weekends in Kennesaw?',
-        'a' => 'Yes. The crew is available 24/7, including holidays.',
+        'q' => 'Are you open nights and weekends?',
+        'a' => 'Yes. We answer 24/7, holidays included.',
         'links' => 
         array (
         ),
       ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Extraction, drying and repairs',
+      1 => 'Moisture readings every day',
+      2 => 'Rentals and owners updated with photos',
+      3 => 'Phones answered 24/7',
     ),
   ),
   '/locations/woodstock-ga' => 
