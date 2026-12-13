@@ -4499,13 +4499,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'service',
     'tab' => 9,
-    'meta_title' => 'Ceiling Water Damage Repair Acworth GA | 24/7 Leak Response',
-    'meta_description' => 'Water stain or sagging ceiling in Acworth, GA 30101 & 30102? 24/7 leak response, drying & repair. Call (470) 672-2095.',
+    'meta_title' => 'Ceiling Water Damage Repair Acworth GA | Leaks & Stains',
+    'meta_description' => 'Water stain, drip or sagging ceiling in Acworth, GA? Ceiling leak drying, drywall replacement and texture matching for 30101 & 30102. Call (470) 672-2095.',
     'eyebrow' => 'CEILING WATER DAMAGE REPAIR • ACWORTH, GEORGIA',
-    'h1' => 'Emergency Ceiling Water Damage Repair in Acworth, GA',
+    'h1' => 'Ceiling Water Damage Repair in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'A dripping, stained or sagging ceiling means water is trapped above it, soaking drywall, insulation and framing you can\'t see. Our crew finds the source, safely drains trapped water, dries the ceiling cavity and repairs the drywall for homes across Acworth 30101 and 30102, whether the leak came from an upstairs bathroom, the attic AC or the roof. Call now and a crew is dispatched immediately.',
+      'text' => 'A brown ring, a steady drip or a bulge in the drywall means water is sitting above your ceiling, in the insulation and framing you can\'t see. Our crew finds where it\'s coming from, lets trapped water out safely, dries the ceiling cavity and puts back drywall, texture and paint for homes across Acworth 30101 and 30102. If the ceiling is sagging, get everyone out from under it and call (470) 672-2095.',
       'links' => 
       array (
       ),
@@ -4520,12 +4520,12 @@ $FULL_PAGES = array (
       0 => 
       array (
         'kind' => 'h2',
-        'text' => 'What causes a sagging, water-stained ceiling in two-story Acworth homes?',
+        'text' => 'Why is water coming through the ceiling in my Acworth home?',
       ),
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'Usually an upstairs bathroom or laundry leak, an attic AC drain overflow or a roof leak after a storm soaking the drywall from above.',
+        'text' => 'In most two-story Acworth homes it\'s an upstairs bathroom or laundry leak, an attic AC drain that overflowed, or a roof leak after a storm.',
         'links' => 
         array (
         ),
@@ -4533,220 +4533,221 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'Many Acworth homes are two stories with bathrooms and laundry rooms upstairs and an air handler in the attic. That puts a lot of plumbing and condensate lines directly over living-room and kitchen ceilings. When any of them leaks, water spreads across the top of the drywall and soaks insulation before anything shows below. By the time a stain appears, the ceiling has often been wet for a while.',
+        'text' => 'Bathrooms, laundry rooms and the air handler often sit right above the kitchen and living room. When one of them leaks, water spreads across the top of the drywall and soaks the insulation long before a stain shows. By the time you see it, the ceiling has usually been wet for a while.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Is a sagging ceiling about to collapse?',
-      ),
-      4 => 
-      array (
         'kind' => 'para',
-        'text' => 'It can be. A bulge in the ceiling usually means water is pooled on top of the drywall, and wet drywall loses strength quickly. If you see a sagging drywall ceiling:',
+        'text' => 'Ceiling damage is often one part of a bigger leak. See water damage repair in Acworth for walls and floors too, or emergency water extraction in Acworth if water is on the floor.',
         'links' => 
-        array (
-        ),
-      ),
-      5 => 
-      array (
-        'kind' => 'bullets',
-        'items' => 
         array (
           0 => 
           array (
-            'text' => 'Move people, pets and furniture out from under it.',
-            'links' => 
-            array (
-            ),
+            'anchor' => 'water damage repair in Acworth',
+            'href' => '/',
+            'pos' => 55,
           ),
           1 => 
           array (
-            'text' => 'Turn off power to any light fixtures or fans in that ceiling.',
-            'links' => 
-            array (
-            ),
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 115,
           ),
-          2 => 
-          array (
-            'text' => 'Place a bucket or tarp under the lowest point.',
-            'links' => 
-            array (
-            ),
-          ),
-          3 => 
-          array (
-            'text' => 'Don\'t press on it or poke it unless you\'re prepared for a sudden release of water.',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'text' => 'Shut off the water to the bathroom or appliance above, or the main if you aren\'t sure.',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'text' => 'Call for help so the water can be released and the cavity dried safely.',
-            'links' => 
-            array (
-            ),
-          ),
+        ),
+      ),
+      4 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Is a sagging ceiling about to fall?',
+      ),
+      5 => 
+      array (
+        'kind' => 'para',
+        'text' => 'It can. A bulge usually means water is pooled on top of the drywall, and wet drywall gets weak fast.',
+        'links' => 
+        array (
         ),
       ),
       6 => 
       array (
-        'kind' => 'para',
-        'text' => 'A sagging drywall ceiling can hold several gallons of water. Releasing it in a controlled way prevents a collapse that brings down drywall and wet insulation all at once.',
-        'links' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
+          0 => 
+          array (
+            'text' => 'Move people, pets and furniture out from under it',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Switch off the breaker for any lights or fans in that ceiling',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Set a bucket or tarp under the lowest point',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Don\'t push or poke it unless you\'re ready for a rush of water',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Shut off the water to the bathroom or appliance above, or the main if you aren\'t sure which',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
+            'text' => 'Call so the water can be let out and the cavity dried in a controlled way',
+            'links' => 
+            array (
+            ),
+          ),
         ),
       ),
       7 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Where do ceiling leaks come from in Acworth homes?',
-      ),
-      8 => 
-      array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Source',
-          1 => 'Where the stain shows up',
-          2 => 'Typical signs',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Upstairs bathroom leak',
-            1 => 'Ceiling under a tub, shower or toilet',
-            2 => 'Stain grows after showers or flushing',
-          ),
-          1 => 
-          array (
-            0 => 'Upstairs laundry leak',
-            1 => 'Ceiling under the laundry room',
-            2 => 'Sudden water during a wash cycle',
-          ),
-          2 => 
-          array (
-            0 => 'Attic AC condensate overflow',
-            1 => 'Ceiling near the air handler or a hallway',
-            2 => 'Drips in summer while the AC runs',
-          ),
-          3 => 
-          array (
-            0 => 'Roof leak',
-            1 => 'Ceiling near exterior walls, chimneys or valleys',
-            2 => 'Stain grows after rain',
-          ),
-          4 => 
-          array (
-            0 => 'Frozen attic pipe',
-            1 => 'Ceiling under a bathroom or near an exterior wall',
-            2 => 'Water appears after a hard freeze thaws',
-          ),
-          5 => 
-          array (
-            0 => 'Bathroom exhaust condensation',
-            1 => 'Around the exhaust fan',
-            2 => 'Spots form in cold weather',
-          ),
-        ),
-      ),
-      9 => 
-      array (
         'kind' => 'para',
-        'text' => 'Pinning down the source decides the repair. An upstairs bathroom leak needs a plumber, an attic leak from the roof needs a roofer and an AC overflow needs an HVAC fix.',
+        'text' => 'A sagging ceiling can hold several gallons. Letting it out on purpose stops the drywall and wet insulation from coming down all at once.',
         'links' => 
         array (
         ),
       ),
-      10 => 
+      8 => 
       array (
         'kind' => 'h2',
-        'text' => 'How does ceiling leak repair in Acworth, GA work?',
+        'text' => 'Where do ceiling leaks come from?',
       ),
-      11 => 
+      9 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Dispatch: a crew is dispatched immediately.',
+            'text' => 'Upstairs bathroom: stain under a tub, shower or toilet that grows after showers or flushing',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Stop the source: water to the leaking fixture or line is shut off.',
+            'text' => 'Upstairs laundry: water shows up during a wash cycle',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Release trapped water: pooled water is drained safely into containers.',
+            'text' => 'Attic AC condensate: drips near the air handler or hallway in summer while the AC runs',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Moisture mapping: thermal imaging shows how far water spread across the ceiling and down the walls.',
+            'text' => 'Roof leak: stain near outside walls, a chimney or a valley that grows after rain',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Remove wet materials: soaked drywall and insulation are removed where they can\'t be dried.',
+            'text' => 'Frozen attic pipe: water appears after a hard freeze thaws',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Dry the cavity: air movers and dehumidifiers dry joists, top plates and remaining drywall.',
-            'links' => 
-            array (
-            ),
-          ),
-          6 => 
-          array (
-            'text' => 'Repair: new drywall, tape, texture and paint to match the rest of the ceiling.',
-            'links' => 
-            array (
-            ),
-          ),
-          7 => 
-          array (
-            'text' => 'Ceiling leak repair in Acworth, GA is complete only when the joists and surrounding drywall read dry, so the stain doesn\'t come back.',
+            'text' => 'Bathroom fan condensation: spots around the fan in cold weather',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      12 => 
+      10 => 
+      array (
+        'kind' => 'para',
+        'text' => 'The source decides who fixes it: a plumber for bathroom and laundry leaks, a roofer for the roof, an HVAC tech for the AC drain. Our crew handles the ceiling.',
+        'links' => 
+        array (
+        ),
+      ),
+      11 => 
       array (
         'kind' => 'h2',
-        'text' => 'Can a water stain on the ceiling just be painted over?',
+        'text' => 'How does ceiling leak repair work?',
+      ),
+      12 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Stop the water: the line or fixture feeding the leak is shut off.',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Let trapped water out: pooled water is drained into containers on purpose.',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Map the moisture: thermal imaging and meters show how far the water spread across the ceiling and down the walls.',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Remove what can\'t dry: soft drywall and soaked insulation come down.',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Dry the cavity: air movers and dehumidifiers dry the joists, top plates and the drywall that stays.',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
+            'text' => 'Rebuild: new drywall, tape, texture and paint to blend with the rest of the ceiling.',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
       ),
       13 => 
       array (
         'kind' => 'para',
-        'text' => 'Only after the area is confirmed dry and the source is fixed. Painting over a water stain on a ceiling in Acworth without checking moisture can hide a leak that\'s still active, and wet drywall behind the paint can grow mold. Once the ceiling is dry and solid, the stain is sealed with a stain-blocking primer before painting so it doesn\'t bleed through. Drywall that\'s soft, crumbling or sagging needs to be replaced, not painted.',
+        'text' => 'A ceiling is finished when the joists and the drywall around the stain read dry. Otherwise the stain comes back.',
         'links' => 
         array (
         ),
@@ -4754,24 +4755,37 @@ $FULL_PAGES = array (
       14 => 
       array (
         'kind' => 'h2',
-        'text' => 'Upstairs bathroom leak damage',
+        'text' => 'Can I just paint over a ceiling water stain?',
       ),
       15 => 
       array (
         'kind' => 'para',
-        'text' => 'An upstairs bathroom leak is the most common cause of ceiling damage we see. It usually comes from:',
+        'text' => 'Only after the leak is fixed and the ceiling reads dry. Paint over a wet ceiling hides a leak that may still be running, and the damp drywall behind it can grow mold. Once it\'s dry and solid, the stain is sealed with a stain-blocking primer and then painted. Drywall that\'s soft, crumbling or sagging gets replaced.',
         'links' => 
         array (
         ),
       ),
       16 => 
       array (
+        'kind' => 'h2',
+        'text' => 'What about leaks from an upstairs bathroom?',
+      ),
+      17 => 
+      array (
+        'kind' => 'para',
+        'text' => 'They\'re the most common cause of ceiling damage, usually from:',
+        'links' => 
+        array (
+        ),
+      ),
+      18 => 
+      array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'A failed wax ring under the toilet',
+            'text' => 'A worn wax ring under the toilet',
             'links' => 
             array (
             ),
@@ -4785,7 +4799,7 @@ $FULL_PAGES = array (
           ),
           2 => 
           array (
-            'text' => 'Worn grout or caulk around a tub or shower',
+            'text' => 'Old grout or caulk around a tub or shower',
             'links' => 
             array (
             ),
@@ -4799,207 +4813,174 @@ $FULL_PAGES = array (
           ),
           4 => 
           array (
-            'text' => 'An overflowing tub',
+            'text' => 'A tub that overflowed',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      17 => 
+      19 => 
       array (
         'kind' => 'para',
-        'text' => 'Water from a toilet overflow is treated as contaminated, so ceiling materials below may need to be removed rather than dried. See sewage backup cleanup in Acworth',
+        'text' => 'A toilet overflow counts as contaminated water, so the ceiling below may need to come out instead of being dried. See sewage backup cleanup in Acworth.',
         'links' => 
         array (
           0 => 
           array (
             'anchor' => 'sewage backup cleanup in Acworth',
             'href' => '/sewage-backup-cleanup-acworth-ga',
-            'pos' => 130,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 118,
           ),
         ),
       ),
-      18 => 
+      20 => 
       array (
         'kind' => 'h2',
-        'text' => 'Attic leak damage',
+        'text' => 'What about leaks from the attic?',
       ),
-      19 => 
+      21 => 
       array (
         'kind' => 'para',
-        'text' => 'An attic leak can come from a roof problem, a clogged AC condensate line, a frozen pipe or a bathroom fan venting into the attic. Attic water soaks blown-in insulation, which holds moisture against the ceiling drywall. Wet insulation is usually removed and replaced, since it loses most of its insulating value once soaked and can grow mold.',
+        'text' => 'Attic water comes from the roof, a clogged AC drain, a frozen pipe or a bath fan that vents into the attic. It soaks the blown-in insulation, which holds water against the ceiling. Wet insulation is usually replaced, since it stops working once soaked and can grow mold.',
         'links' => 
         array (
         ),
       ),
-      20 => 
+      22 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'AC condensate overflows. See AC leak water damage in Acworth',
+            'text' => 'AC drain overflows: see AC leak water damage in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'AC leak water damage in',
+                'anchor' => 'AC leak water damage in Acworth',
                 'href' => '/ac-leak-water-damage-acworth-ga',
-                'pos' => 29,
-                'status' => 'kept',
-                'truncated' => true,
+                'pos' => 24,
               ),
             ),
           ),
           1 => 
           array (
-            'text' => 'Roof and storm leaks. See storm water damage cleanup in Acworth',
+            'text' => 'Roof leaks after a storm: see storm damage cleanup in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'storm water damage cleanup in',
+                'anchor' => 'storm damage cleanup in Acworth',
                 'href' => '/storm-roof-leak-water-damage-acworth-ga',
-                'pos' => 26,
-                'status' => 'kept',
-                'truncated' => true,
+                'pos' => 30,
               ),
             ),
           ),
           2 => 
           array (
-            'text' => 'Frozen attic pipes. See burst pipe water damage in Acworth',
+            'text' => 'Frozen attic pipes: see burst pipe water damage in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'burst pipe water damage in',
+                'anchor' => 'burst pipe water damage in Acworth',
                 'href' => '/burst-pipe-water-damage-acworth-ga',
                 'pos' => 24,
-                'status' => 'kept',
-                'truncated' => true,
               ),
             ),
-          ),
-        ),
-      ),
-      21 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Ceiling materials and what can be saved',
-      ),
-      22 => 
-      array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Ceiling type',
-          1 => 'After a leak',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Standard drywall',
-            1 => 'Often dried if only stained and solid; replaced if soft or sagging',
-          ),
-          1 => 
-          array (
-            0 => 'Popcorn (acoustic) ceiling',
-            1 => 'Hard to dry and match; older popcorn ceilings should be tested before disturbing',
-          ),
-          2 => 
-          array (
-            0 => 'Textured drywall',
-            1 => 'Repaired and re-textured to blend',
-          ),
-          3 => 
-          array (
-            0 => 'Plaster (older homes)',
-            1 => 'Can sometimes be dried; may separate from lath',
-          ),
-          4 => 
-          array (
-            0 => 'Tongue-and-groove wood',
-            1 => 'Dried carefully to avoid warping',
           ),
         ),
       ),
       23 => 
       array (
-        'kind' => 'para',
-        'text' => 'Popcorn ceilings installed before the 1980s may contain asbestos, so testing comes before any cutting.',
-        'links' => 
-        array (
-        ),
+        'kind' => 'h2',
+        'text' => 'Which ceilings can be saved?',
       ),
       24 => 
       array (
-        'kind' => 'h2',
-        'text' => 'How much does ceiling water damage repair cost in Acworth?',
-      ),
-      25 => 
-      array (
-        'kind' => 'para',
-        'text' => 'A small stain on dry, solid drywall may only need sealing and paint. A section of sagging drywall with wet insulation typically costs more because it involves drying, removal and new drywall with texture and paint. Larger leaks that affected several rooms or walls below fall in the broader $1,400 to $3,800 range for mitigation, with repairs on top.',
-        'links' => 
-        array (
-        ),
-      ),
-      26 => 
-      array (
-        'kind' => 'faq_section',
-        'h2' => 'Ceiling Water Damage FAQs',
+        'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'q' => 'How long does a wet ceiling take to dry?',
-            'a' => 'Usually 2 to 4 days with air movers and dehumidifiers, longer if insulation was soaked or framing got wet.',
+            'text' => 'Standard drywall: often dried if it\'s only stained and still firm; replaced if soft or sagging',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'q' => 'Why does the stain keep coming back after I paint?',
-            'a' => 'The leak is still active or the drywall wasn\'t dry, or the stain wasn\'t sealed with a stain-blocking primer.',
+            'text' => 'Popcorn ceiling: hard to dry and match; ceilings put up before the 1980s should be tested for asbestos before anyone cuts',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'q' => 'Will mold grow in my ceiling?',
-            'a' => 'It can if wet drywall and insulation aren\'t dried within 24 to 48 hours. See mold remediation in Acworth',
+            'text' => 'Textured drywall: patched and re-textured to blend',
             'links' => 
             array (
-              0 => 
-              array (
-                'anchor' => 'mold remediation in Acworth',
-                'href' => '/mold-remediation-acworth-ga',
-                'pos' => 77,
-                'status' => 'kept',
-                'truncated' => false,
-              ),
             ),
           ),
           3 => 
           array (
-            'q' => 'Is ceiling water damage covered by insurance?',
-            'a' => 'Sudden leaks like a burst pipe or appliance failure are usually covered. Slow, long-term leaks and roof wear are often excluded.',
+            'text' => 'Plaster in older homes: sometimes dried, but it can pull away from the lath',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'q' => 'Do you fix the leak itself?',
-            'a' => 'The source is repaired by the right trade, like a plumber, roofer or HVAC tech. Our crew handles drying and ceiling repair.',
+            'text' => 'Tongue-and-groove wood: dried slowly so it doesn\'t warp',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      25 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'What makes a ceiling repair bigger or smaller?',
+      ),
+      26 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'A dry stain needs only primer and paint; a soft, sagging section needs new drywall',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'How much insulation above it got soaked',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Whether water ran down into the walls or the room below',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Texture or popcorn that has to be matched',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Whether the water was clean or from a toilet',
             'links' => 
             array (
             ),
@@ -5008,13 +4989,61 @@ $FULL_PAGES = array (
       ),
       27 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Ceiling leaking in your Acworth home right now?',
+        'kind' => 'faq_section',
+        'h2' => 'Ceiling Water Damage FAQs',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'q' => 'How long does a wet ceiling take to dry?',
+            'a' => 'Usually 2 to 4 days with air movers and dehumidifiers. It takes longer if the insulation was soaked or the framing got wet.',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'q' => 'Why does the stain come back after I paint it?',
+            'a' => 'The leak is still active, the drywall was still damp, or the stain wasn\'t sealed with a stain-blocking primer before painting.',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'q' => 'Will mold grow in a wet ceiling?',
+            'a' => 'It can if the drywall and insulation aren\'t dried within 24 to 48 hours. Fast drying is the best way to stop it.',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'q' => 'Does insurance cover ceiling water damage?',
+            'a' => 'A sudden leak such as a burst pipe or failed appliance is usually covered. Slow leaks and roof wear are often excluded.',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'q' => 'Do you fix the leak that caused it?',
+            'a' => 'The source is fixed by the right trade, such as a plumber, roofer or HVAC tech. Our crew dries the ceiling and repairs the drywall, texture and paint.',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
       ),
       28 => 
       array (
+        'kind' => 'h2',
+        'text' => 'Ceiling dripping or sagging in your Acworth home?',
+      ),
+      29 => 
+      array (
         'kind' => 'para',
-        'text' => 'Move everyone out from under it and call. Our ceiling water damage repair crew in Acworth, GA is ready 24/7 for upstairs leaks, attic overflows and roof leaks across 30101 and 30102. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'Clear the room under it first, then call. Our crew handles upstairs bathroom leaks, attic AC overflows and roof leaks across Acworth 30101 and 30102, any hour. Get everyone out from under it and call (470) 672-2095.',
         'links' => 
         array (
         ),
@@ -5025,51 +5054,50 @@ $FULL_PAGES = array (
       0 => 
       array (
         'q' => 'How long does a wet ceiling take to dry?',
-        'a' => 'Usually 2 to 4 days with air movers and dehumidifiers, longer if insulation was soaked or framing got wet.',
+        'a' => 'Usually 2 to 4 days with air movers and dehumidifiers. It takes longer if the insulation was soaked or the framing got wet.',
         'links' => 
         array (
         ),
       ),
       1 => 
       array (
-        'q' => 'Why does the stain keep coming back after I paint?',
-        'a' => 'The leak is still active or the drywall wasn\'t dry, or the stain wasn\'t sealed with a stain-blocking primer.',
+        'q' => 'Why does the stain come back after I paint it?',
+        'a' => 'The leak is still active, the drywall was still damp, or the stain wasn\'t sealed with a stain-blocking primer before painting.',
         'links' => 
         array (
         ),
       ),
       2 => 
       array (
-        'q' => 'Will mold grow in my ceiling?',
-        'a' => 'It can if wet drywall and insulation aren\'t dried within 24 to 48 hours. See mold remediation in Acworth',
+        'q' => 'Will mold grow in a wet ceiling?',
+        'a' => 'It can if the drywall and insulation aren\'t dried within 24 to 48 hours. Fast drying is the best way to stop it.',
         'links' => 
         array (
-          0 => 
-          array (
-            'anchor' => 'mold remediation in Acworth',
-            'href' => '/mold-remediation-acworth-ga',
-            'pos' => 77,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
         ),
       ),
       3 => 
       array (
-        'q' => 'Is ceiling water damage covered by insurance?',
-        'a' => 'Sudden leaks like a burst pipe or appliance failure are usually covered. Slow, long-term leaks and roof wear are often excluded.',
+        'q' => 'Does insurance cover ceiling water damage?',
+        'a' => 'A sudden leak such as a burst pipe or failed appliance is usually covered. Slow leaks and roof wear are often excluded.',
         'links' => 
         array (
         ),
       ),
       4 => 
       array (
-        'q' => 'Do you fix the leak itself?',
-        'a' => 'The source is repaired by the right trade, like a plumber, roofer or HVAC tech. Our crew handles drying and ceiling repair.',
+        'q' => 'Do you fix the leak that caused it?',
+        'a' => 'The source is fixed by the right trade, such as a plumber, roofer or HVAC tech. Our crew dries the ceiling and repairs the drywall, texture and paint.',
         'links' => 
         array (
         ),
       ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Trapped water released safely',
+      1 => 'Thermal imaging above the drywall',
+      2 => 'Texture and paint matched',
+      3 => 'Open day and night',
     ),
   ),
   '/storm-roof-leak-water-damage-acworth-ga' => 
