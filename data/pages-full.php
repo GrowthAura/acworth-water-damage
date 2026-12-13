@@ -12076,7 +12076,7 @@ $FULL_PAGES = array (
               0 => 
               array (
                 'anchor' => 'Water mitigation in Acworth',
-                'href' => '/water-mitigation-acworth-ga',
+                'href' => '/emergency-water-extraction-acworth-ga',
                 'pos' => 0,
                 'status' => 'kept',
                 'truncated' => false,
@@ -12091,7 +12091,7 @@ $FULL_PAGES = array (
               0 => 
               array (
                 'anchor' => 'Water damage repair in Acworth',
-                'href' => '/water-damage-repair-acworth-ga',
+                'href' => '/',
                 'pos' => 0,
                 'status' => 'kept',
                 'truncated' => false,
@@ -19001,16 +19001,14 @@ $FULL_PAGES = array (
       23 => 
       array (
         'kind' => 'para',
-        'text' => 'When comparing estimates, make sure you know whether you\'re looking at one stage or both. See water mitigation in Acworth',
+        'text' => 'When comparing estimates, make sure you know whether you\'re looking at one stage or both. See water mitigation in Acworth.',
         'links' => 
         array (
           0 => 
           array (
             'anchor' => 'water mitigation in Acworth',
-            'href' => '/water-mitigation-acworth-ga',
+            'href' => '/emergency-water-extraction-acworth-ga',
             'pos' => 94,
-            'status' => 'kept',
-            'truncated' => false,
           ),
         ),
       ),
@@ -20000,16 +19998,14 @@ $FULL_PAGES = array (
       20 => 
       array (
         'kind' => 'para',
-        'text' => 'Lake homes and second homes along Lake Allatoona, from the Acworth side and Bells Ferry corridor to Red Top Mountain and Allatoona Shores, are covered across every area above. See Lake Allatoona water damage restoration',
+        'text' => 'Lake homes and second homes along Lake Allatoona, from the Acworth side and Bells Ferry corridor to Red Top Mountain and Allatoona Shores, are covered across every area above. See high water and lake home basements.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'Lake Allatoona water damage restoration',
-            'href' => '/lake-allatoona-water-damage',
+            'anchor' => 'high water and lake home basements',
+            'href' => '/resources/lake-allatoona-high-water-basement',
             'pos' => 180,
-            'status' => 'kept',
-            'truncated' => false,
           ),
         ),
       ),
@@ -20046,7 +20042,7 @@ $FULL_PAGES = array (
               0 => 
               array (
                 'anchor' => 'Water mitigation and structural drying',
-                'href' => '/water-mitigation-acworth-ga',
+                'href' => '/emergency-water-extraction-acworth-ga',
                 'pos' => 0,
                 'status' => 'kept',
                 'truncated' => false,
@@ -20181,7 +20177,7 @@ $FULL_PAGES = array (
               0 => 
               array (
                 'anchor' => 'Water damage repair',
-                'href' => '/water-damage-repair-acworth-ga',
+                'href' => '/',
                 'pos' => 0,
                 'status' => 'kept',
                 'truncated' => false,
