@@ -14274,13 +14274,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'area',
     'tab' => 28,
-    'meta_title' => '24/7 Water Damage Restoration Woodstock GA | Emergency Help',
-    'meta_description' => 'Water damage in Woodstock, GA 30188 or 30189, incl. Towne Lake? Crew dispatched 24/7. Call (470) 672-2095.',
+    'meta_title' => 'Water Damage Restoration Woodstock GA | Cleanup & Repair',
+    'meta_description' => 'Water damage cleanup and repair in Woodstock, GA 30188 & 30189, Towne Lake included. Water removal, drying, sewage cleanup, open 24/7. Call (470) 672-2095.',
     'eyebrow' => '24/7 WATER DAMAGE RESTORATION • WOODSTOCK, GEORGIA',
-    'h1' => '24/7 Water Damage Restoration in Woodstock, GA 30188',
+    'h1' => 'Water Damage Cleanup and Restoration in Woodstock, GA',
     'intro' => 
     array (
-      'text' => 'Water in your basement, a burst pipe in the attic or sewage coming up through a floor drain? Our crew handles extraction, structural drying, sewage cleanup, mold prevention and repairs for homes and businesses across Woodstock ZIP codes 30188 and 30189, including Towne Lake, downtown and the Highway 92 corridor. Call now and a crew is dispatched immediately, any hour of the day or night.',
+      'text' => 'Water across the basement floor, a ceiling stain spreading under the upstairs bath, or sewage at the floor drain: we take the water out, dry the house properly and repair what it ruined. We work in homes and businesses across Woodstock 30188 and 30189, including Towne Lake, downtown and the Highway 92 corridor. Call (470) 672-2095 from Towne Lake, downtown or anywhere in Woodstock.',
       'links' => 
       array (
       ),
@@ -14295,12 +14295,12 @@ $FULL_PAGES = array (
       0 => 
       array (
         'kind' => 'h2',
-        'text' => 'How fast can an emergency water damage crew reach Towne Lake and downtown Woodstock?',
+        'text' => 'What does water damage cleanup in Woodstock include?',
       ),
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'A crew is dispatched immediately and reaches Woodstock straight down Highway 92 or I-575, covering Towne Lake, downtown and neighborhoods along the Little River.',
+        'text' => 'Getting standing water out, drying the walls, floors and framing until the readings say dry, cleaning anything that touched dirty water, and then repairing drywall, flooring and trim.',
         'links' => 
         array (
         ),
@@ -14308,256 +14308,156 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'Woodstock sits in Cherokee County, where Highway 92 runs directly west toward Acworth and I-575 connects north and south. That direct route means fast response to Towne Lake, downtown Woodstock, the Bascomb Carmel and Arnold Mill areas, and the neighborhoods along the Little River arm of Lake Allatoona. When water is coming in, every minute counts, and a crew is on the way the moment you call.',
+        'text' => 'Cleanup isn\'t finished when the floor looks dry. Water climbs drywall and soaks into subfloor, slab and block walls, so we measure every day and only pull the equipment when the numbers are back to normal. That\'s what keeps the job from turning into a mold problem a month later.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'kind' => 'h3',
-        'text' => 'Woodstock Water Damage Quick Answers',
-      ),
-      4 => 
-      array (
-        'kind' => 'defs',
-        'items' => 
-        array (
-          0 => 
-          array (
-            'label' => 'ZIP codes covered',
-            'text' => '30188 and 30189',
-            'links' => 
-            array (
-            ),
-          ),
-          1 => 
-          array (
-            'label' => 'Key areas',
-            'text' => 'Towne Lake, downtown Woodstock, Highway 92, I-575 corridor, Little River area',
-            'links' => 
-            array (
-            ),
-          ),
-          2 => 
-          array (
-            'label' => 'County',
-            'text' => 'Cherokee County',
-            'links' => 
-            array (
-            ),
-          ),
-          3 => 
-          array (
-            'label' => 'Most common calls',
-            'text' => 'burst pipes, flooded basements, sewage backups, AC leaks',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'label' => 'Mold window',
-            'text' => '24 to 48 hours on wet materials (EPA)',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'label' => 'Typical drying time',
-            'text' => 'about 3 to 5 days',
-            'links' => 
-            array (
-            ),
-          ),
-        ),
-      ),
-      5 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Water damage services in Woodstock, matched to your problem',
-      ),
-      6 => 
-      array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Service in Woodstock',
-          1 => 'When you need it',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Emergency water extraction',
-            1 => 'Standing water on floors, carpet or in a basement',
-          ),
-          1 => 
-          array (
-            0 => 'Water mitigation and drying',
-            1 => 'After any leak, to dry walls, floors and framing',
-          ),
-          2 => 
-          array (
-            0 => 'Burst pipe cleanup',
-            1 => 'Frozen or split pipes in attics, crawl spaces or walls',
-          ),
-          3 => 
-          array (
-            0 => 'Flooded basement cleanup',
-            1 => 'Seepage, sump pump failure or water heater leaks below grade',
-          ),
-          4 => 
-          array (
-            0 => 'Sewage backup cleanup',
-            1 => 'Sewage from floor drains, toilets or tubs',
-          ),
-          5 => 
-          array (
-            0 => 'Mold remediation',
-            1 => 'Musty smells or visible growth after a leak',
-          ),
-          6 => 
-          array (
-            0 => 'Ceiling and AC leak repair',
-            1 => 'Stains or drips from upstairs baths or attic air handlers',
-          ),
-          7 => 
-          array (
-            0 => 'Storm and roof leak cleanup',
-            1 => 'Water through the roof after wind, hail or falling trees',
-          ),
-          8 => 
-          array (
-            0 => 'Crawl space water removal',
-            1 => 'Standing water or humidity under the home',
-          ),
-          9 => 
-          array (
-            0 => 'Commercial water damage',
-            1 => 'Offices, shops and restaurants along Highway 92 and downtown',
-          ),
-          10 => 
-          array (
-            0 => 'Water damage repair',
-            1 => 'Drywall, flooring and finishes after drying',
-          ),
-        ),
-      ),
-      7 => 
-      array (
         'kind' => 'para',
-        'text' => 'Details on each: emergency water extraction, burst pipe water damage, flooded basement cleanup, sewage backup cleanup, mold remediation and water damage repair',
+        'text' => 'Water on the floor now? See emergency water extraction. Water in the basement? See flooded basement cleanup.',
         'links' => 
         array (
           0 => 
           array (
             'anchor' => 'emergency water extraction',
             'href' => '/emergency-water-extraction-acworth-ga',
-            'pos' => 17,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 28,
           ),
           1 => 
           array (
-            'anchor' => 'burst pipe water damage',
-            'href' => '/burst-pipe-water-damage-acworth-ga',
-            'pos' => 45,
-            'status' => 'kept',
-            'truncated' => false,
+            'anchor' => 'flooded basement cleanup',
+            'href' => '/flooded-basement-cleanup-acworth-ga',
+            'pos' => 83,
+          ),
+        ),
+      ),
+      4 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Woodstock at a glance',
+      ),
+      5 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'ZIP codes: 30188 and 30189',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'County: Cherokee County',
+            'links' => 
+            array (
+            ),
           ),
           2 => 
           array (
-            'anchor' => 'flooded basement cleanup',
-            'href' => '/flooded-basement-cleanup-acworth-ga',
-            'pos' => 70,
-            'status' => 'kept',
-            'truncated' => false,
+            'text' => 'Areas: Towne Lake, downtown Woodstock, Highway 92, the I-575 corridor, homes near the Little River arm of Lake Allatoona',
+            'links' => 
+            array (
+            ),
           ),
           3 => 
           array (
-            'anchor' => 'sewage backup cleanup',
-            'href' => '/sewage-backup-cleanup-acworth-ga',
-            'pos' => 96,
-            'status' => 'kept',
-            'truncated' => false,
+            'text' => 'Most common calls: basement water, burst pipes, sewage backups, AC drain leaks',
+            'links' => 
+            array (
+            ),
           ),
           4 => 
           array (
-            'anchor' => 'mold remediation',
-            'href' => '/mold-remediation-acworth-ga',
-            'pos' => 119,
-            'status' => 'kept',
-            'truncated' => false,
+            'text' => 'Mold can start: within 24 to 48 hours on wet materials (EPA)',
+            'links' => 
+            array (
+            ),
           ),
           5 => 
           array (
-            'anchor' => 'water damage repair',
-            'href' => '/water-damage-repair-acworth-ga',
-            'pos' => 140,
-            'status' => 'kept',
-            'truncated' => false,
+            'text' => 'Usual drying time: about 3 to 5 days',
+            'links' => 
+            array (
+            ),
           ),
+        ),
+      ),
+      6 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Water damage in Towne Lake homes',
+      ),
+      7 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Many Towne Lake houses are two stories with a basement dug into a sloped lot, plus a row of townhomes. The calls we get there are mostly the same few:',
+        'links' => 
+        array (
         ),
       ),
       8 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Woodstock neighborhoods and their water risks',
-      ),
-      9 => 
-      array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Area',
-          1 => 'Typical homes',
-          2 => 'Water risks we see',
-        ),
-        'rows' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
           0 => 
           array (
-            0 => 'Towne Lake',
-            1 => 'Two-story homes, many with basements; townhomes',
-            2 => 'Basement seepage, upstairs laundry leaks, AC overflows',
+            'text' => 'Basement seepage after several days of rain, at the wall and slab joint',
+            'links' => 
+            array (
+            ),
           ),
           1 => 
           array (
-            0 => 'Downtown Woodstock',
-            1 => 'Older homes, newer townhomes, mixed-use buildings',
-            2 => 'Older plumbing leaks, shared wall leaks, sewer issues',
+            'text' => 'Upstairs laundry or bathroom leaks that show up in the kitchen ceiling',
+            'links' => 
+            array (
+            ),
           ),
           2 => 
           array (
-            0 => 'Highway 92 corridor',
-            1 => 'Newer subdivisions and commercial centers',
-            2 => 'Slab leaks, appliance leaks, commercial water losses',
+            'text' => 'Attic AC drain lines that back up in summer',
+            'links' => 
+            array (
+            ),
           ),
           3 => 
           array (
-            0 => 'Little River and lake-area homes',
-            1 => 'Homes near the Little River arm of Lake Allatoona',
-            2 => 'Walkout basement seepage, high-water ground saturation',
+            'text' => 'Leaks through the shared wall between townhomes',
+            'links' => 
+            array (
+            ),
           ),
-          4 => 
+        ),
+      ),
+      9 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Emergency water removal in Towne Lake follows the same steps as anywhere else: stop the source, extract, dry and repair. See townhome water damage for leaks between units.',
+        'links' => 
+        array (
+          0 => 
           array (
-            0 => 'Bascomb Carmel and Arnold Mill areas',
-            1 => 'Established subdivisions',
-            2 => 'Crawl space water, frozen pipes, water heater failures',
+            'anchor' => 'townhome water damage',
+            'href' => '/townhome-water-damage-acworth-ga',
+            'pos' => 125,
           ),
         ),
       ),
       10 => 
       array (
         'kind' => 'h2',
-        'text' => 'Flooded basement in Woodstock: the Cherokee County clay problem',
+        'text' => 'Water damage repair in Woodstock',
       ),
       11 => 
       array (
         'kind' => 'para',
-        'text' => 'A flooded basement in Woodstock usually comes back to the same cause: clay soil that holds water against the foundation. Many Towne Lake and established neighborhood homes are built on slopes with basements set into the hill. After several days of rain, that soil stays saturated and pushes water through the wall-floor joint or block walls. A failed sump pump or a downspout dumping next to the house can turn seepage into standing water fast. Extraction, carpet pad removal and commercial dehumidification keep most finished basements from becoming a full rebuild.',
+        'text' => 'Once the house is dry, we put it back: new drywall where it was cut, insulation, baseboards, ceiling texture, paint and flooring. Repairs on wet framing don\'t last, so they always wait for the drying readings. When a leak only stained a ceiling, the repair can be as small as a patch and paint.',
         'links' => 
         array (
         ),
@@ -14565,32 +14465,45 @@ $FULL_PAGES = array (
       12 => 
       array (
         'kind' => 'h2',
-        'text' => 'Sewage backup in Woodstock: city sewer vs. septic',
+        'text' => 'Woodstock basements and Cherokee County clay',
       ),
       13 => 
       array (
         'kind' => 'para',
-        'text' => 'Depending on the address, homes in and around Woodstock are on city sewer, county sewer or private septic systems. Responsibility generally works the same way on public systems: the utility maintains the mains, and the homeowner owns the private line from the house. On septic, the homeowner owns the whole system. Either way, sewage inside the home is Category 3 water and needs containment, removal of porous materials, disinfection and drying.',
+        'text' => 'The clay around Woodstock holds water for days after a storm. On a hillside lot, that wet soil sits against the uphill basement wall and pushes water in through block or at the slab joint. If the sump pump stops or a downspout empties next to the foundation, a damp corner becomes standing water. Fast extraction, pad removal and strong dehumidifiers save most finished basements from a full rebuild.',
         'links' => 
         array (
         ),
       ),
       14 => 
       array (
+        'kind' => 'h2',
+        'text' => 'Sewage backup in Woodstock: city sewer or septic',
+      ),
+      15 => 
+      array (
         'kind' => 'para',
-        'text' => 'Signs your backup may be septic-related:',
+        'text' => 'Depending on the address, Woodstock homes are on City of Woodstock sewer, county sewer or a private septic system. On public sewer, the utility looks after the main and the homeowner owns the line from the house. On septic, the whole system is the homeowner\'s.',
         'links' => 
         array (
         ),
       ),
-      15 => 
+      16 => 
+      array (
+        'kind' => 'para',
+        'text' => 'A drain or sewer line that\'s blocked is opened by a plumber or septic company. Our job is inside the house: closing off the area, removing what sewage soaked, disinfecting and drying. Signs it may be the septic system:',
+        'links' => 
+        array (
+        ),
+      ),
+      17 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Slow drains throughout the home',
+            'text' => 'Slow drains in more than one room',
             'links' => 
             array (
             ),
@@ -14604,74 +14517,14 @@ $FULL_PAGES = array (
           ),
           2 => 
           array (
-            'text' => 'Odor near the drain field',
+            'text' => 'A smell near the drain field',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Backups after heavy rain saturates the ground',
-            'links' => 
-            array (
-            ),
-          ),
-        ),
-      ),
-      16 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'What happens after you call: a Woodstock water damage timeline',
-      ),
-      17 => 
-      array (
-        'kind' => 'defs',
-        'items' => 
-        array (
-          0 => 
-          array (
-            'label' => 'Right away',
-            'text' => 'the crew is dispatched immediately with extraction and drying equipment.',
-            'links' => 
-            array (
-            ),
-          ),
-          1 => 
-          array (
-            'label' => 'On arrival',
-            'text' => 'the water source is stopped, electrical safety is checked and every wet area is photographed.',
-            'links' => 
-            array (
-            ),
-          ),
-          2 => 
-          array (
-            'label' => 'First few hours',
-            'text' => 'thermal imaging and moisture meters map the damage, standing water is extracted and materials that can\'t be saved are removed.',
-            'links' => 
-            array (
-            ),
-          ),
-          3 => 
-          array (
-            'label' => 'Same visit',
-            'text' => 'dehumidifiers and air movers are set up, and antimicrobial treatment goes on affected surfaces.',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'label' => 'Days 1 to 5',
-            'text' => 'daily moisture readings track drying until every material reaches its dry goal.',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'label' => 'After drying',
-            'text' => 'drywall, flooring and finishes are restored, and you get the records your insurer will ask for.',
+            'text' => 'Backups after heavy rain',
             'links' => 
             array (
             ),
@@ -14680,167 +14533,129 @@ $FULL_PAGES = array (
       ),
       18 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Water removal in Woodstock lake-area homes',
-      ),
-      19 => 
-      array (
         'kind' => 'para',
-        'text' => 'Homes near the Little River arm of Lake Allatoona face the same lake-home problems as the rest of the shoreline: walkout basements against saturated slopes, long stretches of high water and seasonal or vacant homes where leaks go unnoticed. Water removal in Woodstock, GA lake homes often means drying lower levels with block walls and slabs, which take longer than upper floors. See Lake Allatoona water damage restoration',
+        'text' => 'See sewage backup cleanup.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'Lake Allatoona water damage restoration',
-            'href' => '/lake-allatoona-water-damage',
-            'pos' => 384,
-            'status' => 'kept',
-            'truncated' => false,
+            'anchor' => 'sewage backup cleanup',
+            'href' => '/sewage-backup-cleanup-acworth-ga',
+            'pos' => 4,
           ),
         ),
       ),
-      20 => 
+      19 => 
       array (
         'kind' => 'h2',
-        'text' => 'Commercial water damage in Woodstock',
+        'text' => 'Water leak repair: who fixes what?',
+      ),
+      20 => 
+      array (
+        'kind' => 'para',
+        'text' => 'A plumber repairs the leaking pipe, valve or fixture. We handle the water it left behind: finding how far it spread with thermal imaging, drying the wall or floor, and repairing what got damaged. If you call us first, we\'ll tell you when you also need a plumber.',
+        'links' => 
+        array (
+        ),
       ),
       21 => 
       array (
+        'kind' => 'h2',
+        'text' => 'Storm damage repair in Woodstock',
+      ),
+      22 => 
+      array (
         'kind' => 'para',
-        'text' => 'Downtown Woodstock\'s shops and restaurants, plus the retail and office centers along Highway 92 and I-575, get after-hours drying and phased work to keep doors open. Restaurant water losses involving floor drains or grease traps are treated as contaminated. See commercial water damage restoration',
+        'text' => 'A tree limb or wind-driven rain can open the roof and soak attic insulation and ceilings overnight. We tarp the opening, dry the attic and rooms below, and repair the inside. The roof itself goes to a roofer. See storm damage cleanup.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'storm damage cleanup',
+            'href' => '/storm-roof-leak-water-damage-acworth-ga',
+            'pos' => 213,
+          ),
+        ),
+      ),
+      23 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Homes near the Little River and Lake Allatoona',
+      ),
+      24 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Homes near the Little River arm of the lake deal with walkout basements set against wet slopes, and second homes where a leak runs for days. Lower levels with block walls and slabs take longer to dry than upper floors. See high water and lake home basements.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'high water and lake home basements',
+            'href' => '/resources/lake-allatoona-high-water-basement',
+            'pos' => 223,
+          ),
+        ),
+      ),
+      25 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Businesses in downtown Woodstock and on Highway 92',
+      ),
+      26 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Shops and restaurants downtown and along Highway 92 and I-575 get containment and after-hours drying so the doors can stay open. See commercial water damage restoration.',
         'links' => 
         array (
           0 => 
           array (
             'anchor' => 'commercial water damage restoration',
             'href' => '/commercial-water-damage-acworth-ga',
-            'pos' => 262,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 133,
           ),
         ),
-      ),
-      22 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How much does water damage cleanup cost in Woodstock?',
-      ),
-      23 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Most water damage jobs in the area fall in a typical range of about $1,400 to $3,800 for extraction and drying. Small leaks caught fast cost less; finished basements, sewage and multi-room losses with rebuilding cost more. The main cost drivers are the size of the wet area, the type of water and how long it sat.',
-        'links' => 
-        array (
-        ),
-      ),
-      24 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Insurance for Woodstock water damage',
-      ),
-      25 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Sudden leaks like burst pipes and appliance failures are usually covered by homeowners policies. Lake-level or creek flooding needs flood coverage. Sewer backup typically needs a water backup endorsement. Photos and drying logs support every claim. See water damage insurance claim help',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'water damage insurance claim help',
-            'href' => '/water-damage-insurance-claim-acworth-ga',
-            'pos' => 253,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
-      ),
-      26 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Nearby areas',
       ),
       27 => 
       array (
-        'kind' => 'para',
-        'text' => 'The same crew also covers Acworth, Kennesaw and the Lake Allatoona shoreline. See all service areas',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'Acworth',
-            'href' => '/',
-            'pos' => 26,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-          1 => 
-          array (
-            'anchor' => 'Kennesaw',
-            'href' => '/locations/kennesaw-ga',
-            'pos' => 35,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-          2 => 
-          array (
-            'anchor' => 'all service areas',
-            'href' => '/locations',
-            'pos' => 82,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
+        'kind' => 'h2',
+        'text' => 'What makes a Woodstock water job bigger or smaller?',
       ),
       28 => 
       array (
-        'kind' => 'faq_section',
-        'h2' => 'Woodstock Water Damage FAQs',
+        'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'q' => 'Do you serve Towne Lake?',
-            'a' => 'Yes. Towne Lake and the surrounding Woodstock neighborhoods in 30188 and 30189 are covered 24/7.',
+            'text' => 'How much of the house got wet',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'q' => 'Is water damage in Woodstock usually covered by insurance?',
-            'a' => 'Sudden leaks usually are. Outside flooding and gradual leaks often aren\'t. Check your policy and document everything.',
+            'text' => 'Clean water, storm water or sewage',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'q' => 'What causes basement floods in Towne Lake homes?',
-            'a' => 'Sloped lots, saturated clay soil and sump pump failures after heavy rain are the most common causes.',
+            'text' => 'How much drywall, pad and insulation has to come out',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'q' => 'Can you handle septic backups in Woodstock?',
-            'a' => 'Yes. The cleanup inside the home is handled; the tank and drain field are serviced by a septic company.',
+            'text' => 'Basement slabs and block walls, which dry slower',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'q' => 'How long will drying take?',
-            'a' => 'Usually 3 to 5 days, longer for basements with block walls or slabs.',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'q' => 'Is the water damage crew available on holidays?',
-            'a' => 'Yes. Crews are dispatched 24/7, 365 days a year.',
+            'text' => 'Whether repairs come after the drying',
             'links' => 
             array (
             ),
@@ -14850,12 +14665,118 @@ $FULL_PAGES = array (
       29 => 
       array (
         'kind' => 'h2',
-        'text' => 'Water damage in Woodstock right now?',
+        'text' => 'Insurance for Woodstock water damage',
       ),
       30 => 
       array (
         'kind' => 'para',
-        'text' => 'Call and a crew is on the way. Our 24/7 water damage restoration crew in Woodstock, GA handles burst pipes, flooded basements, sewage backups and storm leaks across 30188 and 30189. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'Sudden leaks like burst pipes and appliance failures are usually covered by homeowners insurance. Lake or creek water needs flood coverage, and sewer backup usually needs an add-on. Photos and drying logs go with every claim. See water damage insurance claim help.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'water damage insurance claim help',
+            'href' => '/water-damage-insurance-claim-acworth-ga',
+            'pos' => 230,
+          ),
+        ),
+      ),
+      31 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Nearby areas',
+      ),
+      32 => 
+      array (
+        'kind' => 'para',
+        'text' => 'We also work in Acworth and Kennesaw. See all service areas.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'Acworth',
+            'href' => '/',
+            'pos' => 16,
+          ),
+          1 => 
+          array (
+            'anchor' => 'Kennesaw',
+            'href' => '/locations/kennesaw-ga',
+            'pos' => 28,
+          ),
+          2 => 
+          array (
+            'anchor' => 'all service areas',
+            'href' => '/locations',
+            'pos' => 42,
+          ),
+        ),
+      ),
+      33 => 
+      array (
+        'kind' => 'faq_section',
+        'h2' => 'Woodstock Water Damage FAQs',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'q' => 'Do you work in Towne Lake?',
+            'a' => 'Yes. Towne Lake and the rest of Woodstock 30188 and 30189 are covered day and night.',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'q' => 'Do you repair the damage too, or only dry it?',
+            'a' => 'Both. After the drying readings are normal, we replace drywall, insulation, trim and flooring and match paint.',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'q' => 'Do you clean drains or fix leaking pipes?',
+            'a' => 'No. A plumber clears drains and repairs pipes. We remove the water, dry the house and clean up any sewage inside.',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'q' => 'Can you clean up after a septic backup in Woodstock?',
+            'a' => 'Yes. We clean and disinfect inside the home. The tank and drain field are serviced by a septic company.',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'q' => 'Why does my Towne Lake basement get wet after heavy rain?',
+            'a' => 'Sloped lots and clay soil hold water against the uphill wall, and a sump pump that can\'t keep up lets it in.',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
+            'q' => 'How long does drying take?',
+            'a' => 'Usually 3 to 5 days, longer for basements with block walls or slabs.',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      34 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Water damage in Woodstock right now?',
+      ),
+      35 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Turn the water off, keep away from anything sagging overhead and dial (470) 672-2095. We do cleanup, drying and repairs across Woodstock 30188 and 30189.',
         'links' => 
         array (
         ),
@@ -14865,52 +14786,59 @@ $FULL_PAGES = array (
     array (
       0 => 
       array (
-        'q' => 'Do you serve Towne Lake?',
-        'a' => 'Yes. Towne Lake and the surrounding Woodstock neighborhoods in 30188 and 30189 are covered 24/7.',
+        'q' => 'Do you work in Towne Lake?',
+        'a' => 'Yes. Towne Lake and the rest of Woodstock 30188 and 30189 are covered day and night.',
         'links' => 
         array (
         ),
       ),
       1 => 
       array (
-        'q' => 'Is water damage in Woodstock usually covered by insurance?',
-        'a' => 'Sudden leaks usually are. Outside flooding and gradual leaks often aren\'t. Check your policy and document everything.',
+        'q' => 'Do you repair the damage too, or only dry it?',
+        'a' => 'Both. After the drying readings are normal, we replace drywall, insulation, trim and flooring and match paint.',
         'links' => 
         array (
         ),
       ),
       2 => 
       array (
-        'q' => 'What causes basement floods in Towne Lake homes?',
-        'a' => 'Sloped lots, saturated clay soil and sump pump failures after heavy rain are the most common causes.',
+        'q' => 'Do you clean drains or fix leaking pipes?',
+        'a' => 'No. A plumber clears drains and repairs pipes. We remove the water, dry the house and clean up any sewage inside.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'q' => 'Can you handle septic backups in Woodstock?',
-        'a' => 'Yes. The cleanup inside the home is handled; the tank and drain field are serviced by a septic company.',
+        'q' => 'Can you clean up after a septic backup in Woodstock?',
+        'a' => 'Yes. We clean and disinfect inside the home. The tank and drain field are serviced by a septic company.',
         'links' => 
         array (
         ),
       ),
       4 => 
       array (
-        'q' => 'How long will drying take?',
-        'a' => 'Usually 3 to 5 days, longer for basements with block walls or slabs.',
+        'q' => 'Why does my Towne Lake basement get wet after heavy rain?',
+        'a' => 'Sloped lots and clay soil hold water against the uphill wall, and a sump pump that can\'t keep up lets it in.',
         'links' => 
         array (
         ),
       ),
       5 => 
       array (
-        'q' => 'Is the water damage crew available on holidays?',
-        'a' => 'Yes. Crews are dispatched 24/7, 365 days a year.',
+        'q' => 'How long does drying take?',
+        'a' => 'Usually 3 to 5 days, longer for basements with block walls or slabs.',
         'links' => 
         array (
         ),
       ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Water removal and drying',
+      1 => 'Drywall and flooring repairs',
+      2 => 'Sewage and septic backup cleanup',
+      3 => 'Answering day and night',
     ),
   ),
   '/locations/cartersville-ga' => 
