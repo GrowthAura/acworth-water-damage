@@ -3854,13 +3854,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'service',
     'tab' => 8,
-    'meta_title' => 'Mold Remediation Acworth GA | Fast Removal After Water Damage',
-    'meta_description' => 'Mold after a leak or flood in Acworth, GA 30101 & 30102? Containment, removal & drying. Call (470) 672-2095 now.',
+    'meta_title' => 'Mold Remediation Acworth GA | Mold Removal & Cleanup',
+    'meta_description' => 'Mold after a leak or flood in Acworth, GA? Mold removal with containment, HEPA cleanup and drying for 30101 & 30102. Call (470) 672-2095.',
     'eyebrow' => 'MOLD REMEDIATION • ACWORTH, GEORGIA',
     'h1' => 'Professional Mold Remediation in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'Mold after a leak, flood or long-running moisture problem needs more than a spray bottle. Our crew contains the affected area, removes moldy materials, cleans with HEPA filtration and fixes the moisture that fed it, for homes and businesses across Acworth 30101 and 30102. Basements, crawl spaces, attics and walls behind old leaks are where we find it most. Call now and a crew is dispatched quickly.',
+      'text' => 'Mold after a leak, flood or long-running moisture problem needs more than a spray bottle. Our crew contains the affected area, removes moldy materials, cleans with HEPA filtration and fixes the moisture that fed it, for homes and businesses across Acworth 30101 and 30102. Basements, crawl spaces, attics and walls behind old leaks are where we find it most. Call (470) 672-2095 to set up an inspection and a removal plan.',
       'links' => 
       array (
       ),
@@ -3888,17 +3888,37 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'Mold spores are already in every home. All they need to grow is moisture, a food source like drywall paper, wood or carpet backing, and a little time. In Acworth, where humid air keeps materials damp longer, a leak that isn\'t dried properly gives mold everything it needs. That\'s why mold remediation in Acworth, GA always starts by finding and fixing the moisture source, not just cleaning what\'s visible.',
+        'text' => 'Mold spores are already in every home. All they need to grow is moisture, a food source like drywall paper, wood or carpet backing, and a little time. In Acworth, where humid air keeps materials damp longer, a leak that isn\'t dried properly gives mold everything it needs. That\'s why mold remediation and mold removal in Acworth always start by finding and fixing the moisture, not only cleaning what you can see.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
+        'kind' => 'para',
+        'text' => 'Not sure yet if it\'s mold? Start with mold inspection in Acworth. Still have a wet area? Get it dried first with emergency water extraction in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'mold inspection in Acworth',
+            'href' => '/mold-inspection-acworth-ga',
+            'pos' => 38,
+          ),
+          1 => 
+          array (
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 113,
+          ),
+        ),
+      ),
+      4 => 
+      array (
         'kind' => 'h2',
         'text' => 'Where does mold grow in Acworth homes?',
       ),
-      4 => 
+      5 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -3945,21 +3965,22 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          6 => 
-          array (
-            'text' => 'Mold after flood events often shows up in places nobody looked, like the back side of baseboards or the bottom of wall cavities.',
-            'links' => 
-            array (
-            ),
-          ),
         ),
       ),
-      5 => 
+      6 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Mold after flood events often shows up in places nobody looked, like the back side of baseboards or the bottom of wall cavities.',
+        'links' => 
+        array (
+        ),
+      ),
+      7 => 
       array (
         'kind' => 'h2',
-        'text' => 'Signs you need mold removal in Acworth',
+        'text' => 'What are the signs you need mold removal in Acworth?',
       ),
-      6 => 
+      8 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -4008,10 +4029,10 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      7 => 
+      9 => 
       array (
         'kind' => 'para',
-        'text' => 'If you see or smell any of these, mold removal in Acworth should start with an inspection of the moisture behind it. See mold inspection in Acworth',
+        'text' => 'If you see or smell any of these, mold removal in Acworth should start with an inspection of the moisture behind it. See mold inspection in Acworth.',
         'links' => 
         array (
           0 => 
@@ -4024,12 +4045,12 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      8 => 
+      10 => 
       array (
         'kind' => 'h2',
         'text' => 'How does mold remediation work?',
       ),
-      9 => 
+      11 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -4099,12 +4120,12 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      10 => 
+      12 => 
       array (
         'kind' => 'h2',
         'text' => 'Why containment and HEPA filtration matter',
       ),
-      11 => 
+      13 => 
       array (
         'kind' => 'para',
         'text' => 'When moldy drywall is cut or scrubbed, millions of spores are released. Containment uses plastic sheeting and an air scrubber that exhausts filtered air, creating negative pressure so air flows into the work area, not out of it. HEPA filters capture particles down to 0.3 microns with very high efficiency, which includes mold spores. Together, containment and HEPA filtration protect the rest of your home during the work.',
@@ -4112,12 +4133,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      12 => 
+      14 => 
       array (
         'kind' => 'h2',
         'text' => 'Black mold removal in Acworth, GA',
       ),
-      13 => 
+      15 => 
       array (
         'kind' => 'para',
         'text' => '"Black mold" usually refers to Stachybotrys chartarum, a dark mold that grows on materials that stay wet for a long time, like drywall after an unrepaired leak. Not every black-colored mold is Stachybotrys, and color alone doesn\'t tell you the type. What matters for black mold removal in Acworth, GA is the same as for any mold: contain it, remove it, and fix the moisture. The EPA does not recommend relying on testing to decide whether mold should be removed; if it\'s growing, it should be cleaned up.',
@@ -4125,12 +4146,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      14 => 
+      16 => 
       array (
         'kind' => 'h2',
-        'text' => 'Mold cleanup in Acworth after flooding and leaks',
+        'text' => 'Where does mold show up after a flood or leak?',
       ),
-      15 => 
+      17 => 
       array (
         'kind' => 'para',
         'text' => 'Mold cleanup in Acworth often follows water damage that wasn\'t dried completely:',
@@ -4138,70 +4159,75 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      16 => 
+      18 => 
       array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Water event',
-          1 => 'Where mold usually follows',
-        ),
-        'rows' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
           0 => 
           array (
-            0 => 'Basement seepage or flooding',
-            1 => 'Bottom of drywall, carpet pad, baseboards',
+            'text' => 'Basement seepage or flooding: bottom of drywall, carpet pad and baseboards',
+            'links' => 
+            array (
+            ),
           ),
           1 => 
           array (
-            0 => 'Burst pipe in attic or wall',
-            1 => 'Ceiling drywall, insulation, wall cavities',
+            'text' => 'Burst pipe in an attic or wall: ceiling drywall, insulation and wall cavities',
+            'links' => 
+            array (
+            ),
           ),
           2 => 
           array (
-            0 => 'AC condensate overflow',
-            1 => 'Ceiling drywall, attic insulation, ductwork area',
+            'text' => 'AC condensate overflow: ceiling drywall, attic insulation and around ducts',
+            'links' => 
+            array (
+            ),
           ),
           3 => 
           array (
-            0 => 'Slow sink or toilet leak',
-            1 => 'Vanity bottoms, subfloor, behind tile',
+            'text' => 'Slow sink or toilet leak: vanity bottoms, subfloor and behind tile',
+            'links' => 
+            array (
+            ),
           ),
           4 => 
           array (
-            0 => 'Crawl space water',
-            1 => 'Floor joists, subfloor, vapor barrier',
+            'text' => 'Crawl space water: floor joists, subfloor and vapor barrier',
+            'links' => 
+            array (
+            ),
           ),
           5 => 
           array (
-            0 => 'Roof leak',
-            1 => 'Roof decking, rafters, attic insulation',
+            'text' => 'Roof leak: roof decking, rafters and attic insulation',
+            'links' => 
+            array (
+            ),
           ),
         ),
       ),
-      17 => 
+      19 => 
       array (
         'kind' => 'para',
-        'text' => 'Fixing the water problem first is part of the job. See water mitigation in Acworth',
+        'text' => 'Fixing the water problem is part of the job. See water damage restoration in Acworth.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'water mitigation in Acworth',
-            'href' => '/water-mitigation-acworth-ga',
-            'pos' => 55,
-            'status' => 'kept',
-            'truncated' => false,
+            'anchor' => 'water damage restoration in Acworth',
+            'href' => '/',
+            'pos' => 49,
           ),
         ),
       ),
-      18 => 
+      20 => 
       array (
         'kind' => 'h2',
         'text' => 'Can I clean mold myself?',
       ),
-      19 => 
+      21 => 
       array (
         'kind' => 'para',
         'text' => 'The EPA\'s general guidance is that a homeowner can often handle a small area, roughly 10 square feet or less, on hard surfaces with protective gear, if the moisture problem is fixed. Larger areas, mold inside walls or HVAC systems, mold after sewage or floodwater and anyone with health concerns call for professional remediation. Don\'t use bleach on drywall or wood: it doesn\'t reach roots in porous materials and adds moisture.',
@@ -4209,12 +4235,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      20 => 
+      22 => 
       array (
         'kind' => 'h2',
         'text' => 'How to keep mold from coming back',
       ),
-      21 => 
+      23 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -4270,41 +4296,95 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      22 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How much does mold remediation cost in Acworth?',
-      ),
-      23 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Cost depends on the size of the affected area, where it is and how much material must be removed. A small, contained area costs far less than mold spread through a finished basement or attic. Many residential jobs fall in the low thousands, while large or hard-to-reach areas, like crawl spaces and attics, can run higher. Fixing the moisture source can add cost but prevents paying twice.',
-        'links' => 
-        array (
-        ),
-      ),
       24 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Is mold remediation covered by insurance?',
-      ),
-      25 => 
-      array (
         'kind' => 'para',
-        'text' => 'Coverage usually depends on the cause. Mold resulting from a sudden, covered water event like a burst pipe may be included, often with limits. Mold from long-term leaks, humidity or poor maintenance is commonly excluded. Check your policy for a mold limit or exclusion. See water damage insurance claim help in Acworth',
+        'text' => 'Musty smell in the basement? See musty basement signs to check for.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'water damage insurance claim help',
-            'href' => '/water-damage-insurance-claim-acworth-ga',
-            'pos' => 274,
-            'status' => 'kept',
-            'truncated' => true,
+            'anchor' => 'musty basement signs to check for',
+            'href' => '/resources/musty-basement-water-damage-signs',
+            'pos' => 33,
           ),
         ),
       ),
+      25 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'What makes a mold job bigger or smaller?',
+      ),
       26 => 
+      array (
+        'kind' => 'para',
+        'text' => 'A small patch caught early is a short job. Mold spread through a finished basement or attic takes more.',
+        'links' => 
+        array (
+        ),
+      ),
+      27 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'How many square feet are affected',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Where it is: open wall, inside a wall, attic or crawl space',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'How much drywall, insulation and carpet has to come out',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Whether the moisture source still needs fixing',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'How much drying is needed before rebuild',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      28 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Is mold remediation covered by insurance?',
+      ),
+      29 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Coverage usually depends on the cause. Mold resulting from a sudden, covered water event like a burst pipe may be included, often with limits. Mold from long-term leaks, humidity or poor maintenance is commonly excluded. Check your policy for a mold limit or exclusion. See water damage insurance claim help in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'water damage insurance claim help in Acworth',
+            'href' => '/water-damage-insurance-claim-acworth-ga',
+            'pos' => 274,
+          ),
+        ),
+      ),
+      30 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Mold Remediation FAQs',
@@ -4322,9 +4402,6 @@ $FULL_PAGES = array (
           array (
             'q' => 'Does mold come back after remediation?',
             'a' => 'Not if the moisture source is fixed and the area stays dry. Mold returns when the leak, seepage or humidity that caused it isn\'t corrected.',
-            'links' => 
-            array (
-            ),
           ),
           2 => 
           array (
@@ -4344,23 +4421,25 @@ $FULL_PAGES = array (
           ),
           4 => 
           array (
-            'q' => 'Should I test for mold first?',
-            'a' => 'If you can see mold, testing usually isn\'t needed to start cleanup. Testing can help when there\'s a smell but no visible growth, or after remediation.',
-            'links' => 
-            array (
-            ),
+            'q' => 'Should I test for mold before removal?',
+            'a' => 'If you can see mold, testing usually isn\'t needed before cleanup. Testing helps when there\'s a musty smell but no visible growth, or to check the area after remediation.',
+          ),
+          5 => 
+          array (
+            'q' => 'What is the difference between mold remediation and mold removal?',
+            'a' => 'People use both words for the same job. Remediation means the full process: containing the area, removing moldy materials, cleaning, drying and fixing the moisture so it doesn\'t return.',
           ),
         ),
       ),
-      27 => 
+      31 => 
       array (
         'kind' => 'h2',
         'text' => 'Mold in your Acworth home?',
       ),
-      28 => 
+      32 => 
       array (
         'kind' => 'para',
-        'text' => 'Don\'t let it spread. Our mold remediation crew in Acworth, GA handles containment, removal and moisture correction for basements, crawl spaces, attics and walls across 30101 and 30102. Call (470) 672-2095 to get started.',
+        'text' => 'Mold keeps growing as long as the moisture behind it is there. Our crew contains it, removes it and fixes the source in basements, crawl spaces, attics and walls across 30101 and 30102. Call (470) 672-2095 to set up an inspection and a removal plan.',
         'links' => 
         array (
         ),
@@ -4380,9 +4459,6 @@ $FULL_PAGES = array (
       array (
         'q' => 'Does mold come back after remediation?',
         'a' => 'Not if the moisture source is fixed and the area stays dry. Mold returns when the leak, seepage or humidity that caused it isn\'t corrected.',
-        'links' => 
-        array (
-        ),
       ),
       2 => 
       array (
@@ -4402,12 +4478,21 @@ $FULL_PAGES = array (
       ),
       4 => 
       array (
-        'q' => 'Should I test for mold first?',
-        'a' => 'If you can see mold, testing usually isn\'t needed to start cleanup. Testing can help when there\'s a smell but no visible growth, or after remediation.',
-        'links' => 
-        array (
-        ),
+        'q' => 'Should I test for mold before removal?',
+        'a' => 'If you can see mold, testing usually isn\'t needed before cleanup. Testing helps when there\'s a musty smell but no visible growth, or to check the area after remediation.',
       ),
+      5 => 
+      array (
+        'q' => 'What is the difference between mold remediation and mold removal?',
+        'a' => 'People use both words for the same job. Remediation means the full process: containing the area, removing moldy materials, cleaning, drying and fixing the moisture so it doesn\'t return.',
+      ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Containment on every job',
+      1 => 'HEPA air scrubbers',
+      2 => 'Moisture source fixed first',
+      3 => 'Basements, crawls and attics',
     ),
   ),
   '/ceiling-water-damage-repair-acworth-ga' => 
