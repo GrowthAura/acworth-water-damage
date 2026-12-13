@@ -8201,12 +8201,12 @@ $FULL_PAGES = array (
     'type' => 'service',
     'tab' => 17,
     'meta_title' => 'Mold Inspection Acworth GA | Moisture & Air Testing',
-    'meta_description' => 'Musty smell or hidden leak in Acworth, GA 30101 & 30102? Mold inspection & moisture testing. Call (470) 672-2095.',
+    'meta_description' => 'Musty smell or a leak you\'re not sure dried? Mold inspection, moisture mapping and air testing for Acworth, GA 30101 & 30102 homes. Call (470) 672-2095.',
     'eyebrow' => 'MOLD INSPECTION • ACWORTH, GEORGIA',
     'h1' => 'Professional Mold Inspection in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'A musty smell, a stain that keeps coming back or a leak you\'re not sure was dried properly: all of these point to moisture you can\'t see. Our crew uses thermal imaging, moisture meters and, when it helps, air sampling to find hidden mold and the water feeding it in homes across Acworth 30101 and 30102. You get clear answers about what\'s there and what it takes to fix. Call now to schedule.',
+      'text' => 'A musty smell, a stain that keeps coming back or a leak you\'re not sure was dried properly: all of these point to moisture you can\'t see. Our crew uses thermal imaging, moisture meters and, when it helps, air sampling to find hidden mold and the water feeding it in homes across Acworth 30101 and 30102. You get clear answers about what\'s there and what it takes to fix. Book a visit at (470) 672-2095 and we\'ll start with where the smell is strongest.',
       'links' => 
       array (
       ),
@@ -8241,10 +8241,30 @@ $FULL_PAGES = array (
       ),
       3 => 
       array (
+        'kind' => 'para',
+        'text' => 'Already see mold? Testing first isn\'t needed. See mold remediation in Acworth. Smell is strongest downstairs? Read musty basement signs.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'mold remediation in Acworth',
+            'href' => '/mold-remediation-acworth-ga',
+            'pos' => 50,
+          ),
+          1 => 
+          array (
+            'anchor' => 'musty basement signs',
+            'href' => '/resources/musty-basement-water-damage-signs',
+            'pos' => 115,
+          ),
+        ),
+      ),
+      4 => 
+      array (
         'kind' => 'h3',
         'text' => 'Mold Inspection Quick Answers',
       ),
-      4 => 
+      5 => 
       array (
         'kind' => 'defs',
         'items' => 
@@ -8299,12 +8319,12 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      5 => 
+      6 => 
       array (
         'kind' => 'h2',
         'text' => 'What does a mold inspection in Acworth, GA include?',
       ),
-      6 => 
+      7 => 
       array (
         'kind' => 'defs',
         'items' => 
@@ -8367,54 +8387,61 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      7 => 
+      8 => 
       array (
         'kind' => 'h2',
         'text' => 'Mold testing in Acworth: when it helps and when it doesn\'t',
       ),
-      8 => 
+      9 => 
       array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Situation',
-          1 => 'Is mold testing useful?',
-        ),
-        'rows' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
           0 => 
           array (
-            0 => 'Visible mold growth',
-            1 => 'Usually not needed; clean it up',
+            'text' => 'Visible mold: testing usually isn\'t needed; it gets cleaned up',
+            'links' => 
+            array (
+            ),
           ),
           1 => 
           array (
-            0 => 'Musty smell, no visible mold',
-            1 => 'Yes, to help locate hidden growth',
+            'text' => 'Musty smell with nothing visible: yes, to help find hidden growth',
+            'links' => 
+            array (
+            ),
           ),
           2 => 
           array (
-            0 => 'After a leak to confirm nothing grew',
-            1 => 'Moisture readings first; testing sometimes',
+            'text' => 'After a leak, to check nothing grew: moisture readings first, testing sometimes',
+            'links' => 
+            array (
+            ),
           ),
           3 => 
           array (
-            0 => 'Buying or selling a home',
-            1 => 'Often helpful for peace of mind',
+            'text' => 'Buying or selling a home: often worth it for peace of mind',
+            'links' => 
+            array (
+            ),
           ),
           4 => 
           array (
-            0 => 'After remediation (clearance)',
-            1 => 'Yes, to confirm the area is back to normal',
+            'text' => 'After remediation: yes, to confirm the area is back to normal',
+            'links' => 
+            array (
+            ),
           ),
           5 => 
           array (
-            0 => 'Health concerns in the household',
-            1 => 'Can help guide decisions with a doctor',
+            'text' => 'Health worries in the household: results can help you and your doctor decide',
+            'links' => 
+            array (
+            ),
           ),
         ),
       ),
-      9 => 
+      10 => 
       array (
         'kind' => 'para',
         'text' => 'Mold testing in Acworth isn\'t a substitute for finding moisture. A sample tells you spores are present; moisture mapping tells you where the problem is.',
@@ -8422,12 +8449,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      10 => 
+      11 => 
       array (
         'kind' => 'h2',
         'text' => 'Hidden moisture: where inspectors look first',
       ),
-      11 => 
+      12 => 
       array (
         'kind' => 'para',
         'text' => 'Hidden moisture is the real target of any inspection. In Acworth homes, the usual places are:',
@@ -8435,7 +8462,7 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      12 => 
+      13 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -8489,24 +8516,12 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          7 => 
-          array (
-            'text' => 'Thermal imaging speeds this up by showing temperature differences that often mean water, without opening walls.',
-            'links' => 
-            array (
-            ),
-          ),
         ),
-      ),
-      13 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How thermal imaging finds problems without cutting walls',
       ),
       14 => 
       array (
         'kind' => 'para',
-        'text' => 'Wet materials are usually cooler than dry ones because water evaporating pulls heat away. A thermal imaging camera shows those cool spots as color patterns on walls, ceilings and floors. It doesn\'t see mold directly, and some cool spots are just drafts or insulation gaps, so every suspect area is confirmed with a moisture meter. Together, thermal imaging and moisture readings point to exactly where a wall or floor needs to be opened, if at all.',
+        'text' => 'Thermal imaging speeds this up by showing temperature differences that often mean water, without opening walls.',
         'links' => 
         array (
         ),
@@ -8514,12 +8529,12 @@ $FULL_PAGES = array (
       15 => 
       array (
         'kind' => 'h2',
-        'text' => 'Air quality test: what the numbers mean',
+        'text' => 'How thermal imaging finds problems without cutting walls',
       ),
       16 => 
       array (
         'kind' => 'para',
-        'text' => 'An air quality test collects air samples inside and outside the home. A lab counts and identifies mold spores in each. Indoor levels much higher than outdoor, or indoor types not found outside, suggest a hidden source. Mold spores are always present outdoors, so the comparison matters more than any single number. Results guide the next step: more inspection, remediation or nothing at all.',
+        'text' => 'Wet materials are usually cooler than dry ones because water evaporating pulls heat away. A thermal imaging camera shows those cool spots as color patterns on walls, ceilings and floors. It doesn\'t see mold directly, and some cool spots are just drafts or insulation gaps, so every suspect area is confirmed with a moisture meter. Together, thermal imaging and moisture readings point to exactly where a wall or floor needs to be opened, if at all.',
         'links' => 
         array (
         ),
@@ -8527,9 +8542,22 @@ $FULL_PAGES = array (
       17 => 
       array (
         'kind' => 'h2',
-        'text' => 'Choosing a mold inspector in Acworth, GA',
+        'text' => 'Air quality test: what the numbers mean',
       ),
       18 => 
+      array (
+        'kind' => 'para',
+        'text' => 'An air quality test collects air samples inside and outside the home. A lab counts and identifies mold spores in each. Indoor levels much higher than outdoor, or indoor types not found outside, suggest a hidden source. Mold spores are always present outdoors, so the comparison matters more than any single number. Results guide the next step: more inspection, remediation or nothing at all.',
+        'links' => 
+        array (
+        ),
+      ),
+      19 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Choosing a mold inspector in Acworth, GA',
+      ),
+      20 => 
       array (
         'kind' => 'para',
         'text' => 'When comparing any mold inspector in Acworth, GA, ask:',
@@ -8537,7 +8565,7 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      19 => 
+      21 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -8577,29 +8605,28 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          5 => 
+        ),
+      ),
+      22 => 
+      array (
+        'kind' => 'para',
+        'text' => 'If we find growth, the next step is mold remediation in Acworth.',
+        'links' => 
+        array (
+          0 => 
           array (
-            'text' => 'See mold remediation in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'mold remediation in Acworth',
-                'href' => '/mold-remediation-acworth-ga',
-                'pos' => 4,
-                'status' => 'kept',
-                'truncated' => false,
-              ),
-            ),
+            'anchor' => 'mold remediation in Acworth',
+            'href' => '/mold-remediation-acworth-ga',
+            'pos' => 36,
           ),
         ),
       ),
-      20 => 
+      23 => 
       array (
         'kind' => 'h2',
         'text' => 'Mold inspection before buying an Acworth home',
       ),
-      21 => 
+      24 => 
       array (
         'kind' => 'para',
         'text' => 'Many homes around Acworth have finished basements, crawl spaces and lake exposure, so a mold and moisture check before buying is a smart move, especially for homes in Brookstone, Cedarcrest and lake neighborhoods in 30102. A pre-purchase inspection looks for past water damage, active moisture and growth in places a standard home inspection may only glance at.',
@@ -8607,12 +8634,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      22 => 
+      25 => 
       array (
         'kind' => 'h2',
-        'text' => 'How much does mold inspection cost in Acworth?',
+        'text' => 'What decides how long an inspection takes?',
       ),
-      23 => 
+      26 => 
       array (
         'kind' => 'para',
         'text' => 'Cost depends on the size of the home, how many areas need inspection and whether air samples are sent to a lab. A visual and moisture inspection costs less than one that includes several air samples. Larger homes with basements, crawl spaces and attics take longer.',
@@ -8620,12 +8647,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      24 => 
+      27 => 
       array (
         'kind' => 'h2',
         'text' => 'Related services',
       ),
-      25 => 
+      28 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -8640,8 +8667,6 @@ $FULL_PAGES = array (
                 'anchor' => 'Mold remediation in Acworth',
                 'href' => '/mold-remediation-acworth-ga',
                 'pos' => 0,
-                'status' => 'dup-dropped',
-                'truncated' => false,
               ),
             ),
           ),
@@ -8655,8 +8680,6 @@ $FULL_PAGES = array (
                 'anchor' => 'Flooded basement cleanup in Acworth',
                 'href' => '/flooded-basement-cleanup-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
@@ -8667,11 +8690,9 @@ $FULL_PAGES = array (
             array (
               0 => 
               array (
-                'anchor' => 'Crawl space water removal in',
+                'anchor' => 'Crawl space water removal in Acworth',
                 'href' => '/crawl-space-water-removal-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => true,
               ),
             ),
           ),
@@ -8682,32 +8703,15 @@ $FULL_PAGES = array (
             array (
               0 => 
               array (
-                'anchor' => 'Slab leak water damage in',
+                'anchor' => 'Slab leak water damage in Acworth',
                 'href' => '/slab-leak-water-damage-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
-            ),
-          ),
-          4 => 
-          array (
-            'text' => 'Musty basement water damage signs',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'Musty basement water damage signs',
-                'href' => '/resources/musty-basement-water-damage-signs',
-                'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
         ),
       ),
-      26 => 
+      29 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Mold Inspection FAQs',
@@ -8748,22 +8752,22 @@ $FULL_PAGES = array (
           4 => 
           array (
             'q' => 'What happens if mold is found?',
-            'a' => 'You get a plan for remediation and for fixing the moisture source so it doesn\'t come back.',
+            'a' => 'You get a remediation plan and a plan for fixing the moisture source, so the mold doesn\'t come back.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      27 => 
+      30 => 
       array (
         'kind' => 'h2',
         'text' => 'Smell something musty in your Acworth home?',
       ),
-      28 => 
+      31 => 
       array (
         'kind' => 'para',
-        'text' => 'Find out what\'s behind it. Our mold inspection crew in Acworth, GA uses thermal imaging, moisture testing and air sampling to find hidden mold across 30101 and 30102. Call (470) 672-2095 to schedule.',
+        'text' => 'Find out what\'s behind it before you open a wall. We use thermal imaging, moisture testing and air sampling to find hidden mold across Acworth 30101 and 30102. Book your inspection at (470) 672-2095.',
         'links' => 
         array (
         ),
@@ -8806,13 +8810,20 @@ $FULL_PAGES = array (
       4 => 
       array (
         'q' => 'What happens if mold is found?',
-        'a' => 'You get a plan for remediation and for fixing the moisture source so it doesn\'t come back.',
+        'a' => 'You get a remediation plan and a plan for fixing the moisture source, so the mold doesn\'t come back.',
         'links' => 
         array (
         ),
       ),
     ),
     'nav' => 'Mold Inspection',
+    'trust' => 
+    array (
+      0 => 'Thermal imaging and moisture meters',
+      1 => 'Air samples only when they help',
+      2 => 'Written findings with photos',
+      3 => 'The moisture source, not just the mold',
+    ),
   ),
   '/ac-leak-water-damage-acworth-ga' => 
   array (
