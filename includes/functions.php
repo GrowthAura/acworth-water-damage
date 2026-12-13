@@ -81,9 +81,10 @@ function linkify_multi($text, $links, $currentSlug = null) {
 // mobile menu and the lead-form service select keep the full
 // nav_services() list untouched. Order = core importance.
 function nav_services_footer() {
+    // CONTENT UPDATE 2026-12-13: water-mitigation merged into emergency
+    // extraction (301) — the core list is 6 now, no replacement added.
     $core = [
         '/emergency-water-extraction-acworth-ga',
-        '/water-mitigation-acworth-ga',
         '/flood-damage-restoration-acworth-ga',
         '/burst-pipe-water-damage-acworth-ga',
         '/flooded-basement-cleanup-acworth-ga',
@@ -568,13 +569,22 @@ function ld_website() {
     ];
 }
 
-// Homepage offer catalog: the 25 services, name + url each, from
-// nav_services() (doc order). No prices, no invented labels.
+// Homepage offer catalog (CONTENT UPDATE 2026-12-13 §1 schema): the
+// live services from nav_services() (merged pages already out), the
+// water-heater offer renamed for the appliance merge, and the
+// water-damage-repair offer kept but pointing at the homepage (that
+// page merged into the homepage repair section). No prices.
 function ld_offer_catalog() {
     $items = [];
     foreach (nav_services() as $s) {
+        $name = $s['slug'] === '/water-heater-leak-cleanup-acworth-ga'
+            ? 'Water Heater & Appliance Leak Cleanup' : $s['nav'];
         $items[] = ['@type' => 'Offer',
-            'itemOffered' => ['@type' => 'Service', 'name' => $s['nav'], 'url' => site_url($s['slug'])]];
+            'itemOffered' => ['@type' => 'Service', 'name' => $name, 'url' => site_url($s['slug'])]];
+        if ($s['slug'] === '/carpet-water-damage-acworth-ga') {
+            $items[] = ['@type' => 'Offer',
+                'itemOffered' => ['@type' => 'Service', 'name' => 'Water Damage Repair', 'url' => site_url('/')]];
+        }
     }
     return ['@type' => 'OfferCatalog', 'itemListElement' => $items];
 }

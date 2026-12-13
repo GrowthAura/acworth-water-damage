@@ -16,6 +16,21 @@ foreach ($SERVICES as $s) $SERVICES_BY_SLUG[$s['slug']] = $s;
 $rawPath = parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH) ?: '/';
 $path = rawurldecode($rawPath);
 
+// 0. CONTENT UPDATE 2026-12-13 merges: four pages 301 into their
+// targets, slash and no-slash forms alike, single hop (checked before
+// the slash-308 rule so the slash form never chains).
+$REDIRECTS_301 = [
+    '/water-mitigation-acworth-ga' => '/emergency-water-extraction-acworth-ga',
+    '/water-damage-repair-acworth-ga' => '/',
+    '/appliance-leak-water-damage-acworth-ga' => '/water-heater-leak-cleanup-acworth-ga',
+    '/lake-allatoona-water-damage' => '/resources/lake-allatoona-high-water-basement',
+];
+$redirectFrom = rtrim($path, '/');
+if (isset($REDIRECTS_301[$redirectFrom])) {
+    header('Location: ' . $REDIRECTS_301[$redirectFrom], true, 301);
+    exit;
+}
+
 // 1. Slash form of a no-slash route -> 308 to the no-slash form.
 if ($path !== '/' && strlen($path) > 1 && str_ends_with($path, '/')) {
     $target = rtrim($path, '/');
@@ -34,41 +49,46 @@ if ($path !== '/' && strlen($path) > 1 && str_ends_with($path, '/')) {
 // = the remaining 15 services; everything else defaults to 2026-11-14
 // (5 areas + /locations hub + 2 resources + /about + /contact were 15;
 // 7 moved out, 8 remain). Counts: 7 + 11 + 15 + 8 = 41.
-$SITEMAP_LASTMOD_2026_11_17 = [
-    '/resources/lake-allatoona-high-water-basement',
-    '/resources/musty-basement-water-damage-signs',
-    '/resources/acworth-frozen-pipe-prevention',
-    '/resources/water-damage-restoration-cost-acworth',
-    '/resources/water-damage-first-24-hours',
-    '/about',
-    '/contact'];
-$SITEMAP_LASTMOD_2026_11_16 = ['/',
+// SITEMAP LASTMOD 2026-12-13 (content-update round): the 29 pages the
+// doc changed carry 2026-12-13; the 8 unsent pages keep their dates
+// (4 at 2026-11-17, insurance at 2026-11-15, hub + 2 resources at the
+// 2026-11-14 default). Four merged pages are gone: 41 -> 37 URLs.
+$SITEMAP_LASTMOD_2026_12_13 = ['/',
     '/emergency-water-extraction-acworth-ga',
-    '/water-mitigation-acworth-ga',
     '/flood-damage-restoration-acworth-ga',
     '/burst-pipe-water-damage-acworth-ga',
     '/flooded-basement-cleanup-acworth-ga',
+    '/crawl-space-water-removal-acworth-ga',
     '/sewage-backup-cleanup-acworth-ga',
     '/mold-remediation-acworth-ga',
-    '/crawl-space-water-removal-acworth-ga',
     '/ceiling-water-damage-repair-acworth-ga',
-    '/storm-roof-leak-water-damage-acworth-ga'];
-$SITEMAP_LASTMOD_2026_11_15 = [
+    '/storm-roof-leak-water-damage-acworth-ga',
     '/water-heater-leak-cleanup-acworth-ga',
-    '/appliance-leak-water-damage-acworth-ga',
     '/ac-leak-water-damage-acworth-ga',
     '/hardwood-floor-water-damage-acworth-ga',
     '/carpet-water-damage-acworth-ga',
-    '/water-damage-repair-acworth-ga',
     '/commercial-water-damage-acworth-ga',
-    '/lake-allatoona-water-damage',
-    '/water-damage-insurance-claim-acworth-ga',
+    '/locations/kennesaw-ga',
+    '/locations/woodstock-ga',
+    '/locations/cartersville-ga',
+    '/locations/dallas-ga',
+    '/locations/hiram-ga',
     '/mold-inspection-acworth-ga',
     '/slab-leak-water-damage-acworth-ga',
     '/townhome-water-damage-acworth-ga',
     '/mobile-home-water-damage-acworth-ga',
     '/rental-property-water-damage-acworth-ga',
-    '/fire-water-damage-acworth-ga'];
+    '/fire-water-damage-acworth-ga',
+    '/resources/lake-allatoona-high-water-basement',
+    '/about',
+    '/contact'];
+$SITEMAP_LASTMOD_2026_11_17 = [
+    '/resources/musty-basement-water-damage-signs',
+    '/resources/acworth-frozen-pipe-prevention',
+    '/resources/water-damage-restoration-cost-acworth',
+    '/resources/water-damage-first-24-hours'];
+$SITEMAP_LASTMOD_2026_11_15 = [
+    '/water-damage-insurance-claim-acworth-ga'];
 if ($path === '/sitemap.xml') {
     header('Content-Type: application/xml; charset=utf-8');
     echo '<?xml version="1.0" encoding="UTF-8"?>' . "\n";
@@ -76,8 +96,8 @@ if ($path === '/sitemap.xml') {
     $all = array_merge(['/'], array_keys($PAGES));
     foreach ($all as $slug) {
         $hero = page_img($slug, 'hero');
-        $lastmod = in_array($slug, $SITEMAP_LASTMOD_2026_11_17, true) ? '2026-11-17'
-            : (in_array($slug, $SITEMAP_LASTMOD_2026_11_16, true) ? '2026-11-16'
+        $lastmod = in_array($slug, $SITEMAP_LASTMOD_2026_12_13, true) ? '2026-12-13'
+            : (in_array($slug, $SITEMAP_LASTMOD_2026_11_17, true) ? '2026-11-17'
             : (in_array($slug, $SITEMAP_LASTMOD_2026_11_15, true) ? '2026-11-15' : '2026-11-14'));
         echo '  <url><loc>' . esc(site_url($slug)) . '</loc><lastmod>' . $lastmod . '</lastmod>';
         if ($hero) echo '<image:image><image:loc>' . esc(site_url($hero['src'])) . '</image:loc></image:image>';
@@ -220,14 +240,15 @@ function final_cta_compact($formTarget = '#request-service', $withForm = false, 
 
 function render_home() {
     global $ROOT, $SITE, $HOME_META, $TRUST, $QUICK, $CARDS, $SERVICES_BY_SLUG,
-        $SERVICES_H2, $SERVICES_INTRO, $SERVICES_CLOSE, $CAUSES_H2, $CAUSES_INTRO,
+        $SERVICES_H2, $SERVICES_INTRO, $SERVICES_CLOSE, $REPAIR_H2, $REPAIR_INTRO,
+        $REPAIR_BULLETS, $REPAIR_PARAS, $CAUSES_H2, $CAUSES_INTRO,
         $CAUSES, $SIGNS_H2, $SIGNS_INTRO, $SIGNS, $SIGNS_CLOSE, $PROCESS_H2,
         $PROCESS_INTRO, $PROCESS_STEPS, $PROCESS_CLOSE, $MITIGATION_H2,
-        $MITIGATION_TABLE, $MITIGATION_CLOSE, $DRYING_H2, $DRYING_TABLE,
-        $DRYING_CLOSE, $CATEGORY_H2, $CATEGORY_TABLE, $CATEGORY_CLOSE,
+        $MITIGATION_PARA, $DRYING_H2, $DRYING_BULLETS,
+        $DRYING_CLOSE, $CATEGORY_H2, $CATEGORY_BULLETS, $CATEGORY_CLOSE,
         $EQUIPMENT_H2, $EQUIPMENT, $ZIPS_H2, $ZIPS_INTRO, $ZIPS_PARAS,
-        $ZIPS_CLOSE, $SCENARIOS_H2, $SCENARIOS, $PAYS_H2, $PAYS, $COST_H2,
-        $COST_PARA, $COST_INTRO, $COST_BULLETS, $FIRST_HOUR_H2, $FIRST_HOUR,
+        $ZIPS_CLOSE, $SCENARIOS_H2, $SCENARIOS, $PAYS_H2, $PAYS, $JOBSIZE_H2,
+        $JOBSIZE_PARA, $JOBSIZE_BULLETS, $JOBSIZE_CLOSE, $FIRST_HOUR_H2, $FIRST_HOUR,
         $CHOOSING_H2, $CHOOSING_INTRO, $CHOOSING, $NEARBY_H2, $NEARBY_INTRO,
         $AREAS, $AREAS_HUB_LINE, $FAQ_H2, $FAQS, $FINAL_CTA_H2, $FINAL_CTA_PARAS;
     $homeHero = page_img('/', 'hero');
@@ -259,7 +280,7 @@ function render_home() {
 </ul></div></section>
 <section class="section"><div class="container content-block">
   <h2><?= esc($QUICK['h2']) ?></h2>
-  <?php foreach ($QUICK['paras'] as $p): ?><p><?= esc($p) ?></p><?php endforeach; ?>
+  <?php foreach ($QUICK['paras'] as $p): ?><?= render_para_links($p, '/') ?><?php endforeach; ?>
   <h3><?= esc($QUICK['h3']) ?></h3>
   <dl class="quick-list">
     <?php foreach ($QUICK['defs'] as $d): ?>
@@ -274,10 +295,15 @@ function render_home() {
     <?php foreach ($CARDS as $c): $cimg = card_img($c); ?>
     <article class="card">
       <?php if ($cimg): ?><div class="card-media"><?= img_tag($cimg, 1200, 675, 'lazy', '(max-width: 700px) 348px, 313px') ?></div><?php else: ?><div class="card-media card-media--empty" aria-hidden="true"></div><?php endif; ?>
-      <div class="card-body"><h3><?= esc($c['h3']) ?></h3><?= card_para_multi($c, $SERVICES_BY_SLUG, '/') ?></div>
+      <div class="card-body"><h3><?= esc($c['h3']) ?></h3><?= isset($c['para']) ? render_para_links($c['para'], '/') : card_para_multi($c, $SERVICES_BY_SLUG, '/') ?></div>
     </article>
     <?php endforeach; ?>
   </div>
+  <?php // §1 Change 6: repair merge section, before the mid-page CTA. ?>
+  <h2><?= esc($REPAIR_H2) ?></h2>
+  <p class="lead"><?= esc($REPAIR_INTRO) ?></p>
+  <?= bullets_labeled_html($REPAIR_BULLETS) ?>
+  <?php foreach ($REPAIR_PARAS as $p): ?><p><?= esc($p) ?></p><?php endforeach; ?>
   <p class="services-close"><?= esc($SERVICES_CLOSE) ?></p>
 </div></section>
 <section class="section"><div class="container content-block">
@@ -306,15 +332,14 @@ function render_home() {
 </div></section>
 <section class="section"><div class="container content-block">
   <h2><?= esc($MITIGATION_H2) ?></h2>
-  <?= table_html($MITIGATION_TABLE) ?>
-  <p><?= esc($MITIGATION_CLOSE) ?></p>
+  <p><?= esc($MITIGATION_PARA) ?></p>
   <hr class="doc-divide">
   <h2><?= esc($DRYING_H2) ?></h2>
-  <?= table_html($DRYING_TABLE) ?>
+  <?= bullets_labeled_html($DRYING_BULLETS) ?>
   <p><?= esc($DRYING_CLOSE) ?></p>
   <hr class="doc-divide">
   <h2><?= esc($CATEGORY_H2) ?></h2>
-  <?= table_html($CATEGORY_TABLE) ?>
+  <?= bullets_labeled_html($CATEGORY_BULLETS) ?>
   <p><?= esc($CATEGORY_CLOSE) ?></p>
 </div></section>
 <section class="section section-tint"><div class="container content-block">
@@ -343,10 +368,10 @@ function render_home() {
   <?php endforeach; ?>
 </div></section>
 <section class="section section-tint"><div class="container content-block">
-  <h2><?= esc($COST_H2) ?></h2>
-  <p><?= esc($COST_PARA) ?></p>
-  <p><?= esc($COST_INTRO) ?></p>
-  <?= bullets_html($COST_BULLETS) ?>
+  <h2><?= esc($JOBSIZE_H2) ?></h2>
+  <p><?= esc($JOBSIZE_PARA) ?></p>
+  <?= bullets_html($JOBSIZE_BULLETS) ?>
+  <p><?= esc($JOBSIZE_CLOSE) ?></p>
   <hr class="doc-divide">
   <h2><?= esc($FIRST_HOUR_H2) ?></h2>
   <?= bullets_html($FIRST_HOUR) ?>
