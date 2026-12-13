@@ -11038,13 +11038,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'service',
     'tab' => 23,
-    'meta_title' => 'Mobile Home Water Damage Acworth GA | Fast Subfloor Drying',
-    'meta_description' => 'Water under or inside your Acworth mobile home in 30101 or 30102? Subfloor drying & cleanup 24/7. Call (470) 672-2095.',
+    'meta_title' => 'Mobile Home Water Damage Acworth GA | Belly & Floor Drying',
+    'meta_description' => 'Soft floors or water trapped under your manufactured home in Acworth, GA? We open and dry the belly, dry the subfloor and replace soft spots. Call (470) 672-2095.',
     'eyebrow' => 'MOBILE HOME WATER DAMAGE • ACWORTH, GEORGIA',
-    'h1' => 'Emergency Mobile Home Water Damage Cleanup in Acworth, GA',
+    'h1' => 'Mobile and Manufactured Home Water Damage in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'Manufactured homes take water damage differently: floors are often particleboard, pipes run through the sealed underbelly and water can stay trapped where nobody sees it. Our crew removes water inside and under the home, opens and dries the belly and subfloor, and repairs soft floors for mobile and manufactured homes across Acworth 30101 and 30102, including communities along Bells Ferry Road. Call now and a crew is dispatched immediately.',
+      'text' => 'A manufactured home takes water differently. The floor is often particleboard, the pipes run inside the sealed belly underneath, and a leak can sit there for weeks where nobody sees it. We take water out from inside and underneath, open and dry the belly, dry the subfloor and replace the soft sections, for single-wides and double-wides across Acworth 30101 and 30102. Turn the water off at the main, then give us a call at (470) 672-2095.',
       'links' => 
       array (
       ),
@@ -11059,12 +11059,12 @@ $FULL_PAGES = array (
       0 => 
       array (
         'kind' => 'h2',
-        'text' => 'Why does water damage spread faster in manufactured homes around Acworth?',
+        'text' => 'Why does water damage spread faster in a mobile home?',
       ),
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'Many manufactured homes use particleboard subfloors and a sealed underbelly, so leaks soak in fast and stay trapped unless the floor and belly are dried quickly.',
+        'text' => 'Particleboard floors swell and lose strength when they get wet, and the sealed belly underneath holds water in instead of letting it drain.',
         'links' => 
         array (
         ),
@@ -11072,85 +11072,45 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'Unlike a site-built home, a manufactured home\'s plumbing usually runs beneath the floor inside a fabric or plastic barrier called the bottom board or belly wrap. When a pipe leaks there, water collects in the belly instead of draining away, soaking insulation and the underside of the floor. Particleboard swells and loses strength when wet, which is why soft spots appear so quickly near tubs, toilets, kitchens and water heaters.',
+        'text' => 'The plumbing in most manufactured homes runs under the floor, inside a fabric or plastic layer called the bottom board or belly wrap. When a line leaks there, the water collects in the belly and soaks the insulation and the underside of the floor. That\'s why soft spots show up so fast near the tub, toilet, kitchen sink and water heater.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'kind' => 'h3',
-        'text' => 'Mobile Home Water Damage Quick Answers',
-      ),
-      4 => 
-      array (
-        'kind' => 'defs',
-        'items' => 
+        'kind' => 'para',
+        'text' => 'Water across the floor now? See emergency water extraction in Acworth. Line froze and split? See burst pipe water damage in Acworth.',
+        'links' => 
         array (
           0 => 
           array (
-            'label' => 'Weak point',
-            'text' => 'particleboard or OSB subfloors that swell and soften when wet',
-            'links' => 
-            array (
-            ),
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 32,
           ),
           1 => 
           array (
-            'label' => 'Hidden water',
-            'text' => 'leaks collect in the belly wrap under the home',
-            'links' => 
-            array (
-            ),
-          ),
-          2 => 
-          array (
-            'label' => 'Common sources',
-            'text' => 'frozen pipes in the belly, water heater closets, toilets, tubs, washer hoses',
-            'links' => 
-            array (
-            ),
-          ),
-          3 => 
-          array (
-            'label' => 'Winter risk',
-            'text' => 'heat tape failures and torn skirting expose pipes to freezing air',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'label' => 'Fix',
-            'text' => 'open the belly, drain it, dry insulation and subfloor, replace damaged sections',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'label' => 'Mold risk',
-            'text' => 'high, because the belly stays dark and humid',
-            'links' => 
-            array (
-            ),
+            'anchor' => 'burst pipe water damage in Acworth',
+            'href' => '/burst-pipe-water-damage-acworth-ga',
+            'pos' => 97,
           ),
         ),
       ),
-      5 => 
+      4 => 
       array (
         'kind' => 'h2',
-        'text' => 'Mobile home subfloor water: soft floors and what they mean',
+        'text' => 'Soft floors and what they mean',
       ),
-      6 => 
+      5 => 
       array (
         'kind' => 'para',
-        'text' => 'Mobile home subfloor water damage usually shows up as soft, spongy or sagging floors. Common spots:',
+        'text' => 'A soft, spongy or sagging floor usually means the particleboard underneath got wet. Common spots:',
         'links' => 
         array (
         ),
       ),
-      7 => 
+      6 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -11178,56 +11138,56 @@ $FULL_PAGES = array (
           ),
           3 => 
           array (
-            'text' => 'Near the washer',
+            'text' => 'Next to the washer',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Along exterior walls under windows',
+            'text' => 'Along outside walls under windows',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Along the marriage line in double-wide homes',
+            'text' => 'Along the marriage line in a double-wide',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      8 => 
+      7 => 
       array (
         'kind' => 'para',
-        'text' => 'Once particleboard swells, it rarely returns to full strength, so damaged sections are usually cut out and replaced with plywood or OSB after the framing is dried.',
+        'text' => 'Once particleboard swells it rarely gets its strength back, so the bad sections are cut out and replaced with new decking after the framing is dry.',
         'links' => 
         array (
         ),
+      ),
+      8 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Water trapped in the belly',
       ),
       9 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Belly board water: the hidden problem under the home',
-      ),
-      10 => 
-      array (
         'kind' => 'para',
-        'text' => 'Belly board water, meaning water trapped in the bottom board, can sit for weeks. Signs include:',
+        'text' => 'Belly water can sit unnoticed for weeks. Signs:',
         'links' => 
         array (
         ),
       ),
-      11 => 
+      10 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'A sagging or bulging belly wrap under the home',
+            'text' => 'The belly wrap sagging or bulging underneath',
             'links' => 
             array (
             ),
@@ -11241,285 +11201,249 @@ $FULL_PAGES = array (
           ),
           2 => 
           array (
-            'text' => 'Wet or fallen insulation hanging below',
+            'text' => 'Wet insulation hanging down',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Musty odors inside, especially near floor vents',
+            'text' => 'A musty smell inside, mostly near floor vents',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Higher water bills from a hidden supply line leak',
+            'text' => 'A higher water bill from a leak you can\'t see',
             'links' => 
             array (
             ),
           ),
+        ),
+      ),
+      11 => 
+      array (
+        'kind' => 'para',
+        'text' => 'We open the belly at the wet spot, drain it, pull out soaked insulation, dry the area, then patch and reseal the bottom board.',
+        'links' => 
+        array (
         ),
       ),
       12 => 
       array (
-        'kind' => 'para',
-        'text' => 'The belly is opened at the wet area, water is drained, soaked insulation is removed, the area is dried and the bottom board is patched and resealed.',
-        'links' => 
-        array (
-        ),
+        'kind' => 'h2',
+        'text' => 'Where mobile home leaks usually start',
       ),
       13 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Common causes of water damage in Acworth mobile homes',
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Frozen pipes in the belly, after heat tape fails or the skirting tears',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'The water heater closet, when the tank gives out',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Toilet wax rings, supply lines and tub drains',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Washer supply hoses',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Roof seams, vents and flashing on older roofs',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
+            'text' => 'Worn seals around windows and doors',
+            'links' => 
+            array (
+            ),
+          ),
+          6 => 
+          array (
+            'text' => 'Ground moisture under the home from poor drainage',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
       ),
       14 => 
       array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Source',
-          1 => 'Why it happens',
-          2 => 'Where water goes',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Frozen pipes in the belly',
-            1 => 'Failed heat tape, torn belly, open skirting',
-            2 => 'Belly, insulation, subfloor',
-          ),
-          1 => 
-          array (
-            0 => 'Water heater',
-            1 => 'Tank failure in the utility closet',
-            2 => 'Closet floor, surrounding subfloor',
-          ),
-          2 => 
-          array (
-            0 => 'Toilet and tub',
-            1 => 'Wax ring, supply line, tub drain leaks',
-            2 => 'Bathroom subfloor',
-          ),
-          3 => 
-          array (
-            0 => 'Washer',
-            1 => 'Supply hose burst',
-            2 => 'Laundry floor, belly',
-          ),
-          4 => 
-          array (
-            0 => 'Roof',
-            1 => 'Seams, vents and flashing on older roofs',
-            2 => 'Ceilings, walls',
-          ),
-          5 => 
-          array (
-            0 => 'Windows and doors',
-            1 => 'Worn seals',
-            2 => 'Walls, floors along exterior walls',
-          ),
-          6 => 
-          array (
-            0 => 'Ground moisture',
-            1 => 'Poor drainage and damaged skirting',
-            2 => 'Under the home, belly',
-          ),
-        ),
+        'kind' => 'h2',
+        'text' => 'Skirting, vents and moisture under the home',
       ),
       15 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Skirting moisture and ventilation',
+        'kind' => 'para',
+        'text' => 'Skirting closes in the space under the home. If it\'s broken, missing vents or blocked, damp air gets trapped, humidity climbs and condensation forms under the floor. In winter, broken skirting also lets cold air reach the pipes. Good venting and drainage keep the belly and subfloor dry.',
+        'links' => 
+        array (
+        ),
       ),
       16 => 
       array (
-        'kind' => 'para',
-        'text' => 'Skirting closes off the space under the home. When it\'s damaged, missing vents or blocked, skirting moisture problems follow: ground moisture can\'t escape, humidity rises and condensation forms under the floor. Good ventilation and drainage under the home help keep the belly and subfloor dry. In winter, damaged skirting also lets cold air reach pipes, raising the risk of freezing.',
-        'links' => 
-        array (
-        ),
+        'kind' => 'h2',
+        'text' => 'How mobile home water cleanup works',
       ),
       17 => 
       array (
-        'kind' => 'h2',
-        'text' => 'How does mobile home water damage cleanup work?',
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Stop the leak and shut off water at the main.',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Extract water from carpet, vinyl and floors inside.',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Map the moisture in floors and walls with thermal imaging and meters.',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Open the belly, drain it and remove wet insulation.',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Dry the subfloor and framing from above and below.',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
+            'text' => 'Replace subfloor sections that swelled or went soft.',
+            'links' => 
+            array (
+            ),
+          ),
+          6 => 
+          array (
+            'text' => 'Reseal the belly and put back insulation, flooring and finishes.',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
       ),
       18 => 
       array (
-        'kind' => 'bullets',
-        'items' => 
-        array (
-          0 => 
-          array (
-            'text' => 'Dispatch: a crew is dispatched immediately.',
-            'links' => 
-            array (
-            ),
-          ),
-          1 => 
-          array (
-            'text' => 'Stop the leak and shut off water at the home\'s main valve.',
-            'links' => 
-            array (
-            ),
-          ),
-          2 => 
-          array (
-            'text' => 'Inside extraction: water is removed from carpet, vinyl and floors.',
-            'links' => 
-            array (
-            ),
-          ),
-          3 => 
-          array (
-            'text' => 'Moisture mapping: thermal imaging and meters track water in floors and walls.',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'text' => 'Open the belly: trapped water is drained and wet insulation is removed.',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'text' => 'Dry the subfloor and framing from above and below with air movers and dehumidifiers.',
-            'links' => 
-            array (
-            ),
-          ),
-          6 => 
-          array (
-            'text' => 'Replace damaged subfloor sections that swelled or softened.',
-            'links' => 
-            array (
-            ),
-          ),
-          7 => 
-          array (
-            'text' => 'Reseal the belly and restore insulation, flooring and finishes.',
-            'links' => 
-            array (
-            ),
-          ),
-        ),
+        'kind' => 'h2',
+        'text' => 'Keeping pipes from freezing under a manufactured home',
       ),
       19 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Preventing frozen pipes in manufactured homes',
-      ),
-      20 => 
-      array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Check that heat tape works before winter',
+            'text' => 'Test the heat tape before winter',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Repair tears in the belly wrap',
+            'text' => 'Patch tears in the belly wrap',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Keep skirting intact and close vents during hard freezes if recommended',
+            'text' => 'Keep the skirting whole',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Insulate the water supply line from the ground to the home',
+            'text' => 'Insulate the supply line from the ground to the home',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Let faucets drip on very cold nights',
+            'text' => 'Let faucets drip on the coldest nights',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Keep heat on if the home will be empty',
+            'text' => 'Keep the heat on if the home will sit empty',
             'links' => 
             array (
             ),
           ),
-          6 => 
-          array (
-            'text' => 'See burst pipe water damage in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'burst pipe water damage in',
-                'href' => '/burst-pipe-water-damage-acworth-ga',
-                'pos' => 4,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
-            ),
-          ),
         ),
       ),
-      21 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How much does mobile home water damage cost in Acworth?',
-      ),
-      22 => 
-      array (
-        'kind' => 'para',
-        'text' => 'A small leak caught early may only need drying and a belly patch. A soaked subfloor that needs sections replaced, along with belly repairs and insulation, costs more. Mold under the home or widespread floor damage adds to the total.',
-        'links' => 
-        array (
-        ),
-      ),
-      23 => 
+      20 => 
       array (
         'kind' => 'h2',
         'text' => 'Is mobile home water damage covered by insurance?',
       ),
-      24 => 
+      21 => 
       array (
         'kind' => 'para',
-        'text' => 'Manufactured home policies usually cover sudden leaks like a burst pipe. Long-term leaks, seepage and lack of maintenance are often excluded. Outside flooding needs flood coverage. See water damage insurance claim help in Acworth',
+        'text' => 'Manufactured home policies usually cover sudden leaks like a burst pipe. Slow leaks, seepage and missed maintenance are often excluded, and outside flooding needs flood coverage. See water damage insurance claim help in Acworth.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'water damage insurance claim help',
+            'anchor' => 'water damage insurance claim help in Acworth',
             'href' => '/water-damage-insurance-claim-acworth-ga',
-            'pos' => 185,
-            'status' => 'kept',
-            'truncated' => true,
+            'pos' => 183,
           ),
         ),
       ),
-      25 => 
+      22 => 
       array (
         'kind' => 'h2',
         'text' => 'Related services',
       ),
-      26 => 
+      23 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -11531,26 +11455,22 @@ $FULL_PAGES = array (
             array (
               0 => 
               array (
-                'anchor' => 'Crawl space water removal in',
+                'anchor' => 'Crawl space water removal in Acworth',
                 'href' => '/crawl-space-water-removal-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => true,
               ),
             ),
           ),
           1 => 
           array (
-            'text' => 'Water heater leak cleanup in Acworth',
+            'text' => 'Water heater and appliance leak cleanup in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'Water heater leak cleanup in',
+                'anchor' => 'Water heater and appliance leak cleanup in Acworth',
                 'href' => '/water-heater-leak-cleanup-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => true,
               ),
             ),
           ),
@@ -11564,29 +11484,12 @@ $FULL_PAGES = array (
                 'anchor' => 'Mold remediation in Acworth',
                 'href' => '/mold-remediation-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
-              ),
-            ),
-          ),
-          3 => 
-          array (
-            'text' => 'Water damage repair in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'Water damage repair in Acworth',
-                'href' => '/water-damage-repair-acworth-ga',
-                'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
         ),
       ),
-      27 => 
+      24 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Mobile Home Water Damage FAQs',
@@ -11595,7 +11498,7 @@ $FULL_PAGES = array (
           0 => 
           array (
             'q' => 'Can a soft mobile home floor be repaired?',
-            'a' => 'Yes. The damaged particleboard is cut out and replaced with new decking after the framing underneath is dried.',
+            'a' => 'Yes. The damaged particleboard is cut out and replaced with new decking once the framing underneath is dry.',
             'links' => 
             array (
             ),
@@ -11603,7 +11506,7 @@ $FULL_PAGES = array (
           1 => 
           array (
             'q' => 'What is the belly wrap?',
-            'a' => 'It\'s the fabric or plastic barrier under a manufactured home that protects insulation and plumbing. Leaks can trap water inside it.',
+            'a' => 'It\'s the fabric or plastic layer under a manufactured home that protects the insulation and plumbing. A leak can trap water inside it.',
             'links' => 
             array (
             ),
@@ -11611,38 +11514,38 @@ $FULL_PAGES = array (
           2 => 
           array (
             'q' => 'How do I know if water is in the belly?',
-            'a' => 'Look for sagging or dripping belly wrap, wet insulation underneath, musty smells inside and a higher water bill.',
+            'a' => 'Look for a sagging or dripping belly wrap, wet insulation underneath, a musty smell inside and a higher water bill.',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'q' => 'Will my mobile home floor dry on its own?',
-            'a' => 'Rarely. Trapped water in the belly and particleboard needs to be opened up and dried with equipment.',
+            'q' => 'Will the floor dry out on its own?',
+            'a' => 'Rarely. Water trapped in the belly and the particleboard has to be opened up and dried with equipment.',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'q' => 'Do you work on double-wide homes?',
-            'a' => 'Yes. Single-wide and double-wide homes, including leaks along the marriage line, are handled.',
+            'q' => 'Do you work on double-wides?',
+            'a' => 'Yes. Single-wides and double-wides, including leaks along the marriage line.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      28 => 
+      25 => 
       array (
         'kind' => 'h2',
-        'text' => 'Water in or under your Acworth mobile home right now?',
+        'text' => 'Floor going soft, or water under the home?',
       ),
-      29 => 
+      26 => 
       array (
         'kind' => 'para',
-        'text' => 'Don\'t let it soak the floor. Our mobile home water damage crew in Acworth, GA is ready 24/7 for belly leaks, soft subfloors and burst pipes across 30101 and 30102. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'Shut off the main and keep weight off the soft spot. Then call (470) 672-2095. We dry belly leaks and replace soft subfloors in manufactured homes across Acworth 30101 and 30102.',
         'links' => 
         array (
         ),
@@ -11653,7 +11556,7 @@ $FULL_PAGES = array (
       0 => 
       array (
         'q' => 'Can a soft mobile home floor be repaired?',
-        'a' => 'Yes. The damaged particleboard is cut out and replaced with new decking after the framing underneath is dried.',
+        'a' => 'Yes. The damaged particleboard is cut out and replaced with new decking once the framing underneath is dry.',
         'links' => 
         array (
         ),
@@ -11661,7 +11564,7 @@ $FULL_PAGES = array (
       1 => 
       array (
         'q' => 'What is the belly wrap?',
-        'a' => 'It\'s the fabric or plastic barrier under a manufactured home that protects insulation and plumbing. Leaks can trap water inside it.',
+        'a' => 'It\'s the fabric or plastic layer under a manufactured home that protects the insulation and plumbing. A leak can trap water inside it.',
         'links' => 
         array (
         ),
@@ -11669,29 +11572,36 @@ $FULL_PAGES = array (
       2 => 
       array (
         'q' => 'How do I know if water is in the belly?',
-        'a' => 'Look for sagging or dripping belly wrap, wet insulation underneath, musty smells inside and a higher water bill.',
+        'a' => 'Look for a sagging or dripping belly wrap, wet insulation underneath, a musty smell inside and a higher water bill.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'q' => 'Will my mobile home floor dry on its own?',
-        'a' => 'Rarely. Trapped water in the belly and particleboard needs to be opened up and dried with equipment.',
+        'q' => 'Will the floor dry out on its own?',
+        'a' => 'Rarely. Water trapped in the belly and the particleboard has to be opened up and dried with equipment.',
         'links' => 
         array (
         ),
       ),
       4 => 
       array (
-        'q' => 'Do you work on double-wide homes?',
-        'a' => 'Yes. Single-wide and double-wide homes, including leaks along the marriage line, are handled.',
+        'q' => 'Do you work on double-wides?',
+        'a' => 'Yes. Single-wides and double-wides, including leaks along the marriage line.',
         'links' => 
         array (
         ),
       ),
     ),
     'nav' => 'Mobile Home Water Damage',
+    'trust' => 
+    array (
+      0 => 'Belly opened, drained and resealed',
+      1 => 'Soft particleboard replaced',
+      2 => 'Drying from above and below',
+      3 => 'Single-wide and double-wide',
+    ),
   ),
   '/water-damage-insurance-claim-acworth-ga' => 
   array (
