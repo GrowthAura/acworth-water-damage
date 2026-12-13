@@ -978,13 +978,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'service',
     'tab' => 3,
-    'meta_title' => 'Flood Damage Restoration Acworth GA | Emergency Flood Cleanup',
-    'meta_description' => 'Flooded home in Acworth? 24/7 flood cleanup, extraction & sanitizing for 30101 & 30102. Call (470) 672-2095 now.',
+    'meta_title' => 'Flood Damage Restoration Acworth GA | 24/7 Flood Cleanup',
+    'meta_description' => 'Floodwater in your Acworth home? Pump-out, mud removal, sanitizing and drying for 30101 & 30102, day or night. Call (470) 672-2095.',
     'eyebrow' => 'FLOOD DAMAGE RESTORATION • ACWORTH, GEORGIA',
-    'h1' => 'Emergency Flood Damage Restoration in Acworth, GA',
+    'h1' => 'Flood Damage Restoration in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'When creeks rise, storms overwhelm drainage or water pushes into a lower level, our crew handles the full recovery: water extraction, mud and debris removal, sanitizing and structural drying for homes and businesses across Acworth 30101 and 30102. Floodwater carries bacteria and silt, so speed and proper cleaning both matter. Call now and a crew is dispatched immediately, day or night.',
+      'text' => 'When Allatoona Creek runs high or a storm drops more rain than the yard can take, water ends up in basements, crawl spaces and garages. Our crew pumps it out, clears the mud, removes what floodwater ruined, sanitizes every surface it touched and dries the structure for homes and businesses across Acworth 30101 and 30102. Call (470) 672-2095 once it\'s safe to go in, and we\'ll take it from there.',
       'links' => 
       array (
       ),
@@ -999,12 +999,12 @@ $FULL_PAGES = array (
       0 => 
       array (
         'kind' => 'h2',
-        'text' => 'Which parts of Acworth flood when Allatoona Creek and Lake Allatoona run high?',
+        'text' => 'Which parts of Acworth flood when Allatoona Creek and the lake run high?',
       ),
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'Low ground along Allatoona, Proctor, Clark and Pitner creeks and lake-edge homes near Lake Allatoona take on the most water after heavy, multi-day rain.',
+        'text' => 'Low ground along Allatoona, Proctor, Clark and Pitner creeks and homes near the Lake Allatoona shoreline take the most water after heavy rain that lasts several days.',
         'links' => 
         array (
         ),
@@ -1012,509 +1012,432 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'Acworth sits where several creeks feed Lake Allatoona, a U.S. Army Corps of Engineers reservoir built partly for flood control. When the lake runs high, creek water has nowhere to go quickly, and saturated ground around homes on sloped lots pushes water into basements, crawl spaces and garages. The National Weather Service tracks Allatoona Creek at its Stilesboro Road gauge, where flood stage is 13 feet. Flash flooding can also hit any neighborhood with poor drainage when heavy rain falls fast, even far from a creek.',
+        'text' => 'Lake Allatoona is a U.S. Army Corps of Engineers reservoir, and when it runs high the creeks that feed it drain slowly. Ground around homes on sloped lots stays soaked and pushes water into lower levels. The National Weather Service watches Allatoona Creek at the Stilesboro Road gauge, where flood stage is 13 feet. Flash flooding can still hit a neighborhood far from any creek when rain falls faster than the drains can carry it.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'kind' => 'h2',
-        'text' => 'What does flood damage restoration in Acworth, GA include?',
+        'kind' => 'para',
+        'text' => 'Water standing on the floor right now? Our emergency water extraction in Acworth gets it moving out first.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 43,
+          ),
+        ),
       ),
       4 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'What does flood cleanup in Acworth involve?',
+      ),
+      5 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Every flood job runs in the same order, because floodwater is dirty and drying it before cleaning just locks the contamination in.',
+        'links' => 
+        array (
+        ),
+      ),
+      6 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Immediate dispatch with pumps, extractors and drying equipment.',
+            'text' => 'Safety check: power to flooded rooms is shut off and the structure is checked before anyone walks in.',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Safety first: power to flooded areas is shut off and the structure is checked before anyone walks in.',
+            'text' => 'Pump-out: submersible pumps move deep water, then extractors pull the rest from floors.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Pump-out and extraction: submersible pumps move deep water; extractors pull the rest from floors.',
+            'text' => 'Mud and silt: debris is shoveled out of floors, wall bases and HVAC returns.',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Mud and debris removal: silt and debris are shoveled and cleaned out of floors, walls and HVAC returns.',
+            'text' => 'Tear-out: drywall is cut above the water line, and wet insulation, carpet and pad come out.',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Removal of unsalvageable materials: soaked drywall is cut above the water line, and wet insulation, carpet and pad are removed.',
+            'text' => 'Sanitize: every surface floodwater touched is cleaned and treated.',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Cleaning and sanitizing: every surface that floodwater touched is cleaned and treated with antimicrobial.',
+            'text' => 'Dry: dehumidifiers and air movers run with moisture readings logged daily.',
             'links' => 
             array (
             ),
           ),
           6 => 
           array (
-            'text' => 'Structural drying: dehumidifiers and air movers run with daily moisture readings until materials are dry.',
+            'text' => 'Rebuild: drywall, insulation, flooring and trim go back once the readings say dry.',
             'links' => 
             array (
             ),
           ),
-          7 => 
-          array (
-            'text' => 'Rebuild: drywall, insulation, flooring and trim are replaced once the structure passes dry readings.',
-            'links' => 
-            array (
-            ),
-          ),
-        ),
-      ),
-      5 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Why is floodwater treated as Category 3 floodwater?',
-      ),
-      6 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Water that enters from outside picks up soil, sewage overflow, fuel, lawn chemicals and animal waste on the way in. That\'s why outside flooding is always handled as Category 3 floodwater, the most contaminated class under the IICRC S500 standard.',
-        'links' => 
-        array (
         ),
       ),
       7 => 
       array (
-        'kind' => 'para',
-        'text' => 'What that means for your home:',
-        'links' => 
-        array (
-        ),
+        'kind' => 'h2',
+        'text' => 'Why is outside floodwater treated as Category 3?',
       ),
       8 => 
       array (
-        'kind' => 'bullets',
-        'items' => 
+        'kind' => 'para',
+        'text' => 'Water that comes in from outside picks up soil, sewer overflow, fuel, lawn chemicals and animal waste on the way. Under the IICRC S500 standard that makes it Category 3, the dirtiest class, even if it looks clear.',
+        'links' => 
         array (
-          0 => 
-          array (
-            'text' => 'Porous materials that touched the water, like carpet, pad, insulation and lower drywall, are usually removed, not dried.',
-            'links' => 
-            array (
-            ),
-          ),
-          1 => 
-          array (
-            'text' => 'Hard surfaces are cleaned and disinfected before drying starts.',
-            'links' => 
-            array (
-            ),
-          ),
-          2 => 
-          array (
-            'text' => 'Protective gear is needed during cleanup.',
-            'links' => 
-            array (
-            ),
-          ),
-          3 => 
-          array (
-            'text' => 'Children, pets and anyone with health concerns should stay out until the area is sanitized.',
-            'links' => 
-            array (
-            ),
-          ),
         ),
       ),
       9 => 
       array (
         'kind' => 'para',
-        'text' => 'The category of the water decides what can stay and what has to go, so treating outside water as Category 3 floodwater from the start protects your family\'s health.',
+        'text' => 'For your home that means:',
         'links' => 
         array (
         ),
       ),
       10 => 
       array (
-        'kind' => 'h2',
-        'text' => 'What can be saved after a flood, and what has to go?',
-      ),
-      11 => 
-      array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Item',
-          1 => 'Usually saved?',
-          2 => 'Why',
-        ),
-        'rows' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
           0 => 
           array (
-            0 => 'Carpet and pad',
-            1 => 'No',
-            2 => 'Absorbs contaminated water; can\'t be fully disinfected',
+            'text' => 'Carpet, pad, insulation and lower drywall that touched it usually come out',
+            'links' => 
+            array (
+            ),
           ),
           1 => 
           array (
-            0 => 'Drywall below the water line',
-            1 => 'No',
-            2 => 'Cut out with a flood cut, typically 2 to 4 feet up',
+            'text' => 'Hard surfaces are disinfected before any drying starts',
+            'links' => 
+            array (
+            ),
           ),
           2 => 
           array (
-            0 => 'Wall insulation',
-            1 => 'No',
-            2 => 'Holds water and contamination',
-          ),
-          3 => 
-          array (
-            0 => 'Wood framing',
-            1 => 'Usually yes',
-            2 => 'Cleaned, disinfected and dried in place',
-          ),
-          4 => 
-          array (
-            0 => 'Concrete and block walls',
-            1 => 'Yes',
-            2 => 'Cleaned and dried; dense materials take longer',
-          ),
-          5 => 
-          array (
-            0 => 'Solid wood furniture',
-            1 => 'Sometimes',
-            2 => 'Cleaned and dried if not swollen or delaminated',
-          ),
-          6 => 
-          array (
-            0 => 'Upholstered furniture and mattresses',
-            1 => 'Rarely',
-            2 => 'Absorbs contaminated water',
-          ),
-          7 => 
-          array (
-            0 => 'Photos and important papers',
-            1 => 'Sometimes',
-            2 => 'Freeze or dry quickly to improve the odds',
+            'text' => 'Kids, pets and anyone with health problems stay out until the area is sanitized',
+            'links' => 
+            array (
+            ),
           ),
         ),
       ),
-      12 => 
+      11 => 
       array (
         'kind' => 'h2',
-        'text' => 'Storm flooding in Acworth homes',
+        'text' => 'What can be saved after a flood, and what has to go?',
       ),
-      13 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Not every flood comes from a creek. Storm flooding in Acworth often starts closer to the house:',
-        'links' => 
-        array (
-        ),
-      ),
-      14 => 
+      12 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Overflowing gutters dump roof water right against the foundation.',
+            'text' => 'Carpet and pad: almost always removed, since they soak up contaminated water',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Poor grading sends yard runoff toward the house instead of away from it.',
+            'text' => 'Drywall below the water line: cut out, usually 2 to 4 feet up the wall',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Window wells and basement stairwells fill and leak into lower levels.',
+            'text' => 'Wall insulation: removed',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Clogged yard drains and storm inlets back up during heavy rain.',
+            'text' => 'Wood framing: usually cleaned, disinfected and dried in place',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Garage and driveway slopes channel water under doors.',
+            'text' => 'Concrete and block walls: cleaned and dried, though they take the longest',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
+            'text' => 'Solid wood furniture: sometimes saved if it hasn\'t swollen or come apart',
+            'links' => 
+            array (
+            ),
+          ),
+          6 => 
+          array (
+            'text' => 'Upholstered furniture and mattresses: rarely saved',
+            'links' => 
+            array (
+            ),
+          ),
+          7 => 
+          array (
+            'text' => 'Photos and papers: freeze them or dry them fast to improve the odds',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      15 => 
+      13 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Flood cleanup in Acworth basements, crawl spaces, garages and lake homes',
+      ),
+      14 => 
       array (
         'kind' => 'para',
-        'text' => 'Even a short burst of heavy rain can put water in a finished basement. Storm water from outside is treated the same way as creek flooding, because it is still outside water. See flooded basement cleanup in Acworth',
+        'text' => 'Walkout and partial basements on sloped lots are the first place floodwater collects. The work there is pumping, pulling carpet and lower drywall, sanitizing and drying the block walls. More on that in flooded basement cleanup in Acworth.',
         'links' => 
         array (
           0 => 
           array (
             'anchor' => 'flooded basement cleanup in Acworth',
             'href' => '/flooded-basement-cleanup-acworth-ga',
-            'pos' => 178,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 202,
+          ),
+        ),
+      ),
+      15 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Under the house, floodwater soaks the vapor barrier and insulation and sends damp air up into the rooms above. See crawl space water removal in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'crawl space water removal in Acworth',
+            'href' => '/crawl-space-water-removal-acworth-ga',
+            'pos' => 115,
           ),
         ),
       ),
       16 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Flood cleanup in Acworth basements, crawl spaces and garages',
+        'kind' => 'para',
+        'text' => 'Garages that sit low or slope back toward the house take water under the door. Mud is cleared, walls are checked for wicking and stored items are sorted into keep and toss.',
+        'links' => 
+        array (
+        ),
       ),
       17 => 
       array (
-        'kind' => 'h3',
-        'text' => 'Basements and walkouts',
+        'kind' => 'para',
+        'text' => 'Lake homes near the Allatoona shoreline, especially walkouts facing the water, need a close look after long stretches of high water. Our guide to high water and lake home basements covers what to check.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'high water and lake home basements',
+            'href' => '/resources/lake-allatoona-high-water-basement',
+            'pos' => 146,
+          ),
+        ),
       ),
       18 => 
       array (
         'kind' => 'para',
-        'text' => 'Walkout and partial basements on sloped Acworth lots are the first place floodwater collects. Flood cleanup in Acworth basements means pumping, removing carpet and lower drywall, sanitizing and drying block walls.',
+        'text' => 'Water from a storm rather than a creek? Wind-driven rain and roof leaks are covered in storm damage cleanup in Acworth.',
         'links' => 
         array (
+          0 => 
+          array (
+            'anchor' => 'storm damage cleanup in Acworth',
+            'href' => '/storm-roof-leak-water-damage-acworth-ga',
+            'pos' => 87,
+          ),
         ),
       ),
       19 => 
       array (
-        'kind' => 'h3',
-        'text' => 'Crawl spaces',
+        'kind' => 'h2',
+        'text' => 'What should you do in the first hour after a flood?',
       ),
       20 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Floodwater that pools under the house soaks vapor barriers and insulation and raises humidity into the living areas above. Water is pumped out, debris and wet insulation are removed and the space is dried. See crawl space water removal in Acworth',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'crawl space water removal in',
-            'href' => '/crawl-space-water-removal-acworth-ga',
-            'pos' => 210,
-            'status' => 'kept',
-            'truncated' => true,
-          ),
-        ),
-      ),
-      21 => 
-      array (
-        'kind' => 'h3',
-        'text' => 'Garages and lower levels',
-      ),
-      22 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Garages that sit below grade or have a back slope take water under the door. Mud is cleared, walls are checked for wicking and stored items are sorted.',
-        'links' => 
-        array (
-        ),
-      ),
-      23 => 
-      array (
-        'kind' => 'h3',
-        'text' => 'Lake homes',
-      ),
-      24 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Homes near the Allatoona shoreline, especially walkouts facing the water, need attention after long stretches of high water. See Lake Allatoona water damage restoration',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'Lake Allatoona water damage restoration',
-            'href' => '/lake-allatoona-water-damage',
-            'pos' => 129,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
-      ),
-      25 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'What should you do right after a flooded house in Acworth?',
-      ),
-      26 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Don\'t walk into standing water if power is still on in that area.',
+            'text' => 'Stay out of standing water if the power in that area is still on',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Shut off the main breaker only if you can reach it from a dry spot.',
+            'text' => 'Flip the main breaker only if you can reach it from a dry spot',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Avoid contact with floodwater; wear boots and gloves if you must go in.',
+            'text' => 'Wear boots and gloves if you have to go in, and avoid skin contact',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Photograph and video every room before anything is moved.',
+            'text' => 'Photograph and video every room before moving anything',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Move dry valuables to upper floors.',
+            'text' => 'Carry dry valuables upstairs',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Don\'t run the HVAC if returns or ductwork took on water.',
+            'text' => 'Keep the HVAC off if the returns or ducts took on water',
             'links' => 
             array (
             ),
           ),
           6 => 
           array (
-            'text' => 'Call for flood cleanup so pumping and sanitizing start right away.',
-            'links' => 
-            array (
-            ),
-          ),
-          7 => 
-          array (
-            'text' => 'A flooded house in Acworth gets harder to dry every hour the water sits, and mold can start within 24 to 48 hours.',
+            'text' => 'Call (470) 672-2095 so pumping and sanitizing can start',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      27 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Flood vs. water damage insurance in Georgia',
-      ),
-      28 => 
+      21 => 
       array (
         'kind' => 'para',
-        'text' => 'The source of the water decides whether a claim is paid. Here\'s how flood vs water damage insurance usually breaks down:',
+        'text' => 'Mold can start on wet materials within 24 to 48 hours, so the first day matters most.',
         'links' => 
         array (
         ),
       ),
-      29 => 
+      22 => 
       array (
-        'kind' => 'table',
-        'headers' => 
+        'kind' => 'h2',
+        'text' => 'Does insurance cover flood damage in Georgia?',
+      ),
+      23 => 
+      array (
+        'kind' => 'para',
+        'text' => 'It depends on where the water came from. Standard Georgia homeowners policies leave out outside flooding.',
+        'links' => 
         array (
-          0 => 'Situation',
-          1 => 'Typical coverage',
         ),
-        'rows' => 
+      ),
+      24 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
         array (
           0 => 
           array (
-            0 => 'Burst pipe, failed water heater, appliance leak',
-            1 => 'Homeowners policy (sudden and accidental)',
+            'text' => 'Burst pipe, water heater or appliance leak: usually the homeowners policy',
+            'links' => 
+            array (
+            ),
           ),
           1 => 
           array (
-            0 => 'Creek or lake water entering the home',
-            1 => 'Flood policy, usually an NFIP flood policy',
+            'text' => 'Creek or lake water coming inside: a flood policy, usually through the NFIP',
+            'links' => 
+            array (
+            ),
           ),
           2 => 
           array (
-            0 => 'Heavy rain running in through the ground or doors',
-            1 => 'Flood policy',
+            'text' => 'Heavy rain running in through the ground or doors: a flood policy',
+            'links' => 
+            array (
+            ),
           ),
           3 => 
           array (
-            0 => 'Sewer backup',
-            1 => 'Often needs a sewer backup endorsement',
+            'text' => 'Sewer backup: often needs a separate backup endorsement',
+            'links' => 
+            array (
+            ),
           ),
           4 => 
           array (
-            0 => 'Slow leak over weeks or months',
-            1 => 'Often excluded as gradual damage',
+            'text' => 'A slow leak over weeks or months: often excluded',
+            'links' => 
+            array (
+            ),
           ),
         ),
       ),
-      30 => 
+      25 => 
       array (
         'kind' => 'para',
-        'text' => 'Standard Georgia homeowners policies exclude outside flooding. An NFIP flood policy through the National Flood Insurance Program covers flood damage to the structure and, with contents coverage, belongings. NFIP policies generally have a 30-day waiting period before coverage starts, so they need to be in place before a storm. Photos, moisture readings and drying records from the job help with any claim. See water damage insurance claim help in Acworth',
+        'text' => 'An NFIP policy usually has a 30-day wait before it starts, so it has to be in place before the storm. Photos, moisture readings and drying logs from the job support any claim. More in water damage insurance claim help in Acworth.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'water damage insurance claim help',
+            'anchor' => 'water damage insurance claim help in Acworth',
             'href' => '/water-damage-insurance-claim-acworth-ga',
-            'pos' => 411,
-            'status' => 'kept',
-            'truncated' => true,
+            'pos' => 184,
           ),
         ),
       ),
-      31 => 
+      26 => 
       array (
         'kind' => 'h2',
-        'text' => 'How much does flood cleanup cost in Acworth?',
+        'text' => 'What makes a flood cleanup bigger or smaller?',
       ),
-      32 => 
+      27 => 
       array (
         'kind' => 'para',
-        'text' => 'Flood jobs usually cost more than clean-water leaks because more materials are removed and everything has to be sanitized. A smaller lower-level flood might stay in the low thousands, while full-basement or multi-room flooding with rebuild work can run well past $15,000.',
+        'text' => 'Depth and spread matter most. A few inches in one room of a basement is a very different job from water across a whole lower level.',
         'links' => 
         array (
         ),
       ),
-      33 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Cost drivers include:',
-        'links' => 
-        array (
-        ),
-      ),
-      34 => 
+      28 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -1528,75 +1451,48 @@ $FULL_PAGES = array (
           ),
           1 => 
           array (
-            'text' => 'Amount of mud and debris to remove',
+            'text' => 'How much mud and debris came in with it',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Drywall, insulation, carpet and cabinets that must be replaced',
+            'text' => 'Drywall, insulation, carpet and cabinets that have to be replaced',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Days of drying equipment needed',
+            'text' => 'How many days the drying equipment runs',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Whether mold has started',
+            'text' => 'Whether mold has already started',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      35 => 
+      29 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Related flood and storm services in Acworth',
+        'kind' => 'para',
+        'text' => 'Related flood services in Acworth:',
+        'links' => 
+        array (
+        ),
       ),
-      36 => 
+      30 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
-          array (
-            'text' => 'Emergency water extraction in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'Emergency water extraction in Acworth',
-                'href' => '/emergency-water-extraction-acworth-ga',
-                'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
-              ),
-            ),
-          ),
-          1 => 
-          array (
-            'text' => 'Storm and roof leak water damage in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'Storm and roof leak water',
-                'href' => '/storm-roof-leak-water-damage-acworth-ga',
-                'pos' => 0,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
-            ),
-          ),
-          2 => 
           array (
             'text' => 'Sewage backup cleanup in Acworth',
             'links' => 
@@ -1606,12 +1502,10 @@ $FULL_PAGES = array (
                 'anchor' => 'Sewage backup cleanup in Acworth',
                 'href' => '/sewage-backup-cleanup-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
-          3 => 
+          1 => 
           array (
             'text' => 'Mold remediation in Acworth',
             'links' => 
@@ -1621,38 +1515,34 @@ $FULL_PAGES = array (
                 'anchor' => 'Mold remediation in Acworth',
                 'href' => '/mold-remediation-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
-          4 => 
+          2 => 
           array (
-            'text' => 'Water damage repair in Acworth',
+            'text' => 'Water damage restoration and repair in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'Water damage repair in Acworth',
-                'href' => '/water-damage-repair-acworth-ga',
+                'anchor' => 'Water damage restoration and repair in Acworth',
+                'href' => '/',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
         ),
       ),
-      37 => 
+      31 => 
       array (
         'kind' => 'faq_section',
-        'h2' => 'Flood Damage Restoration FAQs',
+        'h2' => 'Flood Damage FAQs',
         'items' => 
         array (
           0 => 
           array (
-            'q' => 'Is floodwater dangerous to clean up myself?',
-            'a' => 'Yes. Outside floodwater can carry sewage, bacteria and chemicals. Wear protective gear, avoid skin contact and keep children and pets away until the area is sanitized.',
+            'q' => 'Is it safe to clean up floodwater myself?',
+            'a' => 'Not without protection. Outside floodwater can carry sewage, bacteria and chemicals, so wear boots and gloves, avoid skin contact and keep children and pets away until the area is sanitized.',
             'links' => 
             array (
             ),
@@ -1660,46 +1550,46 @@ $FULL_PAGES = array (
           1 => 
           array (
             'q' => 'Does homeowners insurance cover flooding in Georgia?',
-            'a' => 'Usually not. Outside flooding is excluded from standard policies and needs separate flood coverage, typically an NFIP flood policy.',
+            'a' => 'Usually not. Outside flooding is left out of standard homeowners policies and needs separate flood coverage, most often an NFIP policy.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'q' => 'How long does it take to dry a flooded home?',
-            'a' => 'Most homes need about 3 to 5 days of drying after extraction and removal. Concrete, block walls and heavy flooding can take longer.',
+            'q' => 'How long does a flooded home take to dry?',
+            'a' => 'Most homes need about 3 to 5 days of drying after the water and ruined materials are out. Concrete, block walls and deep flooding can take longer.',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'q' => 'Do I need to remove drywall after a flood?',
-            'a' => 'In most cases, drywall below the water line is cut out because it absorbs contaminated water. Framing behind it is usually cleaned and dried.',
+            'q' => 'Does drywall have to come out after a flood?',
+            'a' => 'In most cases, yes, below the water line, because it soaks up contaminated water. The framing behind it is usually cleaned and dried in place.',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'q' => 'Can storm flooding in Acworth happen away from creeks?',
-            'a' => 'Yes. Overflowing gutters, poor grading and clogged drains can flood a home anywhere in Acworth during heavy rain.',
+            'q' => 'Can a home flood in Acworth if it isn\'t near a creek?',
+            'a' => 'Yes. Overflowing gutters, grading that slopes toward the house and clogged yard drains can put water inside during a heavy storm anywhere in Acworth.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      38 => 
+      32 => 
       array (
         'kind' => 'h2',
-        'text' => 'Floodwater in your Acworth home right now?',
+        'text' => 'Floodwater inside your Acworth home?',
       ),
-      39 => 
+      33 => 
       array (
         'kind' => 'para',
-        'text' => 'Don\'t wait for it to soak deeper. Our flood damage restoration crew in Acworth, GA is ready 24/7 for creek flooding, storm water and lake-level seepage across 30101 and 30102. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'The longer floodwater sits, the higher it climbs into the walls. Our flood cleanup crew works Acworth 30101 and 30102 around the clock for creek flooding, storm runoff and lake-level seepage. Call (470) 672-2095 when you\'re safe and dry, and we\'ll plan the pump-out with you.',
         'links' => 
         array (
         ),
@@ -1709,8 +1599,8 @@ $FULL_PAGES = array (
     array (
       0 => 
       array (
-        'q' => 'Is floodwater dangerous to clean up myself?',
-        'a' => 'Yes. Outside floodwater can carry sewage, bacteria and chemicals. Wear protective gear, avoid skin contact and keep children and pets away until the area is sanitized.',
+        'q' => 'Is it safe to clean up floodwater myself?',
+        'a' => 'Not without protection. Outside floodwater can carry sewage, bacteria and chemicals, so wear boots and gloves, avoid skin contact and keep children and pets away until the area is sanitized.',
         'links' => 
         array (
         ),
@@ -1718,35 +1608,42 @@ $FULL_PAGES = array (
       1 => 
       array (
         'q' => 'Does homeowners insurance cover flooding in Georgia?',
-        'a' => 'Usually not. Outside flooding is excluded from standard policies and needs separate flood coverage, typically an NFIP flood policy.',
+        'a' => 'Usually not. Outside flooding is left out of standard homeowners policies and needs separate flood coverage, most often an NFIP policy.',
         'links' => 
         array (
         ),
       ),
       2 => 
       array (
-        'q' => 'How long does it take to dry a flooded home?',
-        'a' => 'Most homes need about 3 to 5 days of drying after extraction and removal. Concrete, block walls and heavy flooding can take longer.',
+        'q' => 'How long does a flooded home take to dry?',
+        'a' => 'Most homes need about 3 to 5 days of drying after the water and ruined materials are out. Concrete, block walls and deep flooding can take longer.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'q' => 'Do I need to remove drywall after a flood?',
-        'a' => 'In most cases, drywall below the water line is cut out because it absorbs contaminated water. Framing behind it is usually cleaned and dried.',
+        'q' => 'Does drywall have to come out after a flood?',
+        'a' => 'In most cases, yes, below the water line, because it soaks up contaminated water. The framing behind it is usually cleaned and dried in place.',
         'links' => 
         array (
         ),
       ),
       4 => 
       array (
-        'q' => 'Can storm flooding in Acworth happen away from creeks?',
-        'a' => 'Yes. Overflowing gutters, poor grading and clogged drains can flood a home anywhere in Acworth during heavy rain.',
+        'q' => 'Can a home flood in Acworth if it isn\'t near a creek?',
+        'a' => 'Yes. Overflowing gutters, grading that slopes toward the house and clogged yard drains can put water inside during a heavy storm anywhere in Acworth.',
         'links' => 
         array (
         ),
       ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Category 3 cleanup',
+      1 => 'Pumps and extractors on the truck',
+      2 => 'Sanitized before drying',
+      3 => 'Photo log for your claim',
     ),
   ),
   '/burst-pipe-water-damage-acworth-ga' => 
