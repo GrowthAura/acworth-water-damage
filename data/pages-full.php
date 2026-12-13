@@ -18273,17 +18273,9 @@ $FULL_PAGES = array (
       17 => 
       array (
         'kind' => 'para',
-        'text' => 'Second homes along the lake are at extra risk, because nobody is there to notice water coming in. A neighbor check, a leak sensor with phone alerts and a working sump with a backup pump can catch a problem before it becomes a full lower-level flood. See Lake Allatoona water damage restoration',
+        'text' => 'Second homes along the lake are at extra risk, because nobody is there to notice water coming in. A neighbor check, a leak sensor with phone alerts and a working sump with a backup pump can catch a problem before it becomes a full lower-level flood.',
         'links' => 
         array (
-          0 => 
-          array (
-            'anchor' => 'Lake Allatoona water damage restoration',
-            'href' => '/lake-allatoona-water-damage',
-            'pos' => 254,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
         ),
       ),
       18 => 
@@ -18308,6 +18300,90 @@ $FULL_PAGES = array (
         ),
       ),
       20 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'When the lake house sits empty',
+      ),
+      21 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Weekend and seasonal homes around Allatoona are where a leak runs the longest. A frozen line in the crawl space or a split washer hose can soak two floors before anyone opens the door, and a closed-up house is warm and damp enough for mold within a couple of days.',
+        'links' => 
+        array (
+        ),
+      ),
+      22 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Before you leave for a long stretch:',
+        'links' => 
+        array (
+        ),
+      ),
+      23 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Turn off the main and drain the lines',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Leave the heat on low through the winter',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Put leak sensors by the water heater and washer',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Ask a neighbor to look in after a hard freeze or a big storm',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      24 => 
+      array (
+        'kind' => 'para',
+        'text' => 'If water from the lake, a creek or storm runoff came inside, it\'s handled as contaminated: wet carpet, insulation and lower drywall come out and the area is sanitized before drying. See flood damage restoration in Acworth or burst pipe water damage in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'flood damage restoration in Acworth',
+            'href' => '/flood-damage-restoration-acworth-ga',
+            'pos' => 186,
+          ),
+          1 => 
+          array (
+            'anchor' => 'burst pipe water damage in Acworth',
+            'href' => '/burst-pipe-water-damage-acworth-ga',
+            'pos' => 225,
+          ),
+        ),
+      ),
+      25 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Found water at the lake house? Call (470) 672-2095 and we can start with access arranged, sending photos while you\'re away.',
+        'links' => 
+        array (
+        ),
+      ),
+      26 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'FAQs',
@@ -18337,14 +18413,22 @@ $FULL_PAGES = array (
             array (
             ),
           ),
+          3 => 
+          array (
+            'q' => 'Can you dry out a lake house while I\'m not there?',
+            'a' => 'Yes. Once access is arranged, we remove the water, dry the home and send photos and updates while you\'re away.',
+            'links' => 
+            array (
+            ),
+          ),
         ),
       ),
-      21 => 
+      27 => 
       array (
         'kind' => 'h2',
         'text' => 'Lake water in your basement?',
       ),
-      22 => 
+      28 => 
       array (
         'kind' => 'para',
         'text' => 'Don\'t wait for it to recede. Crews are dispatched immediately, 24/7, for lake homes and basements across Acworth 30101 and 30102. Call (470) 672-2095.',
@@ -18375,6 +18459,14 @@ $FULL_PAGES = array (
       array (
         'q' => 'Will my homeowners policy cover lake flooding?',
         'a' => 'Usually not. Lake and creek flooding generally needs a separate flood policy.',
+        'links' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'q' => 'Can you dry out a lake house while I\'m not there?',
+        'a' => 'Yes. Once access is arranged, we remove the water, dry the home and send photos and updates while you\'re away.',
         'links' => 
         array (
         ),
