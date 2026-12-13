@@ -7648,13 +7648,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'service',
     'tab' => 16,
-    'meta_title' => 'Commercial Water Damage Acworth GA | 24/7 Business Restoration',
-    'meta_description' => 'Water damage at your Acworth business in 30101 or 30102? 24/7 extraction & after-hours drying. Call (470) 672-2095 now.',
+    'meta_title' => 'Commercial Water Damage Acworth GA | Business Water Cleanup',
+    'meta_description' => 'Leak or flood at your Acworth store, office or restaurant? After-hours drying, phased work and claim records for businesses in 30101 & 30102. Call (470) 672-2095.',
     'eyebrow' => 'COMMERCIAL WATER DAMAGE • ACWORTH, GEORGIA',
-    'h1' => '24/7 Commercial Water Damage Restoration in Acworth, GA',
+    'h1' => 'Commercial Water Damage Restoration for Acworth Businesses',
     'intro' => 
     array (
-      'text' => 'Every hour a business sits closed after a leak costs money. Our crew handles water extraction, drying and repairs for offices, retail stores, restaurants, medical suites, churches, marinas and multi-tenant buildings across Acworth 30101 and 30102, with after-hours and phased work to keep you operating. From downtown Main Street to Cobb Parkway and Highway 92, call now and a crew is dispatched immediately.',
+      'text' => 'A burst sprinkler head, a backed-up floor drain or a leak from the suite upstairs can shut your doors for the day. We dry offices, shops, restaurants, medical suites and churches across Acworth 30101 and 30102, and we plan the work around your hours so you can keep serving customers where it\'s safe. Call (470) 672-2095 and tell us when you open, so the drying plan works around it.',
       'links' => 
       array (
       ),
@@ -7669,12 +7669,12 @@ $FULL_PAGES = array (
       0 => 
       array (
         'kind' => 'h2',
-        'text' => 'How do Acworth businesses keep operating after a water loss?',
+        'text' => 'Can my Acworth business stay open while the water is dried?',
       ),
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'Crews extract water and set drying equipment after hours or in sections, so offices, shops and restaurants can reopen as soon as it\'s safe.',
+        'text' => 'Often, yes. We wall off the wet area, run the loudest equipment after closing and dry the space in sections.',
         'links' => 
         array (
         ),
@@ -7682,156 +7682,171 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'A water loss at a business is different from one at home. There are customers, employees, inventory, records and often a landlord or property manager involved. The plan is built around keeping as much of the space open as possible: isolating the wet area, running equipment overnight or on weekends and staging repairs so unaffected parts of the building keep working. Commercial water damage restoration in Acworth starts with getting the water out fast and protecting what can\'t be replaced.',
+        'text' => 'Every commercial job starts with one question: which parts of the building have to stay open? The plan is built around that answer. Customers, staff, stock and records all stay out of the work zone, and the wet section is dried while the rest of the space keeps working.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Businesses we help across Acworth',
-      ),
-      4 => 
-      array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Business type',
-          1 => 'Common water problems',
-        ),
-        'rows' => 
+        'kind' => 'para',
+        'text' => 'Water already on the floor? See emergency water extraction in Acworth. For a house rather than a business, see water damage restoration in Acworth.',
+        'links' => 
         array (
           0 => 
           array (
-            0 => 'Retail stores along Cobb Parkway and Highway 92',
-            1 => 'Roof leaks, sprinkler line breaks, restroom overflows',
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 32,
           ),
           1 => 
           array (
-            0 => 'Restaurants and food service',
-            1 => 'Dishwasher, ice machine and grease trap backups, floor drain overflows',
-          ),
-          2 => 
-          array (
-            0 => 'Offices and professional suites',
-            1 => 'Supply line breaks, HVAC condensate, upstairs tenant leaks',
-          ),
-          3 => 
-          array (
-            0 => 'Medical and dental offices',
-            1 => 'Plumbing leaks near equipment, sterile area contamination',
-          ),
-          4 => 
-          array (
-            0 => 'Downtown Acworth shops and buildings on Main Street',
-            1 => 'Older plumbing, roof leaks, basement and lower-level water',
-          ),
-          5 => 
-          array (
-            0 => 'Churches and community buildings',
-            1 => 'Fellowship hall kitchens, restrooms, large carpeted areas',
-          ),
-          6 => 
-          array (
-            0 => 'Marinas and lakeside businesses near Lake Allatoona',
-            1 => 'Storm damage, high-water seepage, boat storage areas',
-          ),
-          7 => 
-          array (
-            0 => 'Strip centers along Bells Ferry Road',
-            1 => 'Shared-wall leaks between tenants, roof drains',
+            'anchor' => 'water damage restoration in Acworth',
+            'href' => '/',
+            'pos' => 111,
           ),
         ),
       ),
-      5 => 
+      4 => 
       array (
         'kind' => 'h2',
-        'text' => 'Commercial water damage process',
+        'text' => 'Which Acworth businesses do you work with?',
       ),
-      6 => 
+      5 => 
       array (
-        'kind' => 'defs',
+        'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'label' => 'Dispatch',
-            'text' => 'a crew is dispatched immediately, 24/7, including nights and weekends.',
+            'text' => 'Retail stores on Cobb Parkway and Highway 92: roof leaks, sprinkler breaks and restroom overflows',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'label' => 'Safety and source control',
-            'text' => 'the leak is isolated and electrical hazards are checked.',
+            'text' => 'Restaurants and cafés: dishwasher, ice machine and grease trap backups, and floor drains that overflow',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'label' => 'Assessment and plan',
-            'text' => 'moisture mapping and a phased plan built around your hours.',
+            'text' => 'Offices and professional suites: supply line breaks, AC drain overflows and leaks from the tenant above',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'label' => 'Extraction',
-            'text' => 'standing water is removed from carpet, tile and concrete.',
+            'text' => 'Medical and dental offices: leaks near equipment and in clean rooms that must be sanitized',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'label' => 'Protect contents',
-            'text' => 'inventory, furniture, equipment and records are moved or protected.',
+            'text' => 'Shops on Main Street downtown: older pipes, roof leaks and water in lower levels',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'label' => 'Removal',
-            'text' => 'wet materials that can\'t be dried, like ceiling tiles and soaked drywall, are removed.',
+            'text' => 'Churches and community halls: kitchen leaks, restrooms and large carpeted rooms',
             'links' => 
             array (
             ),
           ),
           6 => 
           array (
-            'label' => 'After-hours drying',
-            'text' => 'dehumidifiers and air movers run around the clock with daily moisture logs.',
+            'text' => 'Marinas and businesses near Lake Allatoona: storm damage and water in storage areas',
             'links' => 
             array (
             ),
           ),
           7 => 
           array (
-            'label' => 'Repair',
-            'text' => 'drywall, ceiling tiles, flooring and finishes are restored in stages.',
+            'text' => 'Strip centers on Bells Ferry Road: leaks through shared walls and roof drains between tenants',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      7 => 
+      6 => 
       array (
         'kind' => 'h2',
-        'text' => 'After-hours drying and phased work',
+        'text' => 'How does a commercial water job run?',
+      ),
+      7 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Your call: we ask about the leak, your hours and who else has to be told, like the landlord or property manager.',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Safety first: the leak is shut off and wet electrical areas are checked before anyone works there.',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Walk-through: we map the moisture and agree on which areas stay open and which close.',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Water out: standing water is pulled from carpet tile, vinyl and concrete.',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Stock and records: inventory, furniture, files and equipment are moved, covered or listed.',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
+            'text' => 'Removal: ceiling tiles, wet drywall and insulation that can\'t be dried are taken out.',
+            'links' => 
+            array (
+            ),
+          ),
+          6 => 
+          array (
+            'text' => 'Drying: dehumidifiers and air movers run around the clock, with readings written down every day.',
+            'links' => 
+            array (
+            ),
+          ),
+          7 => 
+          array (
+            'text' => 'Repairs: drywall, ceiling tile, flooring and finishes are put back in stages.',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
       ),
       8 => 
       array (
-        'kind' => 'para',
-        'text' => 'After-hours drying lets equipment run overnight and on weekends when the space is empty, with the most disruptive work scheduled outside business hours. Other ways to keep a business open:',
-        'links' => 
-        array (
-        ),
+        'kind' => 'h2',
+        'text' => 'How do you keep the business running during drying?',
       ),
       9 => 
       array (
@@ -7840,35 +7855,42 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'text' => 'Containment walls to separate the work area from customers',
+            'text' => 'Plastic containment walls between customers and the work area',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Drying one section at a time in larger spaces',
+            'text' => 'One section dried at a time in larger buildings',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Moving equipment out of customer paths during open hours',
+            'text' => 'Loud equipment run after closing or on weekends',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Quieter equipment setups in offices and medical suites',
+            'text' => 'Cords and hoses kept out of customer paths during open hours',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Clear daily updates for owners, managers and landlords',
+            'text' => 'Quieter setups for offices and medical suites',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
+            'text' => 'A short update each day for the owner, manager and landlord',
             'links' => 
             array (
             ),
@@ -7878,169 +7900,149 @@ $FULL_PAGES = array (
       10 => 
       array (
         'kind' => 'h2',
-        'text' => 'Tenant build-out and landlord coordination',
+        'text' => 'Who pays when a leased space floods?',
       ),
       11 => 
       array (
         'kind' => 'para',
-        'text' => 'In multi-tenant buildings, responsibility for the repair often depends on the lease. Generally, landlords cover the building shell and shared systems, while tenants may cover their own build-out. When a tenant build-out is damaged, documenting what belongs to whom saves time with both insurance carriers. Water often travels between suites through shared walls and ceilings, so neighboring units are checked too.',
+        'text' => 'It depends on the lease and what caused the leak. In most leases the landlord covers the building and shared systems, and the tenant covers their own build-out and contents.',
         'links' => 
         array (
         ),
       ),
       12 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Restaurant and retail leaks',
+        'kind' => 'para',
+        'text' => 'Water often runs between suites through shared walls and ceilings, so we check the units next door too. We keep separate records for landlord property and tenant property, which helps when two insurance companies are involved.',
+        'links' => 
+        array (
+        ),
       ),
       13 => 
       array (
+        'kind' => 'h2',
+        'text' => 'Restaurant and food service water damage',
+      ),
+      14 => 
+      array (
         'kind' => 'para',
-        'text' => 'Restaurant and retail leaks have their own problems. In restaurants, floor drains, grease traps, dishwashers and ice machines are frequent sources, and food areas need cleaning and sanitizing before reopening. In retail stores, roof leaks and sprinkler breaks can soak inventory and fixtures. Fast extraction and moving stock off the floor limit losses. Water from drains or grease traps is treated as contaminated. See sewage backup cleanup in Acworth',
+        'text' => 'Restaurant leaks usually start at the floor drain, grease trap, dishwasher or ice machine. Water from a drain or grease trap is treated as contaminated, so food areas are cleaned and sanitized before drying, and before you reopen. Check with your health inspector about what they need to see. See sewage backup cleanup in Acworth.',
         'links' => 
         array (
           0 => 
           array (
             'anchor' => 'sewage backup cleanup in Acworth',
             'href' => '/sewage-backup-cleanup-acworth-ga',
-            'pos' => 420,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 297,
           ),
         ),
       ),
-      14 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Business flood cleanup in Acworth',
-      ),
       15 => 
       array (
+        'kind' => 'h2',
+        'text' => 'Retail stock and storefront flooding',
+      ),
+      16 => 
+      array (
         'kind' => 'para',
-        'text' => 'Business flood cleanup in Acworth covers outside water from storms and creeks entering lower levels, warehouses and storefronts. Floodwater is treated as Category 3: porous materials it touched are removed, and everything is cleaned and sanitized before drying. Ground-level businesses near creeks and lakeside properties near Lake Allatoona are the most exposed. See flood damage restoration in Acworth',
+        'text' => 'In stores, roof leaks and sprinkler breaks soak stock and fixtures. Getting product off the floor fast is what limits the loss. When storm water comes in at a storefront or loading door, porous materials it touched are removed and the area is sanitized before drying. See flood damage restoration in Acworth.',
         'links' => 
         array (
           0 => 
           array (
             'anchor' => 'flood damage restoration in Acworth',
             'href' => '/flood-damage-restoration-acworth-ga',
-            'pos' => 368,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 272,
           ),
         ),
       ),
-      16 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Documentation for commercial claims',
-      ),
       17 => 
       array (
+        'kind' => 'h2',
+        'text' => 'Records for a commercial claim',
+      ),
+      18 => 
+      array (
         'kind' => 'para',
-        'text' => 'Commercial claims often involve more parties and larger amounts. Good records make the process smoother:',
+        'text' => 'Commercial claims involve more people, so clear records save time:',
         'links' => 
         array (
         ),
       ),
-      18 => 
+      19 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Photos and video before, during and after work',
+            'text' => 'Photos and video before, during and after the work',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Moisture maps and daily drying logs',
+            'text' => 'Moisture maps and daily drying readings',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Itemized lists of damaged contents and inventory',
+            'text' => 'A list of damaged stock, fixtures and equipment',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Equipment logs and timelines',
+            'text' => 'Equipment logs and a timeline of the job',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Records separating landlord and tenant property',
+            'text' => 'Landlord property and tenant property listed apart',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Many commercial policies include business interruption coverage separate from property damage, so documenting closure time matters. See water damage insurance claim help in Acworth',
+            'text' => 'The days you were closed or partly closed',
             'links' => 
             array (
-              0 => 
-              array (
-                'anchor' => 'water damage insurance claim help',
-                'href' => '/water-damage-insurance-claim-acworth-ga',
-                'pos' => 136,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
             ),
           ),
         ),
       ),
-      19 => 
+      20 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Many business policies cover lost income separately from property damage, so the days you were closed matter. See water damage insurance claim help in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'water damage insurance claim help in Acworth',
+            'href' => '/water-damage-insurance-claim-acworth-ga',
+            'pos' => 114,
+          ),
+        ),
+      ),
+      21 => 
       array (
         'kind' => 'h2',
-        'text' => 'Related commercial services',
+        'text' => 'Related services',
       ),
-      20 => 
+      22 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
-          array (
-            'text' => 'Emergency water extraction in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'Emergency water extraction in Acworth',
-                'href' => '/emergency-water-extraction-acworth-ga',
-                'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
-              ),
-            ),
-          ),
-          1 => 
-          array (
-            'text' => 'Water mitigation in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'Water mitigation in Acworth',
-                'href' => '/water-mitigation-acworth-ga',
-                'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
-              ),
-            ),
-          ),
-          2 => 
           array (
             'text' => 'Mold remediation in Acworth',
             'links' => 
@@ -8050,44 +8052,38 @@ $FULL_PAGES = array (
                 'anchor' => 'Mold remediation in Acworth',
                 'href' => '/mold-remediation-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
-          3 => 
+          1 => 
           array (
-            'text' => 'Storm water damage cleanup in Acworth',
+            'text' => 'Storm damage cleanup in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'Storm water damage cleanup in',
+                'anchor' => 'Storm damage cleanup in Acworth',
                 'href' => '/storm-roof-leak-water-damage-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => true,
               ),
             ),
           ),
-          4 => 
+          2 => 
           array (
-            'text' => 'Water damage repair in Acworth',
+            'text' => 'Ceiling water damage repair in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'Water damage repair in Acworth',
-                'href' => '/water-damage-repair-acworth-ga',
+                'anchor' => 'Ceiling water damage repair in Acworth',
+                'href' => '/ceiling-water-damage-repair-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
         ),
       ),
-      21 => 
+      23 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Commercial Water Damage FAQs',
@@ -8096,7 +8092,7 @@ $FULL_PAGES = array (
           0 => 
           array (
             'q' => 'Can drying happen while we stay open?',
-            'a' => 'Often, yes. With containment, phased work and after-hours drying, many businesses keep part or all of the space open.',
+            'a' => 'Often, yes. Containment, drying in sections and after-hours work let many businesses keep part or all of the space open.',
             'links' => 
             array (
             ),
@@ -8104,15 +8100,15 @@ $FULL_PAGES = array (
           1 => 
           array (
             'q' => 'Who pays for water damage in a leased space?',
-            'a' => 'It depends on the lease and the cause. Landlords usually cover the building, while tenants may cover their own build-out and contents.',
+            'a' => 'It depends on the lease and the cause. Landlords usually cover the building, and tenants usually cover their own build-out and contents.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'q' => 'How long does commercial drying take?',
-            'a' => 'Most commercial spaces dry in about 3 to 5 days. Large spaces, concrete and contaminated water can take longer.',
+            'q' => 'How long does drying take in a commercial building?',
+            'a' => 'Many spaces dry in about 3 to 5 days. Concrete slabs, large open areas and contaminated water take longer.',
             'links' => 
             array (
             ),
@@ -8120,30 +8116,30 @@ $FULL_PAGES = array (
           3 => 
           array (
             'q' => 'Do you work nights and weekends?',
-            'a' => 'Yes. Crews are dispatched 24/7, and work can be scheduled around your business hours.',
+            'a' => 'Yes. We answer 24/7 and can do the loudest work when you\'re closed.',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'q' => 'What about our inventory and equipment?',
-            'a' => 'Items are moved, protected or documented as early as possible, and wet contents are inventoried for your claim.',
+            'q' => 'What happens to our stock and equipment?',
+            'a' => 'It\'s moved, covered or listed as early as possible, and anything wet is written down for your claim.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      22 => 
+      24 => 
       array (
         'kind' => 'h2',
-        'text' => 'Water damage at your Acworth business right now?',
+        'text' => 'Water at your Acworth business right now?',
       ),
-      23 => 
+      25 => 
       array (
         'kind' => 'para',
-        'text' => 'Every hour closed costs money. Our commercial water damage crew in Acworth, GA is ready 24/7 for offices, retail, restaurants and lakeside businesses across 30101 and 30102. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'Shut off the water to the leak if you can, keep customers away from the wet area and call (470) 672-2095. We work with stores, offices, restaurants and lakeside businesses across Acworth 30101 and 30102.',
         'links' => 
         array (
         ),
@@ -8154,7 +8150,7 @@ $FULL_PAGES = array (
       0 => 
       array (
         'q' => 'Can drying happen while we stay open?',
-        'a' => 'Often, yes. With containment, phased work and after-hours drying, many businesses keep part or all of the space open.',
+        'a' => 'Often, yes. Containment, drying in sections and after-hours work let many businesses keep part or all of the space open.',
         'links' => 
         array (
         ),
@@ -8162,15 +8158,15 @@ $FULL_PAGES = array (
       1 => 
       array (
         'q' => 'Who pays for water damage in a leased space?',
-        'a' => 'It depends on the lease and the cause. Landlords usually cover the building, while tenants may cover their own build-out and contents.',
+        'a' => 'It depends on the lease and the cause. Landlords usually cover the building, and tenants usually cover their own build-out and contents.',
         'links' => 
         array (
         ),
       ),
       2 => 
       array (
-        'q' => 'How long does commercial drying take?',
-        'a' => 'Most commercial spaces dry in about 3 to 5 days. Large spaces, concrete and contaminated water can take longer.',
+        'q' => 'How long does drying take in a commercial building?',
+        'a' => 'Many spaces dry in about 3 to 5 days. Concrete slabs, large open areas and contaminated water take longer.',
         'links' => 
         array (
         ),
@@ -8178,19 +8174,26 @@ $FULL_PAGES = array (
       3 => 
       array (
         'q' => 'Do you work nights and weekends?',
-        'a' => 'Yes. Crews are dispatched 24/7, and work can be scheduled around your business hours.',
+        'a' => 'Yes. We answer 24/7 and can do the loudest work when you\'re closed.',
         'links' => 
         array (
         ),
       ),
       4 => 
       array (
-        'q' => 'What about our inventory and equipment?',
-        'a' => 'Items are moved, protected or documented as early as possible, and wet contents are inventoried for your claim.',
+        'q' => 'What happens to our stock and equipment?',
+        'a' => 'It\'s moved, covered or listed as early as possible, and anything wet is written down for your claim.',
         'links' => 
         array (
         ),
       ),
+    ),
+    'trust' => 
+    array (
+      0 => 'After-hours and weekend work',
+      1 => 'Containment around open areas',
+      2 => 'Landlord and tenant records kept apart',
+      3 => 'Open 24/7',
     ),
   ),
   '/mold-inspection-acworth-ga' => 
