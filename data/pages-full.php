@@ -20764,13 +20764,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'contact',
     'tab' => 41,
-    'meta_title' => 'Contact Emergency Water Damage Help | Acworth GA 24/7',
-    'meta_description' => 'Water in your Acworth home? Crew dispatched immediately across 30101 & 30102. Call (470) 672-2095 now.',
+    'meta_title' => 'Contact Acworth Water Damage Restoration | 24/7 Phone Line',
+    'meta_description' => 'Call (470) 672-2095 any hour for water damage in Acworth, GA 30101 & 30102, or send a message for repairs, inspections and questions that can wait.',
     'eyebrow' => 'EMERGENCY WATER DAMAGE HELP • ACWORTH, GEORGIA',
     'h1' => 'Contact Our 24/7 Acworth Water Damage Crew',
     'intro' => 
     array (
-      'text' => 'Water coming in right now? Call and a crew is dispatched immediately, day or night, to homes and businesses across Acworth 30101 and 30102 and nearby Kennesaw, Woodstock, Cartersville, Dallas and Hiram. For anything that isn\'t an emergency, use the form below and we\'ll get back to you.',
+      'text' => 'Water coming in right now? Call (470) 672-2095 at any hour. The phone is answered day and night for homes and businesses across Acworth 30101 and 30102 and nearby Kennesaw, Woodstock, Cartersville, Dallas and Hiram. For anything that isn\'t an emergency, use the form below and we\'ll get back to you.',
       'links' => 
       array (
       ),
@@ -20832,7 +20832,7 @@ $FULL_PAGES = array (
           2 => 
           array (
             'label' => 'Response',
-            'text' => 'crew dispatched immediately',
+            'text' => 'we confirm an arrival window while you\'re on the phone',
             'links' => 
             array (
             ),
@@ -20927,10 +20927,30 @@ $FULL_PAGES = array (
       ),
       9 => 
       array (
+        'kind' => 'para',
+        'text' => 'Water on the floor now? See emergency water extraction in Acworth. Sewage coming up a drain? See sewage backup cleanup in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 28,
+          ),
+          1 => 
+          array (
+            'anchor' => 'sewage backup cleanup in Acworth',
+            'href' => '/sewage-backup-cleanup-acworth-ga',
+            'pos' => 97,
+          ),
+        ),
+      ),
+      10 => 
+      array (
         'kind' => 'h2',
         'text' => 'Send a message for non-emergencies',
       ),
-      10 => 
+      11 => 
       array (
         'kind' => 'para',
         'text' => 'Use the form for questions, mold inspections, scheduling repairs or anything that can wait a few hours.',
@@ -20938,16 +20958,16 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      11 => 
+      12 => 
       array (
         'kind' => 'contact_form',
       ),
-      12 => 
+      13 => 
       array (
         'kind' => 'h2',
         'text' => 'While you wait for the crew',
       ),
-      13 => 
+      14 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -21011,54 +21031,91 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      14 => 
+      15 => 
       array (
         'kind' => 'h2',
         'text' => 'Areas we serve',
       ),
-      15 => 
+      16 => 
       array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'City',
-          1 => 'ZIP codes',
-        ),
-        'rows' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
           0 => 
           array (
-            0 => 'Acworth',
-            1 => '30101, 30102',
+            'text' => 'Acworth: 30101, 30102',
+            'links' => 
+            array (
+            ),
           ),
           1 => 
           array (
-            0 => 'Kennesaw',
-            1 => '30144, 30152',
+            'text' => 'Kennesaw: 30144, 30152',
+            'links' => 
+            array (
+              0 => 
+              array (
+                'anchor' => 'Kennesaw',
+                'href' => '/locations/kennesaw-ga',
+                'pos' => 0,
+              ),
+            ),
           ),
           2 => 
           array (
-            0 => 'Woodstock',
-            1 => '30188, 30189',
+            'text' => 'Woodstock: 30188, 30189',
+            'links' => 
+            array (
+              0 => 
+              array (
+                'anchor' => 'Woodstock',
+                'href' => '/locations/woodstock-ga',
+                'pos' => 0,
+              ),
+            ),
           ),
           3 => 
           array (
-            0 => 'Cartersville',
-            1 => '30120, 30121',
+            'text' => 'Cartersville: 30120, 30121',
+            'links' => 
+            array (
+              0 => 
+              array (
+                'anchor' => 'Cartersville',
+                'href' => '/locations/cartersville-ga',
+                'pos' => 0,
+              ),
+            ),
           ),
           4 => 
           array (
-            0 => 'Dallas',
-            1 => '30132, 30157',
+            'text' => 'Dallas: 30132, 30157',
+            'links' => 
+            array (
+              0 => 
+              array (
+                'anchor' => 'Dallas',
+                'href' => '/locations/dallas-ga',
+                'pos' => 0,
+              ),
+            ),
           ),
           5 => 
           array (
-            0 => 'Hiram',
-            1 => '30141',
+            'text' => 'Hiram: 30141',
+            'links' => 
+            array (
+              0 => 
+              array (
+                'anchor' => 'Hiram',
+                'href' => '/locations/hiram-ga',
+                'pos' => 0,
+              ),
+            ),
           ),
         ),
       ),
-      16 => 
+      17 => 
       array (
         'kind' => 'para',
         'text' => 'See all service areas',
@@ -21069,74 +21126,43 @@ $FULL_PAGES = array (
             'anchor' => 'all service areas',
             'href' => '/locations',
             'pos' => 4,
-            'status' => 'kept',
-            'truncated' => false,
           ),
         ),
       ),
-      17 => 
+      18 => 
       array (
         'kind' => 'h2',
         'text' => 'Who to call for what',
       ),
-      18 => 
-      array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Problem',
-          1 => 'Who to call',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Water damage inside your home or business',
-            1 => '(470) 672-2095',
-          ),
-          1 => 
-          array (
-            0 => 'Broken water main in the street (Cobb County)',
-            1 => 'Cobb County Water System Emergency Dispatch, 770-419-6201',
-          ),
-          2 => 
-          array (
-            0 => 'Broken pipe that needs repair',
-            1 => 'A plumber, plus us for the water damage',
-          ),
-          3 => 
-          array (
-            0 => 'Fire, gas smell or electrical danger',
-            1 => '911',
-          ),
-        ),
-      ),
       19 => 
       array (
-        'kind' => 'faq_section',
-        'h2' => 'FAQs',
+        'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'q' => 'How fast can a crew get to me?',
-            'a' => 'A crew is dispatched immediately after your call. Travel time depends on your location.',
+            'text' => 'Water damage inside your home or business: (470) 672-2095',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'q' => 'Do you answer at night and on holidays?',
-            'a' => 'Yes. Calls are answered 24/7, every day of the year.',
+            'text' => 'Broken water main in the street in Cobb County: Cobb County Water System Emergency Dispatch, 770-419-6201',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'q' => 'Can I text or email instead of calling?',
-            'a' => 'For emergencies, calling is fastest. For non-urgent questions, use the message form.',
+            'text' => 'A broken pipe that needs fixing: a plumber for the pipe, and us for the water damage',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Fire, a gas smell or electrical danger: 911 first',
             'links' => 
             array (
             ),
@@ -21145,13 +21171,53 @@ $FULL_PAGES = array (
       ),
       20 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Water in your home right now?',
+        'kind' => 'faq_section',
+        'h2' => 'FAQs',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'q' => 'How fast can someone get to me?',
+            'a' => 'It depends on where you are and how busy the night is. When you call, we give you an arrival window before you hang up.',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'q' => 'Do you answer at night and on holidays?',
+            'a' => 'Yes. The phone is answered 24/7, every day of the year.',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'q' => 'Can I text or email instead of calling?',
+            'a' => 'For an emergency, calling is fastest. For questions that can wait, use the message form.',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'q' => 'What should I have ready when I call?',
+            'a' => 'Your address, where the water is coming from, how long it has been running, which rooms are wet and whether it\'s clean water, gray water or sewage.',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
       ),
       21 => 
       array (
+        'kind' => 'h2',
+        'text' => 'Water in your home right now?',
+      ),
+      22 => 
+      array (
         'kind' => 'para',
-        'text' => 'Don\'t wait. Call (470) 672-2095 and a crew is dispatched immediately, 24/7, across Acworth and nearby cities.',
+        'text' => 'Every hour water sits, it spreads further into floors and walls. Call (470) 672-2095 now and tell us what you\'re seeing, day or night, across Acworth and nearby cities.',
         'links' => 
         array (
         ),
@@ -21161,8 +21227,8 @@ $FULL_PAGES = array (
     array (
       0 => 
       array (
-        'q' => 'How fast can a crew get to me?',
-        'a' => 'A crew is dispatched immediately after your call. Travel time depends on your location.',
+        'q' => 'How fast can someone get to me?',
+        'a' => 'It depends on where you are and how busy the night is. When you call, we give you an arrival window before you hang up.',
         'links' => 
         array (
         ),
@@ -21170,7 +21236,7 @@ $FULL_PAGES = array (
       1 => 
       array (
         'q' => 'Do you answer at night and on holidays?',
-        'a' => 'Yes. Calls are answered 24/7, every day of the year.',
+        'a' => 'Yes. The phone is answered 24/7, every day of the year.',
         'links' => 
         array (
         ),
@@ -21178,7 +21244,15 @@ $FULL_PAGES = array (
       2 => 
       array (
         'q' => 'Can I text or email instead of calling?',
-        'a' => 'For emergencies, calling is fastest. For non-urgent questions, use the message form.',
+        'a' => 'For an emergency, calling is fastest. For questions that can wait, use the message form.',
+        'links' => 
+        array (
+        ),
+      ),
+      3 => 
+      array (
+        'q' => 'What should I have ready when I call?',
+        'a' => 'Your address, where the water is coming from, how long it has been running, which rooms are wet and whether it\'s clean water, gray water or sewage.',
         'links' => 
         array (
         ),
