@@ -3139,13 +3139,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'service',
     'tab' => 6,
-    'meta_title' => 'Sewage Backup Cleanup Acworth GA | 24/7 Category 3 Response',
-    'meta_description' => 'Sewage backup in your Acworth home? 24/7 cleanup & sanitizing for 30101 & 30102. Call (470) 672-2095 now.',
+    'meta_title' => 'Sewage Backup Cleanup Acworth GA | 24/7 Sewage Cleanup',
+    'meta_description' => 'Sewage cleanup in Acworth, GA for backups, toilet overflows and septic problems. Removal, disinfecting and drying for 30101 & 30102. Call (470) 672-2095.',
     'eyebrow' => 'SEWAGE BACKUP CLEANUP • ACWORTH, GEORGIA',
-    'h1' => 'Emergency Sewage Backup Cleanup in Acworth, GA',
+    'h1' => 'Sewage Backup Cleanup in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'Sewage coming up through a floor drain, tub or toilet is a health emergency, not just a mess. Our crew removes contaminated water, tears out materials that can\'t be saved, disinfects every surface and dries the structure for homes and businesses across Acworth 30101 and 30102, including septic homes on the Cherokee County side. Call now and a crew is dispatched immediately, day or night.',
+      'text' => 'Sewage coming up through a floor drain, shower or toilet is a health problem, not only a mess. Our sewage cleanup crew pumps out the contaminated water, bags and removes what can\'t be saved, disinfects every surface and dries the structure for homes and businesses across Acworth 30101 and 30102, including septic homes on the Cherokee County side. Stop running water and call (470) 672-2095.',
       'links' => 
       array (
       ),
@@ -3160,410 +3160,376 @@ $FULL_PAGES = array (
       0 => 
       array (
         'kind' => 'h2',
-        'text' => 'Who is responsible when sewage backs up into an Acworth home: you or Cobb County?',
+        'text' => 'What should you do right after sewage backs up in your Acworth home?',
       ),
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'Cobb County Water System maintains the public sewer mains; the homeowner owns the private sewer line on their property. Report suspected main problems to Cobb Water Emergency Dispatch.',
+        'text' => 'Stop using every faucet, toilet and appliance, keep people and pets out of the area and call for sewage cleanup. Anything that touched sewage stays put until it\'s removed safely.',
         'links' => 
         array (
         ),
       ),
       2 => 
       array (
-        'kind' => 'para',
-        'text' => 'The pipe that carries wastewater from your house to the street, called the sewer lateral, belongs to you up to where it connects with the county main. If the blockage is in that private line, the repair is yours. If the county main backs up, Cobb County Water System handles the main, and the county can check whether its lines, including any that run through an easement on your property, are part of the problem. Call Emergency Dispatch at 770-419-6201 if you see sewage in your yard or basement and suspect the main. For damage inside the home, the county generally points homeowners to their own insurance first.',
-        'links' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
+          0 => 
+          array (
+            'text' => 'Don\'t flush, shower, run the washer or the dishwasher, since all of it drains into the same line',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Keep kids and pets away from the wet area',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Flip the breaker for that area only if you can reach it from a dry spot',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Wear boots and gloves if you must go in, and keep sewage off your skin',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Skip household cleaners and fans, which spread contamination',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
+            'text' => 'Take photos and video before anything is moved',
+            'links' => 
+            array (
+            ),
+          ),
         ),
       ),
       3 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Why sewage cleanup in Acworth, GA needs a professional crew',
+        'kind' => 'para',
+        'text' => 'Water in the house that isn\'t sewage? See emergency water extraction in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 42,
+          ),
+        ),
       ),
       4 => 
       array (
+        'kind' => 'h2',
+        'text' => 'Who pays when sewage backs up in Acworth: you or Cobb County?',
+      ),
+      5 => 
+      array (
         'kind' => 'para',
-        'text' => 'Sewage is Category 3 black water, the most contaminated class under the IICRC S500 standard. It can carry bacteria, viruses and parasites that cause serious illness. That changes how the cleanup is done:',
+        'text' => 'Cobb County Water System looks after the public sewer mains. The homeowner owns the private line, called the sewer lateral, that runs from the house to where it joins the county main.',
         'links' => 
         array (
         ),
       ),
-      5 => 
+      6 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Protective suits, gloves and respirators are required',
+            'text' => 'Blockage in your private line: the repair is yours, done by a plumber',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Contaminated porous materials are removed, not dried',
+            'text' => 'Problem in the county main: Cobb County Water System handles the main',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Every surface is cleaned and disinfected before drying starts',
+            'text' => 'Sewage in your yard or basement and you suspect the main: call Cobb Water Emergency Dispatch at 770-419-6201',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Air scrubbers capture airborne particles during removal',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'text' => 'Children, pets and anyone with health issues stay away until the area is cleared',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'text' => 'Category 3 black water spreads fast into drywall, carpet and wood, so every hour matters.',
+            'text' => 'Damage inside the home: start with your own insurance',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      6 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'What should you do right away after a sewer backup?',
-      ),
       7 => 
       array (
-        'kind' => 'bullets',
-        'items' => 
+        'kind' => 'para',
+        'text' => 'More detail in who pays for a sewage backup in Cobb County.',
+        'links' => 
         array (
           0 => 
           array (
-            'text' => 'Stop using water: no flushing, showers, laundry or dishwasher, since all of it adds to the backup.',
-            'links' => 
-            array (
-            ),
-          ),
-          1 => 
-          array (
-            'text' => 'Keep everyone out of the affected area, especially kids and pets.',
-            'links' => 
-            array (
-            ),
-          ),
-          2 => 
-          array (
-            'text' => 'Turn off power to the area only if you can reach the breaker safely from a dry spot.',
-            'links' => 
-            array (
-            ),
-          ),
-          3 => 
-          array (
-            'text' => 'Don\'t touch sewage with bare skin; wear boots and gloves if you have to go in.',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'text' => 'Don\'t use household cleaners or fans on sewage; they spread contamination.',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'text' => 'Photograph everything for insurance.',
-            'links' => 
-            array (
-            ),
-          ),
-          6 => 
-          array (
-            'text' => 'Call for sewage cleanup so removal and disinfection start fast.',
-            'links' => 
-            array (
-            ),
+            'anchor' => 'who pays for a sewage backup in Cobb County',
+            'href' => '/resources/cobb-county-sewage-backup-who-pays',
+            'pos' => 15,
           ),
         ),
       ),
       8 => 
       array (
         'kind' => 'h2',
-        'text' => 'How does sewage backup cleanup in Acworth work?',
+        'text' => 'Do you clear the drain, or clean up the sewage?',
       ),
       9 => 
+      array (
+        'kind' => 'para',
+        'text' => 'We clean up the house. Clearing a clogged drain or sewer line, snaking, jetting and camera work are a plumber\'s job. The usual order is: the plumber opens the line so water can drain again, then our crew removes the sewage, takes out ruined materials, disinfects and dries. If the line is still blocked, using any water in the house sends more sewage back up, so call a plumber at the same time as us.',
+        'links' => 
+        array (
+        ),
+      ),
+      10 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Why does sewage cleanup need a trained crew?',
+      ),
+      11 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Sewage is Category 3 water, the dirtiest class in the IICRC S500 standard. It can carry bacteria, viruses and parasites. That changes the whole job:',
+        'links' => 
+        array (
+        ),
+      ),
+      12 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Dispatch: a crew is dispatched immediately in protective gear.',
+            'text' => 'Crews wear protective suits, gloves and respirators',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Containment: the area is sealed off so contamination doesn\'t spread through the house.',
+            'text' => 'Porous materials that touched sewage are removed, not dried',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Extraction: sewage and contaminated water are pumped and extracted.',
+            'text' => 'Every surface is disinfected before any drying starts',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Removal: carpet, pad, lower drywall, insulation and other porous materials that touched sewage are bagged and removed.',
+            'text' => 'HEPA air scrubbers clean the air while materials come out',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Sewage disinfection: floors, framing, slab and hard surfaces are cleaned and treated with disinfectant.',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'text' => 'Air scrubbing: HEPA air scrubbers clean the air during and after removal.',
-            'links' => 
-            array (
-            ),
-          ),
-          6 => 
-          array (
-            'text' => 'Structural drying: dehumidifiers and air movers dry the structure with daily moisture readings.',
-            'links' => 
-            array (
-            ),
-          ),
-          7 => 
-          array (
-            'text' => 'Odor control and rebuild: remaining odor is treated, then drywall and flooring are replaced.',
-            'links' => 
-            array (
-            ),
-          ),
-          8 => 
-          array (
-            'text' => 'Thorough sewage disinfection is what makes the space safe to live in again, not just dry.',
+            'text' => 'People with health problems, children and pets stay out until the area is cleared',
             'links' => 
             array (
             ),
           ),
         ),
-      ),
-      10 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'What has to be thrown out after a sewage backup?',
-      ),
-      11 => 
-      array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Material',
-          1 => 'Usually kept?',
-          2 => 'Reason',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Carpet and pad',
-            1 => 'No',
-            2 => 'Can\'t be fully disinfected after sewage',
-          ),
-          1 => 
-          array (
-            0 => 'Drywall that wicked sewage',
-            1 => 'No',
-            2 => 'Porous; cut out above the contamination line',
-          ),
-          2 => 
-          array (
-            0 => 'Insulation',
-            1 => 'No',
-            2 => 'Absorbs and holds contamination',
-          ),
-          3 => 
-          array (
-            0 => 'Upholstered furniture and mattresses',
-            1 => 'No',
-            2 => 'Can\'t be safely cleaned',
-          ),
-          4 => 
-          array (
-            0 => 'Wood framing',
-            1 => 'Yes',
-            2 => 'Cleaned, disinfected and dried in place',
-          ),
-          5 => 
-          array (
-            0 => 'Concrete, tile and stone',
-            1 => 'Yes',
-            2 => 'Non-porous surfaces are cleaned and disinfected',
-          ),
-          6 => 
-          array (
-            0 => 'Hard plastic and metal items',
-            1 => 'Usually',
-            2 => 'Cleaned and disinfected',
-          ),
-          7 => 
-          array (
-            0 => 'Clothing and fabrics',
-            1 => 'Sometimes',
-            2 => 'Hot-water laundering or specialty cleaning',
-          ),
-        ),
-      ),
-      12 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Sewer backup in the basement: the most common Acworth call',
       ),
       13 => 
       array (
-        'kind' => 'para',
-        'text' => 'Basements are the lowest drain point in the house, so a sewer backup in the basement in Acworth usually shows up at the floor drain, the basement toilet or the shower first. In finished basements that means carpet, drywall and built-ins all come into contact with sewage at once. Because these spaces are also humid, quick drying after disinfection is key to keeping mold from following. See flooded basement cleanup in Acworth',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'flooded basement cleanup in Acworth',
-            'href' => '/flooded-basement-cleanup-acworth-ga',
-            'pos' => 392,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
-        ),
+        'kind' => 'h2',
+        'text' => 'How does sewage cleanup in Acworth work?',
       ),
       14 => 
       array (
-        'kind' => 'h2',
-        'text' => 'What causes sewage backups in Acworth homes?',
-      ),
-      15 => 
-      array (
-        'kind' => 'defs',
+        'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'label' => 'Grease',
-            'text' => 'cooking grease poured down drains hardens in pipes. Grease is one of the most common causes of sewer overflows Cobb County crews clear, including on Acworth streets.',
+            'text' => 'Arrive suited up: the crew shows up in protective gear and checks how far the sewage spread.',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'label' => 'Wipes and paper products',
-            'text' => '"flushable" wipes don\'t break down like toilet paper.',
+            'text' => 'Contain: the area is sealed off so contamination doesn\'t move through the house.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'label' => 'Tree roots',
-            'text' => 'roots grow into cracks and joints in older sewer laterals.',
+            'text' => 'Remove the water: sewage and dirty water are pumped and extracted.',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'label' => 'Heavy rain',
-            'text' => 'stormwater getting into sewer lines can overload them.',
+            'text' => 'Tear out: carpet, pad, lower drywall and insulation that touched sewage are bagged and hauled away.',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'label' => 'Collapsed or sagging pipes',
-            'text' => 'older lines shift and crack over time.',
+            'text' => 'Disinfect: floors, framing, slab and hard surfaces are cleaned and treated.',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'label' => 'Main line blockage',
-            'text' => 'a problem in the county main can push sewage back into homes.',
+            'text' => 'Scrub the air: HEPA air scrubbers run during and after the tear-out.',
             'links' => 
             array (
             ),
           ),
+          6 => 
+          array (
+            'text' => 'Dry: dehumidifiers and air movers run, with moisture readings each day.',
+            'links' => 
+            array (
+            ),
+          ),
+          7 => 
+          array (
+            'text' => 'Deodorize and rebuild: leftover odor is treated, then drywall and flooring go back in.',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      15 => 
+      array (
+        'kind' => 'para',
+        'text' => 'The space is ready when it is disinfected and dry, not only when it looks clean.',
+        'links' => 
+        array (
         ),
       ),
       16 => 
       array (
         'kind' => 'h2',
-        'text' => 'Toilet overflow cleanup in Acworth',
+        'text' => 'What has to be thrown out after a sewage backup?',
       ),
       17 => 
       array (
-        'kind' => 'para',
-        'text' => 'Not every sewage problem is a full backup. Toilet overflow cleanup in Acworth is one of the most common calls, especially from upstairs bathrooms where water travels through the floor into the ceiling below. Even a single overflow counts as contaminated water once it leaves the bowl, so the flooring, subfloor and ceiling below need to be checked, cleaned and dried, not just mopped. See ceiling water damage repair in Acworth',
-        'links' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
           0 => 
           array (
-            'anchor' => 'ceiling water damage repair in',
-            'href' => '/ceiling-water-damage-repair-acworth-ga',
-            'pos' => 389,
-            'status' => 'kept',
-            'truncated' => true,
+            'text' => 'Carpet and pad: thrown out, since they can\'t be fully disinfected',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Drywall that soaked up sewage: cut out above the wet line',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Insulation: thrown out',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Upholstered furniture and mattresses: thrown out',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Wood framing: cleaned, disinfected and dried in place',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
+            'text' => 'Concrete, tile and stone: cleaned and disinfected',
+            'links' => 
+            array (
+            ),
+          ),
+          6 => 
+          array (
+            'text' => 'Hard plastic and metal items: usually cleaned and kept',
+            'links' => 
+            array (
+            ),
+          ),
+          7 => 
+          array (
+            'text' => 'Clothes and fabrics: sometimes saved with hot-water washing or specialty cleaning',
+            'links' => 
+            array (
+            ),
           ),
         ),
       ),
       18 => 
       array (
         'kind' => 'h2',
-        'text' => 'Septic backup in 30102 and the Cherokee County side',
+        'text' => 'Why does sewage come up in the basement first?',
       ),
       19 => 
       array (
         'kind' => 'para',
-        'text' => 'Some homes in Acworth\'s 30102 ZIP code, especially in unincorporated Cherokee County and older lake-area properties, use septic systems instead of county sewer. A septic backup usually happens when the tank is full, the drain field is saturated after heavy rain or a line between the house and tank is blocked. The cleanup inside the home is the same Category 3 process. The tank and drain field are handled by a septic service.',
+        'text' => 'The basement floor drain, toilet or shower is the lowest opening in the house, so a backup shows up there first. In a finished basement that puts carpet, drywall and built-ins in contact with sewage all at once, and the damp air down there makes fast drying important after disinfection. See flooded basement cleanup in Acworth.',
         'links' => 
         array (
+          0 => 
+          array (
+            'anchor' => 'flooded basement cleanup in Acworth',
+            'href' => '/flooded-basement-cleanup-acworth-ga',
+            'pos' => 292,
+          ),
         ),
       ),
       20 => 
       array (
-        'kind' => 'para',
-        'text' => 'Signs of a septic backup:',
-        'links' => 
-        array (
-        ),
+        'kind' => 'h2',
+        'text' => 'What causes sewer backups in Acworth homes?',
       ),
       21 => 
       array (
@@ -3572,7 +3538,96 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'text' => 'Slow drains throughout the house',
+            'text' => 'Grease poured down the sink, which hardens inside the pipe',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Wipes and paper towels, including "flushable" wipes',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Tree roots growing into joints of older sewer lines',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Heavy rain getting into sewer lines and overloading them',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Old pipes that sag, crack or collapse',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
+            'text' => 'A blockage in the county main pushing sewage back toward homes',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      22 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Is a toilet overflow a sewage cleanup?',
+      ),
+      23 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Once the water leaves the bowl it counts as contaminated, even if it looks clean. Overflows from upstairs bathrooms are the most common call, because the water runs through the subfloor into the ceiling below. The floor, subfloor and ceiling need to be checked, cleaned and dried, not just mopped. See ceiling water damage repair in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'ceiling water damage repair in Acworth',
+            'href' => '/ceiling-water-damage-repair-acworth-ga',
+            'pos' => 302,
+          ),
+        ),
+      ),
+      24 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'What about septic backups in 30102?',
+      ),
+      25 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Some homes in the 30102 ZIP code, mostly on the Cherokee County side and around older lake properties, use septic tanks instead of county sewer. A septic backup usually means the tank is full, the drain field is soaked after heavy rain, or the line to the tank is blocked. The cleanup inside is the same Category 3 process. The tank and drain field are handled by a septic company.',
+        'links' => 
+        array (
+        ),
+      ),
+      26 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Signs to watch for:',
+        'links' => 
+        array (
+        ),
+      ),
+      27 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Slow drains all over the house',
             'links' => 
             array (
             ),
@@ -3586,55 +3641,87 @@ $FULL_PAGES = array (
           ),
           2 => 
           array (
-            'text' => 'Sewage odor indoors or near the drain field',
+            'text' => 'Sewage smell inside or near the drain field',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Water backing up in the lowest drain or tub',
+            'text' => 'Water coming back up in the lowest tub or drain',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      22 => 
+      28 => 
       array (
         'kind' => 'h2',
-        'text' => 'Does insurance cover sewage backup cleanup in Acworth?',
+        'text' => 'Does insurance cover sewage backup in Georgia?',
       ),
-      23 => 
+      29 => 
       array (
         'kind' => 'para',
-        'text' => 'Many standard homeowners policies exclude sewer and drain backup unless you\'ve added a water backup endorsement. Check your policy for that coverage. If the backup came from a county main, Cobb County typically asks homeowners to file with their own insurance first. Keep photos, a list of removed items and the cleanup documentation for any claim. See Cobb County sewage backup guide',
+        'text' => 'Many standard homeowners policies leave out sewer and drain backup unless a water backup endorsement was added, so check your policy for that line. Keep photos, a list of everything removed and the cleanup records for the claim. See water damage insurance claim help in Acworth.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'Cobb County sewage backup guide',
-            'href' => '/resources/cobb-county-sewage-backup-who-pays',
-            'pos' => 353,
-            'status' => 'kept',
-            'truncated' => false,
+            'anchor' => 'water damage insurance claim help in Acworth',
+            'href' => '/water-damage-insurance-claim-acworth-ga',
+            'pos' => 233,
           ),
         ),
       ),
-      24 => 
+      30 => 
       array (
         'kind' => 'h2',
-        'text' => 'How much does sewage cleanup cost in Acworth?',
+        'text' => 'What makes a sewage cleanup bigger or smaller?',
       ),
-      25 => 
+      31 => 
       array (
-        'kind' => 'para',
-        'text' => 'Sewage jobs cost more than clean-water leaks because more materials are removed and every surface is disinfected. A small toilet overflow caught fast stays near the lower end, while a finished basement with sewage across carpet and drywall often runs from several thousand dollars up to $10,000 or more with rebuilding.',
-        'links' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
+          0 => 
+          array (
+            'text' => 'How far the sewage spread and how many rooms it reached',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Finished or unfinished space',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'How much carpet, drywall and insulation must be removed',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'How long it sat before cleanup started',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Days of drying after disinfection',
+            'links' => 
+            array (
+            ),
+          ),
         ),
       ),
-      26 => 
+      32 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Sewage Backup Cleanup FAQs',
@@ -3643,7 +3730,7 @@ $FULL_PAGES = array (
           0 => 
           array (
             'q' => 'Is sewage backup dangerous?',
-            'a' => 'Yes. Sewage is Category 3 black water and can carry bacteria and viruses. Avoid contact and keep children and pets away.',
+            'a' => 'Yes. Sewage is Category 3 water and can carry bacteria and viruses. Keep skin contact to a minimum and keep children and pets away until it\'s cleaned up.',
             'links' => 
             array (
             ),
@@ -3651,7 +3738,7 @@ $FULL_PAGES = array (
           1 => 
           array (
             'q' => 'Can I clean up sewage myself?',
-            'a' => 'Very small toilet overflows on tile can be cleaned with protective gear and disinfectant. Anything that reached carpet, drywall or a basement should be handled professionally.',
+            'a' => 'A very small overflow on tile can be cleaned with gloves, boots and disinfectant. Anything that reached carpet, drywall or a basement should be handled by a trained crew.',
             'links' => 
             array (
             ),
@@ -3659,38 +3746,46 @@ $FULL_PAGES = array (
           2 => 
           array (
             'q' => 'How long does sewage cleanup take?',
-            'a' => 'Removal and disinfection usually take a day or two, followed by about 3 to 5 days of drying before rebuilding.',
+            'a' => 'Removal and disinfection usually take a day or two. Drying takes about 3 to 5 more days before rebuilding starts.',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'q' => 'Will the smell go away?',
-            'a' => 'Yes, once contaminated materials are removed, surfaces are disinfected and the area is dried. Lingering odor is treated with air scrubbers and deodorization.',
+            'q' => 'Will the sewage smell go away?',
+            'a' => 'Yes, once contaminated materials are removed, surfaces are disinfected and the area is dry. Any leftover odor is treated with air scrubbers and deodorizing.',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
+            'q' => 'Do you unclog the sewer line?',
+            'a' => 'No. A plumber clears the drain or sewer line. Our crew cleans up the sewage inside the home, removes ruined materials, disinfects and dries.',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
             'q' => 'Who do I call if sewage is coming from the street?',
-            'a' => 'Call Cobb County Water System Emergency Dispatch at 770-419-6201 for the public main, and call for cleanup inside the home.',
+            'a' => 'Call Cobb County Water System Emergency Dispatch at 770-419-6201 for the public main, and call a cleanup crew for the damage inside your home.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      27 => 
+      33 => 
       array (
         'kind' => 'h2',
-        'text' => 'Sewage in your Acworth home right now?',
+        'text' => 'Sewage inside your Acworth home?',
       ),
-      28 => 
+      34 => 
       array (
         'kind' => 'para',
-        'text' => 'Stop using water and keep everyone out. Our sewage backup cleanup crew in Acworth, GA is ready 24/7 for sewer backups, toilet overflows and septic problems across 30101 and 30102. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'Every flush and shower makes it worse, so stop running water first. Our crew handles sewer backups, toilet overflows and septic backups across Acworth 30101 and 30102, day and night. Stop running water and call (470) 672-2095.',
         'links' => 
         array (
         ),
@@ -3701,7 +3796,7 @@ $FULL_PAGES = array (
       0 => 
       array (
         'q' => 'Is sewage backup dangerous?',
-        'a' => 'Yes. Sewage is Category 3 black water and can carry bacteria and viruses. Avoid contact and keep children and pets away.',
+        'a' => 'Yes. Sewage is Category 3 water and can carry bacteria and viruses. Keep skin contact to a minimum and keep children and pets away until it\'s cleaned up.',
         'links' => 
         array (
         ),
@@ -3709,7 +3804,7 @@ $FULL_PAGES = array (
       1 => 
       array (
         'q' => 'Can I clean up sewage myself?',
-        'a' => 'Very small toilet overflows on tile can be cleaned with protective gear and disinfectant. Anything that reached carpet, drywall or a basement should be handled professionally.',
+        'a' => 'A very small overflow on tile can be cleaned with gloves, boots and disinfectant. Anything that reached carpet, drywall or a basement should be handled by a trained crew.',
         'links' => 
         array (
         ),
@@ -3717,27 +3812,42 @@ $FULL_PAGES = array (
       2 => 
       array (
         'q' => 'How long does sewage cleanup take?',
-        'a' => 'Removal and disinfection usually take a day or two, followed by about 3 to 5 days of drying before rebuilding.',
+        'a' => 'Removal and disinfection usually take a day or two. Drying takes about 3 to 5 more days before rebuilding starts.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'q' => 'Will the smell go away?',
-        'a' => 'Yes, once contaminated materials are removed, surfaces are disinfected and the area is dried. Lingering odor is treated with air scrubbers and deodorization.',
+        'q' => 'Will the sewage smell go away?',
+        'a' => 'Yes, once contaminated materials are removed, surfaces are disinfected and the area is dry. Any leftover odor is treated with air scrubbers and deodorizing.',
         'links' => 
         array (
         ),
       ),
       4 => 
       array (
-        'q' => 'Who do I call if sewage is coming from the street?',
-        'a' => 'Call Cobb County Water System Emergency Dispatch at 770-419-6201 for the public main, and call for cleanup inside the home.',
+        'q' => 'Do you unclog the sewer line?',
+        'a' => 'No. A plumber clears the drain or sewer line. Our crew cleans up the sewage inside the home, removes ruined materials, disinfects and dries.',
         'links' => 
         array (
         ),
       ),
+      5 => 
+      array (
+        'q' => 'Who do I call if sewage is coming from the street?',
+        'a' => 'Call Cobb County Water System Emergency Dispatch at 770-419-6201 for the public main, and call a cleanup crew for the damage inside your home.',
+        'links' => 
+        array (
+        ),
+      ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Category 3 trained crew',
+      1 => 'Protective gear and containment',
+      2 => 'Disinfected before drying',
+      3 => 'Removal list for your insurer',
     ),
   ),
   '/mold-remediation-acworth-ga' => 
