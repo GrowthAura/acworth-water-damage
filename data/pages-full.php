@@ -15653,13 +15653,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'area',
     'tab' => 30,
-    'meta_title' => 'Local Water Damage Restoration Dallas GA | Emergency 24/7',
-    'meta_description' => 'Water damage in Dallas, GA 30132 or 30157, Paulding County? Crew dispatched 24/7. Call (470) 672-2095 now.',
+    'meta_title' => 'Water Damage Restoration Dallas GA | 24/7 Water Extraction',
+    'meta_description' => 'Water damage in Dallas, GA 30132 or 30157? Water extraction, crawl space drying and septic backup cleanup across Paulding County, 24/7. Call (470) 672-2095.',
     'eyebrow' => 'LOCAL WATER DAMAGE RESTORATION • DALLAS, GEORGIA',
     'h1' => 'Local Water Damage Restoration in Dallas, GA 30132',
     'intro' => 
     array (
-      'text' => 'Water under the house, a burst pipe or a basement that floods every time it storms? Our crew handles extraction, crawl space drying, sewage and septic cleanup, mold prevention and repairs for homes and businesses across Dallas, Georgia ZIP codes 30132 and 30157 in Paulding County. Call now and a crew is dispatched immediately, day or night, to stop the water and start drying.',
+      'text' => 'Water under the house, a burst pipe or a basement that floods every time it storms? Our crew handles extraction, crawl space drying, sewage and septic cleanup, mold prevention and repairs for homes and businesses across Dallas, Georgia ZIP codes 30132 and 30157 in Paulding County. If the water is under the house, keep out of the crawl space and call (470) 672-2095.',
       'links' => 
       array (
       ),
@@ -15694,10 +15694,30 @@ $FULL_PAGES = array (
       ),
       3 => 
       array (
+        'kind' => 'para',
+        'text' => 'Need the water out first? See emergency water extraction or crawl space water removal.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'emergency water extraction',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 30,
+          ),
+          1 => 
+          array (
+            'anchor' => 'crawl space water removal',
+            'href' => '/crawl-space-water-removal-acworth-ga',
+            'pos' => 60,
+          ),
+        ),
+      ),
+      4 => 
+      array (
         'kind' => 'h3',
         'text' => 'Dallas, GA Water Damage Quick Answers',
       ),
-      4 => 
+      5 => 
       array (
         'kind' => 'defs',
         'items' => 
@@ -15736,8 +15756,8 @@ $FULL_PAGES = array (
           ),
           4 => 
           array (
-            'label' => 'Response',
-            'text' => 'crew dispatched immediately, 24/7',
+            'label' => 'Hours',
+            'text' => 'open 24/7, holidays included',
             'links' => 
             array (
             ),
@@ -15752,12 +15772,12 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      5 => 
+      6 => 
       array (
         'kind' => 'h2',
         'text' => 'Water damage restoration services in Dallas, GA',
       ),
-      6 => 
+      7 => 
       array (
         'kind' => 'para',
         'text' => 'Every service is available 24/7 in Dallas 30132 and 30157:',
@@ -15765,7 +15785,7 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      7 => 
+      8 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -15780,8 +15800,6 @@ $FULL_PAGES = array (
                 'anchor' => 'emergency water extraction',
                 'href' => '/emergency-water-extraction-acworth-ga',
                 'pos' => 64,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
@@ -15795,8 +15813,6 @@ $FULL_PAGES = array (
                 'anchor' => 'crawl space water removal',
                 'href' => '/crawl-space-water-removal-acworth-ga',
                 'pos' => 57,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
@@ -15810,8 +15826,6 @@ $FULL_PAGES = array (
                 'anchor' => 'burst pipe water damage',
                 'href' => '/burst-pipe-water-damage-acworth-ga',
                 'pos' => 51,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
@@ -15825,8 +15839,6 @@ $FULL_PAGES = array (
                 'anchor' => 'flooded basement cleanup',
                 'href' => '/flooded-basement-cleanup-acworth-ga',
                 'pos' => 60,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
@@ -15840,8 +15852,6 @@ $FULL_PAGES = array (
                 'anchor' => 'sewage backup cleanup',
                 'href' => '/sewage-backup-cleanup-acworth-ga',
                 'pos' => 61,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
@@ -15855,8 +15865,6 @@ $FULL_PAGES = array (
                 'anchor' => 'flood damage restoration',
                 'href' => '/flood-damage-restoration-acworth-ga',
                 'pos' => 60,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
@@ -15870,8 +15878,6 @@ $FULL_PAGES = array (
                 'anchor' => 'mold remediation',
                 'href' => '/mold-remediation-acworth-ga',
                 'pos' => 55,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
@@ -15885,8 +15891,6 @@ $FULL_PAGES = array (
                 'anchor' => 'ceiling water damage repair',
                 'href' => '/ceiling-water-damage-repair-acworth-ga',
                 'pos' => 44,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
@@ -15900,8 +15904,6 @@ $FULL_PAGES = array (
                 'anchor' => 'mobile home water damage',
                 'href' => '/mobile-home-water-damage-acworth-ga',
                 'pos' => 61,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
@@ -15913,69 +15915,66 @@ $FULL_PAGES = array (
               0 => 
               array (
                 'anchor' => 'water damage repair',
-                'href' => '/water-damage-repair-acworth-ga',
+                'href' => '/',
                 'pos' => 58,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
         ),
       ),
-      8 => 
+      9 => 
       array (
         'kind' => 'h2',
         'text' => 'Water damage by home type in Dallas, GA',
       ),
-      9 => 
+      10 => 
       array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Home type',
-          1 => 'Common in Dallas',
-          2 => 'What usually goes wrong',
-        ),
-        'rows' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
           0 => 
           array (
-            0 => 'Crawl space homes',
-            1 => 'Older homes and many rural properties',
-            2 => 'Standing water under the house, wet insulation, frozen pipes',
+            'text' => 'Crawl space homes (older homes and many rural lots): standing water under the house, wet insulation, frozen pipes',
+            'links' => 
+            array (
+            ),
           ),
           1 => 
           array (
-            0 => 'Basement homes on slopes',
-            1 => 'Subdivisions on hilly lots',
-            2 => 'Seepage through block walls, sump pump failures',
+            'text' => 'Basement homes on slopes (hilly subdivisions): seepage through block walls, sump pump failures',
+            'links' => 
+            array (
+            ),
           ),
           2 => 
           array (
-            0 => 'Newer slab homes',
-            1 => 'Newer subdivisions in 30132 and 30157',
-            2 => 'Slab leaks, upstairs laundry leaks, AC overflows',
+            'text' => 'Newer slab homes (newer subdivisions in 30132 and 30157): slab leaks, upstairs laundry leaks, AC drain overflows',
+            'links' => 
+            array (
+            ),
           ),
           3 => 
           array (
-            0 => 'Homes on septic',
-            1 => 'Properties outside sewer service areas',
-            2 => 'Septic backups after heavy rain',
+            'text' => 'Homes on septic (outside sewer areas): backups after heavy rain',
+            'links' => 
+            array (
+            ),
           ),
           4 => 
           array (
-            0 => 'Manufactured homes',
-            1 => 'Rural and community lots',
-            2 => 'Belly leaks, soft particleboard floors',
+            'text' => 'Manufactured homes: leaks in the belly, soft particleboard floors',
+            'links' => 
+            array (
+            ),
           ),
         ),
       ),
-      10 => 
+      11 => 
       array (
         'kind' => 'h2',
         'text' => 'Crawl space water in Dallas, GA: what we do',
       ),
-      11 => 
+      12 => 
       array (
         'kind' => 'para',
         'text' => 'Crawl space water in Dallas, GA homes gets handled in four steps. First, standing water is pumped out. Second, soaked insulation and torn or muddy vapor barrier are removed. Third, the crawl space is dried with commercial dehumidifiers and air movers while wood moisture is tracked. Fourth, insulation and vapor barrier are replaced once the joists and subfloor are dry. Long-term fixes like drainage, sump pumps or encapsulation are handled by crawl space contractors afterward.',
@@ -15983,12 +15982,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      12 => 
+      13 => 
       array (
         'kind' => 'h2',
         'text' => 'Sewer or septic? Know your system',
       ),
-      13 => 
+      14 => 
       array (
         'kind' => 'para',
         'text' => 'In Paulding County, some homes are connected to public sewer and others use private septic systems. It matters when something backs up:',
@@ -15996,49 +15995,32 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      14 => 
+      15 => 
       array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => '',
-          1 => 'Public sewer',
-          2 => 'Septic system',
-        ),
-        'rows' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
           0 => 
           array (
-            0 => 'Who maintains the main or tank',
-            1 => 'Utility maintains the public main',
-            2 => 'Homeowner owns the whole system',
+            'text' => 'Public sewer: the utility maintains the main; the homeowner owns the line from the house. Backups usually come from grease, wipes, roots or a blocked main.',
+            'links' => 
+            array (
+            ),
           ),
           1 => 
           array (
-            0 => 'Who owns the line from the house',
-            1 => 'Homeowner',
-            2 => 'Homeowner',
+            'text' => 'Septic: the homeowner owns the whole system, tank and drain field included. Backups usually come from a full tank or a drain field soaked by rain.',
+            'links' => 
+            array (
+            ),
           ),
           2 => 
           array (
-            0 => 'Common backup causes',
-            1 => 'Grease, wipes, roots, main blockage',
-            2 => 'Full tank, saturated drain field after rain',
+            'text' => 'Either way: sewage inside the home is Category 3 and needs containment, removal of porous materials and disinfection before drying.',
+            'links' => 
+            array (
+            ),
           ),
-          3 => 
-          array (
-            0 => 'Cleanup inside the home',
-            1 => 'Category 3 cleanup and disinfection',
-            2 => 'Category 3 cleanup and disinfection',
-          ),
-        ),
-      ),
-      15 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Either way, sewage inside the home needs containment, removal of porous materials and disinfection before drying.',
-        'links' => 
-        array (
         ),
       ),
       16 => 
@@ -16060,7 +16042,7 @@ $FULL_PAGES = array (
           ),
           1 => 
           array (
-            'text' => 'Minutes 5 to 10: photograph every wet area and call. A crew is dispatched immediately.',
+            'text' => 'Minutes 5 to 10: photograph every wet area, then call so extraction can be scheduled.',
             'links' => 
             array (
             ),
@@ -16086,21 +16068,22 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          5 => 
-          array (
-            'text' => 'Starting this fast keeps water removal in Dallas, GA homes from turning into a mold problem.',
-            'links' => 
-            array (
-            ),
-          ),
         ),
       ),
       18 => 
       array (
+        'kind' => 'para',
+        'text' => 'Starting this fast keeps water removal in Dallas, GA homes from turning into a mold problem.',
+        'links' => 
+        array (
+        ),
+      ),
+      19 => 
+      array (
         'kind' => 'h2',
         'text' => 'Flooded basement in Dallas, GA',
       ),
-      19 => 
+      20 => 
       array (
         'kind' => 'para',
         'text' => 'A flooded basement in Dallas, GA is usually a hillside problem. The uphill walls hold back clay soil that stays saturated after rain, and water pushes through block walls or the wall-floor joint. Sump pump failures during storms make it worse, especially when the power goes out. Finished basements need fast extraction, pad removal and commercial dehumidification to save the framing and most of the drywall.',
@@ -16108,12 +16091,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      20 => 
+      21 => 
       array (
         'kind' => 'h2',
         'text' => 'Freezing nights and burst pipes in Paulding County',
       ),
-      21 => 
+      22 => 
       array (
         'kind' => 'para',
         'text' => 'Rural and wooded properties in Paulding County can see colder overnight temperatures than more developed areas. Pipes in crawl spaces, unheated garages and exterior walls are the most exposed. Insulating crawl space pipes, sealing foundation vents during hard freezes, dripping faucets on the coldest nights and keeping heat on in vacant homes all help prevent a burst pipe.',
@@ -16121,28 +16104,55 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      22 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How much does water damage restoration cost in Dallas, GA?',
-      ),
       23 => 
       array (
-        'kind' => 'para',
-        'text' => 'Most jobs in the area fall in a typical range of about $1,400 to $3,800 for extraction and drying. Crawl space work with insulation removal, septic backups and larger losses with rebuilding cost more. Small leaks caught fast cost less.',
-        'links' => 
-        array (
-        ),
+        'kind' => 'h2',
+        'text' => 'What makes a Dallas water job bigger or smaller?',
       ),
       24 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Pipe water, storm water or a sewer or septic backup',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'How much of the house or crawl space got wet',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Insulation, vapor barrier, pad or drywall that has to come out',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'How long the water sat before it was found',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      25 => 
       array (
         'kind' => 'h2',
         'text' => 'Insurance and water damage in Dallas, GA',
       ),
-      25 => 
+      26 => 
       array (
         'kind' => 'para',
-        'text' => 'Sudden leaks like burst pipes and appliance failures are usually covered. Outside flooding usually needs flood coverage, and sewer or septic backups often need a water backup endorsement. Photos and drying logs help any claim. See water damage insurance claim help',
+        'text' => 'Sudden leaks like burst pipes and appliance failures are usually covered. Outside flooding usually needs flood coverage, and sewer or septic backups often need a water backup endorsement. Photos and drying logs help any claim. See water damage insurance claim help.',
         'links' => 
         array (
           0 => 
@@ -16150,20 +16160,18 @@ $FULL_PAGES = array (
             'anchor' => 'water damage insurance claim help',
             'href' => '/water-damage-insurance-claim-acworth-ga',
             'pos' => 231,
-            'status' => 'kept',
-            'truncated' => false,
           ),
         ),
       ),
-      26 => 
+      27 => 
       array (
         'kind' => 'h2',
         'text' => 'Nearby areas',
       ),
-      27 => 
+      28 => 
       array (
         'kind' => 'para',
-        'text' => 'The same crew covers Hiram, Acworth and Cartersville. See all service areas',
+        'text' => 'The same crew covers Hiram, Acworth and Cartersville. See all service areas.',
         'links' => 
         array (
           0 => 
@@ -16171,36 +16179,28 @@ $FULL_PAGES = array (
             'anchor' => 'Hiram',
             'href' => '/locations/hiram-ga',
             'pos' => 21,
-            'status' => 'kept',
-            'truncated' => false,
           ),
           1 => 
           array (
             'anchor' => 'Acworth',
             'href' => '/',
             'pos' => 28,
-            'status' => 'kept',
-            'truncated' => false,
           ),
           2 => 
           array (
             'anchor' => 'Cartersville',
             'href' => '/locations/cartersville-ga',
             'pos' => 40,
-            'status' => 'kept',
-            'truncated' => false,
           ),
           3 => 
           array (
             'anchor' => 'all service areas',
             'href' => '/locations',
             'pos' => 58,
-            'status' => 'kept',
-            'truncated' => false,
           ),
         ),
       ),
-      28 => 
+      29 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Dallas, GA Water Damage FAQs',
@@ -16208,8 +16208,8 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'q' => 'How fast can a crew reach Dallas from Acworth?',
-            'a' => 'A crew is dispatched immediately after your call. Dallas is reached directly via Dallas Acworth Highway.',
+            'q' => 'How fast can you reach Dallas from Acworth?',
+            'a' => 'Dallas is a straight drive down Dallas Acworth Highway. Call and we\'ll give you an arrival time on the phone.',
             'links' => 
             array (
             ),
@@ -16256,15 +16256,15 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      29 => 
+      30 => 
       array (
         'kind' => 'h2',
         'text' => 'Water damage in Dallas, GA right now?',
       ),
-      30 => 
+      31 => 
       array (
         'kind' => 'para',
-        'text' => 'Don\'t wait for it to spread. Our local water damage restoration crew in Dallas, GA is ready 24/7 for crawl space water, burst pipes, septic backups and flooded basements across 30132 and 30157. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'Shut off the main, stay out of standing water and phone (470) 672-2095. We handle crawl space water, burst pipes, septic backups and flooded basements across Dallas 30132 and 30157.',
         'links' => 
         array (
         ),
@@ -16274,8 +16274,8 @@ $FULL_PAGES = array (
     array (
       0 => 
       array (
-        'q' => 'How fast can a crew reach Dallas from Acworth?',
-        'a' => 'A crew is dispatched immediately after your call. Dallas is reached directly via Dallas Acworth Highway.',
+        'q' => 'How fast can you reach Dallas from Acworth?',
+        'a' => 'Dallas is a straight drive down Dallas Acworth Highway. Call and we\'ll give you an arrival time on the phone.',
         'links' => 
         array (
         ),
@@ -16320,6 +16320,13 @@ $FULL_PAGES = array (
         array (
         ),
       ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Water extraction on the first visit',
+      1 => 'Crawl space pump-out and drying',
+      2 => 'Sewer and septic backup cleanup',
+      3 => 'Open every hour of every day',
     ),
   ),
   '/locations/hiram-ga' => 
