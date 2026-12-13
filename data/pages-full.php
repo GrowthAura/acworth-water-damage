@@ -6411,13 +6411,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'service',
     'tab' => 14,
-    'meta_title' => 'Water Heater Leak Cleanup Acworth GA | 24/7 Water Removal',
-    'meta_description' => 'Leaking or burst water heater in Acworth, GA 30101 & 30102? 24/7 water removal & drying. Call (470) 672-2095 now.',
+    'meta_title' => 'Water Heater & Appliance Leak Cleanup Acworth GA | 24/7',
+    'meta_description' => 'Water heater burst or washer hose split in Acworth, GA? Water removal, drying and repairs after tank, washer, dishwasher and fridge leaks. Call (470) 672-2095.',
     'eyebrow' => 'WATER HEATER LEAK CLEANUP • ACWORTH, GEORGIA',
-    'h1' => '24/7 Water Heater Leak Cleanup in Acworth, GA',
+    'h1' => 'Water Heater and Appliance Leak Cleanup in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'A failed water heater can dump its full tank onto the floor and keep going as fresh water refills it. Our crew removes the water, dries finished basements, garages, closets and attics, and repairs what got soaked for homes across Acworth 30101 and 30102. Many tanks in older Acworth homes are past their expected lifespan, so these calls come any time of year. Call now and a crew is dispatched immediately.',
+      'text' => 'A water heater that splits can empty its whole tank onto the floor, and the supply line keeps refilling it. A burst washer hose upstairs can soak the ceiling below in minutes. Our crew removes the water, dries basements, garages, laundry rooms, kitchens and the ceilings under them, and repairs what got soaked for homes across Acworth 30101 and 30102. Close the supply valve, then call (470) 672-2095 so we can start drying.',
       'links' => 
       array (
       ),
@@ -6437,7 +6437,7 @@ $FULL_PAGES = array (
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'A failed tank releases its full volume plus incoming supply water until shut off, soaking basement floors, walls and stored belongings.',
+        'text' => 'The tank empties, often 40 to 80 gallons, and the cold supply keeps feeding water until someone closes the valve.',
         'links' => 
         array (
         ),
@@ -6445,143 +6445,151 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'A typical home water heater holds 40 to 80 gallons. When the tank itself splits, that water comes out at once, and the cold water supply keeps feeding it until someone closes the valve. In a finished basement, that means carpet, drywall and anything stored on the floor. In a garage, water spreads under the door into the house. In an upstairs closet or attic, it comes through the ceiling. A water heater leak in Acworth needs both a fast shut-off and a fast cleanup.',
+        'text' => 'In a finished basement that means carpet, drywall and anything stored on the floor. In a garage, water slides under the door into the house. In an upstairs closet or attic, it comes through the ceiling. A water heater leak needs a fast shut-off and a fast cleanup, in that order.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'kind' => 'h2',
-        'text' => 'How to shut off a leaking water heater',
+        'kind' => 'para',
+        'text' => 'Water spread across the floor? See emergency water extraction in Acworth. Damage to walls and floors after it dries? See water damage repair in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 35,
+          ),
+          1 => 
+          array (
+            'anchor' => 'water damage repair in Acworth',
+            'href' => '/',
+            'pos' => 121,
+          ),
+        ),
       ),
       4 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'How do you shut off a leaking water heater?',
+      ),
+      5 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Turn off the power or gas: flip the breaker for an electric heater or turn the gas valve to "off" or "pilot."',
+            'text' => 'Turn off the power or gas: flip the breaker for an electric unit, or set the gas valve to "off" or "pilot"',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Close the cold water supply valve on the pipe going into the top of the tank.',
+            'text' => 'Close the cold water valve on the pipe going into the top of the tank',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'If that valve won\'t turn, shut off the main water to the house.',
+            'text' => 'If that valve won\'t turn, shut off the main water to the house',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Keep away from hot water, which can scald.',
+            'text' => 'Stay away from hot water, which can scald',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Move belongings out of the water\'s path.',
+            'text' => 'Move belongings out of the water\'s path',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Call for water removal so drying starts quickly.',
-            'links' => 
-            array (
-            ),
-          ),
-          6 => 
-          array (
-            'text' => 'Only a plumber should drain, repair or replace the tank.',
+            'text' => 'Call so the water can come out and drying can start',
             'links' => 
             array (
             ),
           ),
         ),
-      ),
-      5 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Tank failure vs. small leaks',
       ),
       6 => 
       array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Type of leak',
-          1 => 'What you\'ll see',
-          2 => 'How urgent',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Tank failure (rusted or split tank)',
-            1 => 'Water pouring from the bottom of the tank',
-            2 => 'Emergency',
-          ),
-          1 => 
-          array (
-            0 => 'Drain pan overflow',
-            1 => 'Pan full and spilling onto the floor',
-            2 => 'Urgent',
-          ),
-          2 => 
-          array (
-            0 => 'Leaking drain valve',
-            1 => 'Drips from the valve near the bottom',
-            2 => 'Soon',
-          ),
-          3 => 
-          array (
-            0 => 'Supply line or fitting leak',
-            1 => 'Water at the top connections',
-            2 => 'Soon',
-          ),
-          4 => 
-          array (
-            0 => 'Temperature and pressure (T&P) valve discharge',
-            1 => 'Water from the relief pipe',
-            2 => 'Call a plumber',
-          ),
-          5 => 
-          array (
-            0 => 'Condensation',
-            1 => 'Light moisture, usually on gas units',
-            2 => 'Monitor',
-          ),
-        ),
-      ),
-      7 => 
-      array (
         'kind' => 'para',
-        'text' => 'Tank failure is the one that floods a room. Rust inside the tank eats through the steel over years, and once it gives out, it doesn\'t stop on its own.',
+        'text' => 'Draining, repairing or replacing the tank is a plumber\'s job.',
         'links' => 
         array (
         ),
       ),
-      8 => 
+      7 => 
       array (
         'kind' => 'h2',
-        'text' => 'Drain pan overflow and slow leaks',
+        'text' => 'Is it a tank failure or a small leak?',
+      ),
+      8 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Rusted or split tank: water pouring from the bottom, an emergency',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Drain pan overflow: the pan is full and spilling, urgent',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Leaking drain valve: drips near the bottom, fix soon',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Supply line or fitting: water at the top connections, fix soon',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Relief valve (T&P) discharge: water from the relief pipe, call a plumber',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
+            'text' => 'Condensation: light moisture, often on gas units, keep an eye on it',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
       ),
       9 => 
       array (
         'kind' => 'para',
-        'text' => 'Many water heaters sit in a drain pan meant to catch small leaks and carry water to a drain. Drain pan overflow happens when the pan has no drain line, the line is clogged or the leak is bigger than the pan can handle. Slow leaks are sneaky: water seeps under flooring and into the bottom of walls for weeks before anyone notices. Signs include rust at the base of the tank, damp flooring nearby, swollen baseboards and a musty smell in the utility area.',
+        'text' => 'A tank failure is the one that floods a room. Rust eats through the steel over years, and once it gives way, it doesn\'t stop by itself.',
         'links' => 
         array (
         ),
@@ -6589,12 +6597,12 @@ $FULL_PAGES = array (
       10 => 
       array (
         'kind' => 'h2',
-        'text' => 'Water heater flooded basement in Acworth',
+        'text' => 'How does a washing machine leak flood a two-story home?',
       ),
       11 => 
       array (
         'kind' => 'para',
-        'text' => 'A water heater flooded basement in Acworth is one of the most common calls, because many homes in neighborhoods like Brookstone and Cedarcrest keep the tank in a finished or partial basement. The cleanup covers:',
+        'text' => 'A washer supply hose is under pressure all the time, and a burst hose can put out several gallons a minute. In homes with the laundry room upstairs, that water runs through the subfloor into the kitchen or living room ceiling below.',
         'links' => 
         array (
         ),
@@ -6606,104 +6614,221 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'text' => 'Extracting water from carpet, pad and hard floors',
+            'text' => 'Turn off the valves behind the washer, or the main if you can\'t reach them',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Removing wet carpet pad and lower drywall if needed',
+            'text' => 'Unplug the washer only if you can do it from a dry spot',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Drying the slab, framing and bottom of walls',
+            'text' => 'Check the ceiling under the laundry room',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Checking cabinets, storage and built-ins',
+            'text' => 'Move things off the floor nearby',
             'links' => 
             array (
-            ),
-          ),
-          4 => 
-          array (
-            'text' => 'Antimicrobial treatment to help prevent mold',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'text' => 'See flooded basement cleanup in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'flooded basement cleanup in Acworth',
-                'href' => '/flooded-basement-cleanup-acworth-ga',
-                'pos' => 4,
-                'status' => 'kept',
-                'truncated' => false,
-              ),
             ),
           ),
         ),
       ),
       13 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Garage water heater leaks',
-      ),
-      14 => 
-      array (
         'kind' => 'para',
-        'text' => 'A garage water heater leak looks less serious because the floor is concrete, but water often runs under the door into the house, soaking the bottom of the wall shared with the living space, the laundry room or a hallway. Stored boxes, tools and drywall on the garage walls soak up water too. Garage water heater cleanup includes checking the shared wall and any rooms on the other side.',
-        'links' => 
-        array (
-        ),
-      ),
-      15 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Water heaters in closets and attics',
-      ),
-      16 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Some Acworth homes have water heaters in hall closets or attics. These leaks are the most damaging because water travels through the floor into ceilings and walls below. Attic and upstairs closet units should always sit in a drain pan with a working drain line. See ceiling water damage repair in Acworth',
+        'text' => 'Water from the washer drain is gray water (Category 2), so floors and lower walls are cleaned before they\'re dried. See ceiling water damage repair in Acworth.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'ceiling water damage repair in',
+            'anchor' => 'ceiling water damage repair in Acworth',
             'href' => '/ceiling-water-damage-repair-acworth-ga',
-            'pos' => 266,
-            'status' => 'kept',
-            'truncated' => true,
+            'pos' => 120,
           ),
         ),
       ),
-      17 => 
+      14 => 
       array (
         'kind' => 'h2',
-        'text' => 'How long do water heaters last?',
+        'text' => 'What about dishwasher and refrigerator leaks?',
       ),
-      18 => 
+      15 => 
       array (
         'kind' => 'para',
-        'text' => 'Tank water heaters typically last about 8 to 12 years. Many Acworth homes built in the 1990s and early 2000s have tanks that are at or past that age. Signs a tank is near the end:',
+        'text' => 'These are usually slow and hidden. A dishwasher leaks under itself into the cabinets and subfloor. A fridge leaks from the ice maker line, a cracked filter housing or a blocked defrost drain, and the water soaks the floor in front of it for weeks.',
         'links' => 
         array (
         ),
       ),
+      16 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Signs to look for:',
+        'links' => 
+        array (
+        ),
+      ),
+      17 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Swollen or warped flooring next to the dishwasher or fridge',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Soft or peeling cabinet bottoms',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'A musty smell under the sink',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Boards in front of the fridge starting to cup',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'A stain on the ceiling under the kitchen',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      18 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Cleanup usually means pulling the appliance out, taking off the toe kicks and drying under the cabinets and floor. Wet hardwood has its own steps; see hardwood floor water damage in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'hardwood floor water damage in Acworth',
+            'href' => '/hardwood-floor-water-damage-acworth-ga',
+            'pos' => 151,
+          ),
+        ),
+      ),
       19 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'How does water heater and appliance leak cleanup work?',
+      ),
+      20 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'On the phone: we walk you through the shut-off, then head out.',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Map the water: meters and thermal imaging follow it under cabinets, floors and into ceilings below.',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Extract: water comes out of carpet, pad and hard floors.',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Open hidden spots: toe kicks come off, appliances are pulled out, the ceiling below is checked.',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Remove what can\'t dry: wet pad, swollen trim and drywall that wicked water high.',
+            'links' => 
+            array (
+            ),
+          ),
+          5 => 
+          array (
+            'text' => 'Dry: dehumidifiers, air movers and cabinet drying setups run with daily readings.',
+            'links' => 
+            array (
+            ),
+          ),
+          6 => 
+          array (
+            'text' => 'Repair: flooring, cabinets, drywall and ceilings are put back once everything reads dry.',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      21 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'What about garage, closet and attic water heaters?',
+      ),
+      22 => 
+      array (
+        'kind' => 'para',
+        'text' => 'A garage leak looks harmless on concrete, but water runs under the door into the house and soaks the shared wall, the laundry room or the hallway on the other side. Closet and attic units do the most damage, because water goes through the floor into ceilings and walls below. Any water heater above a living space should sit in a drain pan with a working drain line.',
+        'links' => 
+        array (
+        ),
+      ),
+      23 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'How long do water heaters and washer hoses last?',
+      ),
+      24 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Tank water heaters usually last about 8 to 12 years. Many Acworth homes built in the 1990s and early 2000s have tanks at or past that age. Rubber washer hoses are commonly replaced about every 5 years.',
+        'links' => 
+        array (
+        ),
+      ),
+      25 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Signs a tank is near the end:',
+        'links' => 
+        array (
+        ),
+      ),
+      26 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -6717,7 +6842,7 @@ $FULL_PAGES = array (
           ),
           1 => 
           array (
-            'text' => 'Rumbling or popping noises from sediment buildup',
+            'text' => 'Rumbling or popping from sediment',
             'links' => 
             array (
             ),
@@ -6738,111 +6863,191 @@ $FULL_PAGES = array (
           ),
           4 => 
           array (
-            'text' => 'Hot water running out faster than it used to',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'text' => 'The age is usually printed in the serial number on the tank label.',
+            'text' => 'Hot water running out sooner than it used to',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      20 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How much does leaking water heater cleanup cost in Acworth?',
-      ),
-      21 => 
+      27 => 
       array (
         'kind' => 'para',
-        'text' => 'Leaking water heater cleanup cost depends on where the tank is and how far the water spread. A garage leak caught quickly stays at the lower end. A tank that failed in a finished basement or attic, soaking carpet, drywall or ceilings, often falls in the typical $1,400 to $3,800 range for mitigation, with repairs on top. Replacing the water heater itself is a separate plumbing cost.',
+        'text' => 'The tank\'s age is usually in the serial number on its label.',
         'links' => 
         array (
         ),
       ),
-      22 => 
+      28 => 
       array (
         'kind' => 'h2',
-        'text' => 'Is water heater damage covered by insurance?',
+        'text' => 'How do you prevent the next leak?',
       ),
-      23 => 
+      29 => 
       array (
-        'kind' => 'para',
-        'text' => 'Most Georgia homeowners policies cover sudden water damage from a burst water heater, like soaked floors and walls. The water heater itself usually isn\'t covered, since it failed from age or wear. Slow leaks that went on for a long time may be excluded as gradual damage. See water damage insurance claim help in Acworth',
-        'links' => 
-        array (
-          0 => 
-          array (
-            'anchor' => 'water damage insurance claim help',
-            'href' => '/water-damage-insurance-claim-acworth-ga',
-            'pos' => 276,
-            'status' => 'kept',
-            'truncated' => true,
-          ),
-        ),
-      ),
-      24 => 
-      array (
-        'kind' => 'faq_section',
-        'h2' => 'Water Heater Leak FAQs',
+        'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'q' => 'Can I use hot water after a leak?',
-            'a' => 'Not until a plumber inspects or replaces the tank. Running it with a leak can damage the heater and spread more water.',
+            'text' => 'Swap rubber washer hoses for braided stainless ones',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'q' => 'How long does it take to dry after a water heater leak?',
-            'a' => 'Usually 3 to 5 days, longer if water reached a basement slab or block walls.',
+            'text' => 'Put upstairs washers and water heaters in a drain pan with a drain line',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'q' => 'Do I need to replace drywall?',
-            'a' => 'Only if it wicked water high, stayed wet too long or is crumbling. Firm drywall wet with clean water is often dried in place.',
+            'text' => 'Put leak sensors by the washer, dishwasher, fridge and water heater',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'q' => 'Is water heater water clean?',
-            'a' => 'It starts as clean water, but it picks up rust and sediment, and it can become contaminated if it sits on carpet or reaches a floor drain.',
+            'text' => 'Think about an automatic shut-off valve for the laundry room',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'q' => 'Who replaces the water heater?',
-            'a' => 'A plumber replaces the tank. Our crew handles the water removal, drying and repairs.',
+            'text' => 'Turn off the washer valves before long trips',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      25 => 
+      30 => 
       array (
         'kind' => 'h2',
-        'text' => 'Water heater leaking in your Acworth home right now?',
+        'text' => 'Does insurance cover water heater and appliance leaks?',
       ),
-      26 => 
+      31 => 
       array (
         'kind' => 'para',
-        'text' => 'Shut off the supply and call. Our water heater leak cleanup crew in Acworth, GA is ready 24/7 for tank failures, drain pan overflows and slow leaks across 30101 and 30102. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'Most Georgia homeowners policies cover sudden water damage from a burst tank or hose, like soaked floors and walls. The water heater or appliance itself usually isn\'t covered, since it failed from age or wear. A slow leak that went on for weeks may be left out as gradual damage. See water damage insurance claim help in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'water damage insurance claim help in Acworth',
+            'href' => '/water-damage-insurance-claim-acworth-ga',
+            'pos' => 284,
+          ),
+        ),
+      ),
+      32 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'What makes the cleanup bigger or smaller?',
+      ),
+      33 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Where the tank or appliance sits: garage, basement, kitchen or upstairs',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'How long the water ran before it was shut off',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Whether it reached a ceiling or the floor below',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Cabinets, flooring or drywall that swelled and can\'t be dried',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Days of drying needed',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      34 => 
+      array (
+        'kind' => 'faq_section',
+        'h2' => 'Water Heater and Appliance Leak FAQs',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'q' => 'Can I use hot water after a water heater leak?',
+            'a' => 'Not until a plumber checks or replaces the tank. Running a leaking heater can damage it and spread more water.',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'q' => 'How long does it take to dry after a water heater or washer leak?',
+            'a' => 'Usually 3 to 5 days. It takes longer if water reached a basement slab, block walls or the ceiling below.',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'q' => 'Is water heater or washer water clean?',
+            'a' => 'Supply water starts clean, but water heater water picks up rust and sediment, and washer drain water is gray water that needs cleaning before drying.',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'q' => 'Do my kitchen cabinets have to come out?',
+            'a' => 'Usually not. The toe kicks come off and the cabinets are dried in place unless the boxes are swollen or peeling apart.',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'q' => 'Who replaces the water heater or fixes the appliance?',
+            'a' => 'A plumber replaces the water heater and an appliance tech fixes the machine. Our crew handles the water removal, drying and repairs to the house.',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      35 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Water heater or washer leaking in your Acworth home?',
+      ),
+      36 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Turn off the supply first, then pick up the phone. Our crew covers tank failures, burst washer hoses, dishwasher and fridge leaks across Acworth 30101 and 30102, any hour. Close the supply valve and call (470) 672-2095.',
         'links' => 
         array (
         ),
@@ -6852,44 +7057,51 @@ $FULL_PAGES = array (
     array (
       0 => 
       array (
-        'q' => 'Can I use hot water after a leak?',
-        'a' => 'Not until a plumber inspects or replaces the tank. Running it with a leak can damage the heater and spread more water.',
+        'q' => 'Can I use hot water after a water heater leak?',
+        'a' => 'Not until a plumber checks or replaces the tank. Running a leaking heater can damage it and spread more water.',
         'links' => 
         array (
         ),
       ),
       1 => 
       array (
-        'q' => 'How long does it take to dry after a water heater leak?',
-        'a' => 'Usually 3 to 5 days, longer if water reached a basement slab or block walls.',
+        'q' => 'How long does it take to dry after a water heater or washer leak?',
+        'a' => 'Usually 3 to 5 days. It takes longer if water reached a basement slab, block walls or the ceiling below.',
         'links' => 
         array (
         ),
       ),
       2 => 
       array (
-        'q' => 'Do I need to replace drywall?',
-        'a' => 'Only if it wicked water high, stayed wet too long or is crumbling. Firm drywall wet with clean water is often dried in place.',
+        'q' => 'Is water heater or washer water clean?',
+        'a' => 'Supply water starts clean, but water heater water picks up rust and sediment, and washer drain water is gray water that needs cleaning before drying.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'q' => 'Is water heater water clean?',
-        'a' => 'It starts as clean water, but it picks up rust and sediment, and it can become contaminated if it sits on carpet or reaches a floor drain.',
+        'q' => 'Do my kitchen cabinets have to come out?',
+        'a' => 'Usually not. The toe kicks come off and the cabinets are dried in place unless the boxes are swollen or peeling apart.',
         'links' => 
         array (
         ),
       ),
       4 => 
       array (
-        'q' => 'Who replaces the water heater?',
-        'a' => 'A plumber replaces the tank. Our crew handles the water removal, drying and repairs.',
+        'q' => 'Who replaces the water heater or fixes the appliance?',
+        'a' => 'A plumber replaces the water heater and an appliance tech fixes the machine. Our crew handles the water removal, drying and repairs to the house.',
         'links' => 
         array (
         ),
       ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Tank, washer and fridge leaks',
+      1 => 'Under-cabinet drying',
+      2 => 'Ceiling below checked',
+      3 => 'Answering 24/7',
     ),
   ),
   '/hardwood-floor-water-damage-acworth-ga' => 
