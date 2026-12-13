@@ -10,13 +10,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'service',
     'tab' => 2,
-    'meta_title' => 'Emergency Water Extraction Acworth GA | Crew Dispatched Now',
-    'meta_description' => 'Standing water in your Acworth home? 24/7 emergency water extraction for 30101 & 30102. Call (470) 672-2095 now.',
+    'meta_title' => 'Emergency Water Extraction Acworth GA | Drying & Mitigation',
+    'meta_description' => 'Standing water in your Acworth home? 24/7 water extraction, drying and mitigation for 30101 & 30102. Call (470) 672-2095 and we\'ll head out.',
     'eyebrow' => 'EMERGENCY WATER EXTRACTION • ACWORTH, GEORGIA',
     'h1' => 'Emergency Water Extraction in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'Standing water in your Acworth home has to come out fast. Our crew removes water from carpet, hardwood, tile, finished basements and subfloors across ZIP codes 30101 and 30102, using extractors that pull far more water than any shop vac. Call now and a crew is dispatched immediately, day or night, before water wicks into walls and mold gets a start.',
+      'text' => 'Standing water in your Acworth home has to come out fast. Our crew removes water from carpet, hardwood, tile, finished basements and subfloors across ZIP codes 30101 and 30102, using extractors that pull far more water than any shop vac. Call (470) 672-2095 now. The sooner the water comes out, the less of your home has to be torn out.',
       'links' => 
       array (
       ),
@@ -69,7 +69,7 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'text' => 'Dispatch: A crew is dispatched immediately with extraction and drying equipment.',
+            'text' => 'Dispatch: a crew heads out with extractors, pumps and drying gear on the truck.',
             'links' => 
             array (
             ),
@@ -118,17 +118,9 @@ $FULL_PAGES = array (
           ),
           7 => 
           array (
-            'text' => 'Structural drying continues for the next several days with daily moisture readings. See water mitigation and structural drying in Acworth',
+            'text' => 'Drying keeps going for the next several days with daily moisture readings. That part is called water mitigation, and it\'s explained below.',
             'links' => 
             array (
-              0 => 
-              array (
-                'anchor' => 'water mitigation and structural drying',
-                'href' => '/water-mitigation-acworth-ga',
-                'pos' => 88,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
             ),
           ),
         ),
@@ -148,38 +140,36 @@ $FULL_PAGES = array (
       ),
       8 => 
       array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Equipment',
-          1 => 'Best for',
-          2 => 'Why it\'s used',
-        ),
-        'rows' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
           0 => 
           array (
-            0 => 'Truck-mounted extraction',
-            1 => 'Large losses, several rooms, flooded basements',
-            2 => 'Highest suction power; the unit stays outside while hoses run inside',
+            'text' => 'Truck-mounted extraction: for large losses, several rooms and flooded basements. It has the most suction, and the unit stays outside while hoses run in.',
+            'links' => 
+            array (
+            ),
           ),
           1 => 
           array (
-            0 => 'Portable extractors',
-            1 => 'Upstairs rooms, condos, tight spaces',
-            2 => 'Carried room to room where hoses can\'t reach easily',
+            'text' => 'Portable extractors: for upstairs rooms, condos and tight spaces where hoses don\'t reach easily.',
+            'links' => 
+            array (
+            ),
           ),
           2 => 
           array (
-            0 => 'Submersible pumps',
-            1 => 'Deep standing water, crawl spaces, garages',
-            2 => 'Moves large volumes quickly before fine extraction',
+            'text' => 'Submersible pumps: for deep water in crawl spaces, garages and basements, before fine extraction.',
+            'links' => 
+            array (
+            ),
           ),
           3 => 
           array (
-            0 => 'Weighted (ride-on) extractors',
-            1 => 'Wet carpet and pad',
-            2 => 'Presses water out of pad that surface wands leave behind',
+            'text' => 'Weighted extractors: for wet carpet and pad, pressing out water that surface wands leave behind.',
+            'links' => 
+            array (
+            ),
           ),
         ),
       ),
@@ -277,14 +267,271 @@ $FULL_PAGES = array (
       16 => 
       array (
         'kind' => 'h2',
-        'text' => 'Water extraction for different Acworth home layouts',
+        'text' => 'Water mitigation in Acworth: what happens after the water is out?',
       ),
       17 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Mitigation is the drying half of the job. Once extraction ends, the goal is to stop the damage from spreading: dry the framing, the subfloor and the walls, and keep mold from getting a start.',
+        'links' => 
+        array (
+        ),
+      ),
+      18 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Moisture mapping on day one shows where water traveled',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Only materials that can\'t be dried, like soaked pad or drywall that wicked high, are cut out',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Air movers and dehumidifiers are placed from the moisture map',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Antimicrobial goes on affected surfaces',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Readings are logged every day until each material reaches its dry goal',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      19 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Restoration, meaning new drywall, flooring and paint, starts only after those readings say dry. See how the rebuild works in water damage repair in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'water damage repair in Acworth',
+            'href' => '/',
+            'pos' => 125,
+          ),
+        ),
+      ),
+      20 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'How does moisture mapping find water you can\'t see?',
+      ),
+      21 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Thermal cameras and moisture meters chart the wet areas before anything is cut open, so equipment goes where the water actually is.',
+        'links' => 
+        array (
+        ),
+      ),
+      22 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Thermal imaging shows cool, wet patches behind walls and ceilings',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Pin meters read moisture inside framing, trim and subfloor',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Pinless meters scan drywall and flooring fast over large areas',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Hygrometers measure the air, so the drying setup matches the room',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      23 => 
+      array (
+        'kind' => 'para',
+        'text' => 'That first map is also the baseline for every daily reading after it.',
+        'links' => 
+        array (
+        ),
+      ),
+      24 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Why does drying take longer in Acworth\'s humid air?',
+      ),
+      25 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Humid air slows evaporation, and Acworth summers stay humid day and night. Finished basements and crawl spaces hold even more moisture, so dehumidification is the center of every drying job here, not an extra.',
+        'links' => 
+        array (
+        ),
+      ),
+      26 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'LGR dehumidifiers keep pulling water out of the air even as the room gets drier',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Desiccant dehumidifiers handle cooler spaces and dense materials like hardwood',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Floor drying mats pull water up out of hardwood and subfloor',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Injection drying sends dry air into wall cavities and under cabinets',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      27 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Opening windows on a muggy day can push moisture back into the house. A closed drying setup keeps the materials giving up water.',
+        'links' => 
+        array (
+        ),
+      ),
+      28 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'How long does drying take after extraction?',
+      ),
+      29 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Most homes need about 3 to 5 days. Dense materials and water that sat for a while take longer.',
+        'links' => 
+        array (
+        ),
+      ),
+      30 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Carpet: 1 to 3 days, and the pad is usually replaced',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Drywall: 2 to 4 days',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Wood framing and subfloor: 3 to 5 days',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Hardwood: 3 to 7 days or more',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Concrete slab and block walls: 5 to 10 days or more',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      31 => 
+      array (
+        'kind' => 'para',
+        'text' => 'The equipment leaves when the readings say so, not on a fixed date.',
+        'links' => 
+        array (
+        ),
+      ),
+      32 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Can fans and a household dehumidifier dry it?',
+      ),
+      33 => 
+      array (
+        'kind' => 'para',
+        'text' => 'For a small clean-water spill caught right away, sometimes. For water that soaked carpet, ran under the floor or reached a wall, no. House fans move air but don\'t take water out of it, and in Acworth\'s humidity the water often moves from the floor into the air and back into the drywall. Fans also can\'t tell you whether the framing inside a wall is dry.',
+        'links' => 
+        array (
+        ),
+      ),
+      34 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Water extraction for different Acworth home layouts',
+      ),
+      35 => 
       array (
         'kind' => 'h3',
         'text' => 'Split-level and walkout basement homes',
       ),
-      18 => 
+      36 => 
       array (
         'kind' => 'para',
         'text' => 'Many Acworth homes are built into sloped lots, especially in 30101 neighborhoods like Brookstone and Cedarcrest and along the lake. Water flows to the lowest level, so extraction usually starts there and works upward.',
@@ -292,12 +539,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      19 => 
+      37 => 
       array (
         'kind' => 'h3',
         'text' => 'Two-story homes with upstairs laundry',
       ),
-      20 => 
+      38 => 
       array (
         'kind' => 'para',
         'text' => 'When an upstairs washer or bathroom leaks, water travels through the floor into the ceiling below. Both levels need extraction and drying, plus a check of the ceiling cavity.',
@@ -305,12 +552,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      21 => 
+      39 => 
       array (
         'kind' => 'h3',
         'text' => 'Slab-on-grade homes',
       ),
-      22 => 
+      40 => 
       array (
         'kind' => 'para',
         'text' => 'On a slab, water spreads wide and fast under flooring. Extraction focuses on pulling water from under floor coverings and along wall bases.',
@@ -318,12 +565,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      23 => 
+      41 => 
       array (
         'kind' => 'h3',
         'text' => 'Crawl space homes',
       ),
-      24 => 
+      42 => 
       array (
         'kind' => 'para',
         'text' => 'Water that drains through the floor ends up in the crawl space. Standing water there is pumped out so moisture doesn\'t rise back into the house. See crawl space water removal in Acworth',
@@ -331,20 +578,18 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'anchor' => 'crawl space water removal in',
+            'anchor' => 'crawl space water removal in Acworth',
             'href' => '/crawl-space-water-removal-acworth-ga',
             'pos' => 149,
-            'status' => 'kept',
-            'truncated' => true,
           ),
         ),
       ),
-      25 => 
+      43 => 
       array (
         'kind' => 'h2',
         'text' => 'Water extraction across Acworth 30101 and 30102',
       ),
-      26 => 
+      44 => 
       array (
         'kind' => 'para',
         'text' => 'The crew handles water extraction in Acworth from downtown and Lake Acworth to McEver Road, Cedarcrest Road and Cobb Parkway in 30101, and out along Bells Ferry Road, Highway 92 and the Lake Allatoona shoreline in 30102, including homes in unincorporated Cherokee County. Whether it\'s a townhome near downtown, a lake home with a walkout basement or a manufactured home off Bells Ferry, water removal in Acworth, GA starts with the same immediate dispatch.',
@@ -352,12 +597,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      27 => 
+      45 => 
       array (
         'kind' => 'h2',
         'text' => 'Common sources of standing water in Acworth homes',
       ),
-      28 => 
+      46 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -369,45 +614,26 @@ $FULL_PAGES = array (
             array (
               0 => 
               array (
-                'anchor' => 'burst pipe water damage in',
+                'anchor' => 'burst pipe water damage in Acworth',
                 'href' => '/burst-pipe-water-damage-acworth-ga',
                 'pos' => 61,
-                'status' => 'kept',
-                'truncated' => true,
               ),
             ),
           ),
           1 => 
           array (
-            'text' => 'Failed water heaters in basements and garages. See water heater leak cleanup in Acworth',
+            'text' => 'Failed water heaters in basements and garages. See water heater and appliance leak cleanup in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'water heater leak cleanup in',
+                'anchor' => 'water heater and appliance leak cleanup in Acworth',
                 'href' => '/water-heater-leak-cleanup-acworth-ga',
                 'pos' => 51,
-                'status' => 'kept',
-                'truncated' => true,
               ),
             ),
           ),
           2 => 
-          array (
-            'text' => 'Washing machine, dishwasher and ice maker lines. See appliance leak water damage in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'appliance leak water damage in',
-                'href' => '/appliance-leak-water-damage-acworth-ga',
-                'pos' => 53,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
-            ),
-          ),
-          3 => 
           array (
             'text' => 'Sump pump failure during heavy rain. See flooded basement cleanup in Acworth',
             'links' => 
@@ -422,7 +648,7 @@ $FULL_PAGES = array (
               ),
             ),
           ),
-          4 => 
+          3 => 
           array (
             'text' => 'Sewer backups through floor drains and toilets. See sewage backup cleanup in Acworth',
             'links' => 
@@ -437,7 +663,7 @@ $FULL_PAGES = array (
               ),
             ),
           ),
-          5 => 
+          4 => 
           array (
             'text' => 'Storm water and rising creeks. See flood damage restoration in Acworth',
             'links' => 
@@ -454,12 +680,12 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      29 => 
+      47 => 
       array (
         'kind' => 'h2',
         'text' => 'What should you do before the extraction crew arrives?',
       ),
-      30 => 
+      48 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -515,91 +741,95 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      31 => 
+      49 => 
       array (
         'kind' => 'h2',
-        'text' => 'How much does water extraction cost in Acworth?',
+        'text' => 'What makes an extraction job bigger or smaller?',
       ),
-      32 => 
+      50 => 
       array (
         'kind' => 'para',
-        'text' => 'Cost depends on how much water there is, the category of water and how many rooms it reached. A small, single-room cleanup is usually at the lower end, while a typical Acworth job that includes extraction and several days of drying often lands around $1,400 to $3,800. Large basement losses, sewage or jobs that need rebuilding can run much higher.',
+        'text' => 'How far the water spread and how long it sat matter most. A single room caught in the first hour is a short visit; a basement that sat overnight is a bigger one.',
         'links' => 
         array (
         ),
       ),
-      33 => 
-      array (
-        'kind' => 'para',
-        'text' => 'What moves the price:',
-        'links' => 
-        array (
-        ),
-      ),
-      34 => 
+      51 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Square footage and number of rooms affected',
+            'text' => 'Square footage and number of rooms',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Clean water vs. gray water vs. sewage',
+            'text' => 'Clean water, gray water or sewage',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Carpet and pad that must be removed',
+            'text' => 'Carpet and pad that have to come out',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Days of drying equipment needed',
+            'text' => 'Days of drying equipment',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Whether subfloor water removal or wall cavity drying is needed',
+            'text' => 'Water under floors or inside wall cavities',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      35 => 
+      52 => 
+      array (
+        'kind' => 'para',
+        'text' => 'If you can, shut off the water and call (470) 672-2095. We\'ll tell you on the phone what to expect.',
+        'links' => 
+        array (
+        ),
+      ),
+      53 => 
       array (
         'kind' => 'h2',
         'text' => 'Will insurance pay for standing water removal in Acworth?',
       ),
-      36 => 
+      54 => 
       array (
         'kind' => 'para',
-        'text' => 'Most Georgia homeowners policies cover sudden and accidental water, like a burst pipe or failed water heater, including standing water removal and drying. Outside floodwater usually needs a separate flood policy. Photos, moisture readings and daily drying logs from the job support your claim. If the leak was on your side of the meter, Cobb County Water System may also offer a partial leak credit on your water bill with a repair receipt. See water damage insurance claim help in Acworth',
+        'text' => 'Most Georgia homeowners policies cover sudden and accidental water, like a burst pipe or failed water heater, including standing water removal and drying. Outside floodwater usually needs a separate flood policy. Most policies also expect you to take reasonable steps to stop more damage, and fast extraction and drying are exactly that. Photos, moisture readings and daily drying logs from the job support your claim. If the leak was on your side of the meter, Cobb County Water System may give a partial credit once in any 12-month span for a documented repair. See our Cobb County water leak credit guide. See water damage insurance claim help in Acworth',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'water damage insurance claim help',
+            'anchor' => 'Cobb County water leak credit guide',
+            'href' => '/resources/cobb-county-water-leak-credit',
+            'pos' => 572,
+          ),
+          1 => 
+          array (
+            'anchor' => 'water damage insurance claim help in Acworth',
             'href' => '/water-damage-insurance-claim-acworth-ga',
-            'pos' => 445,
-            'status' => 'kept',
-            'truncated' => true,
+            'pos' => 613,
           ),
         ),
       ),
-      37 => 
+      55 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Emergency Water Extraction FAQs',
@@ -608,7 +838,7 @@ $FULL_PAGES = array (
           0 => 
           array (
             'q' => 'How fast can a crew start standing water removal in Acworth?',
-            'a' => 'A crew is dispatched immediately after your call, 24/7, including nights, weekends and holidays, anywhere in Acworth 30101 and 30102.',
+            'a' => 'Call (470) 672-2095 and a crew heads out right away, 24/7, including nights, weekends and holidays, anywhere in Acworth 30101 and 30102.',
             'links' => 
             array (
             ),
@@ -640,30 +870,38 @@ $FULL_PAGES = array (
           4 => 
           array (
             'q' => 'What happens after the water is extracted?',
-            'a' => 'Dehumidifiers and air movers are set up, moisture is checked daily, and any materials that can\'t be dried are removed. Repairs follow once everything is dry. See water damage repair in Acworth',
+            'a' => 'Mitigation starts the same visit: dehumidifiers and air movers are set, moisture is checked daily, and materials that can\'t be dried are removed. Repairs follow once everything reads dry.',
             'links' => 
             array (
-              0 => 
-              array (
-                'anchor' => 'water damage repair in Acworth',
-                'href' => '/water-damage-repair-acworth-ga',
-                'pos' => 162,
-                'status' => 'kept',
-                'truncated' => false,
-              ),
+            ),
+          ),
+          5 => 
+          array (
+            'q' => 'Why does the drying equipment run all night?',
+            'a' => 'Air movers and dehumidifiers work around the clock to keep drying on schedule. Switching them off at night adds days to the job.',
+            'links' => 
+            array (
+            ),
+          ),
+          6 => 
+          array (
+            'q' => 'How do I know my home is actually dry?',
+            'a' => 'Readings from the wet areas are compared with readings from dry, unaffected parts of the house. Drying is done when they match.',
+            'links' => 
+            array (
             ),
           ),
         ),
       ),
-      38 => 
+      56 => 
       array (
         'kind' => 'h2',
         'text' => 'Standing water in your Acworth home right now?',
       ),
-      39 => 
+      57 => 
       array (
         'kind' => 'para',
-        'text' => 'Every hour counts. Our emergency water extraction crew in Acworth, GA is ready 24/7 for burst pipes, flooded basements, appliance leaks and storm water across 30101 and 30102. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'Water that sits on a floor today is inside the walls tomorrow. Our extraction crew covers Acworth 30101 and 30102 around the clock for burst pipes, flooded basements, appliance leaks and storm water, and the drying starts before we leave. Phone (470) 672-2095 and the extractors come to you.',
         'links' => 
         array (
         ),
@@ -674,7 +912,7 @@ $FULL_PAGES = array (
       0 => 
       array (
         'q' => 'How fast can a crew start standing water removal in Acworth?',
-        'a' => 'A crew is dispatched immediately after your call, 24/7, including nights, weekends and holidays, anywhere in Acworth 30101 and 30102.',
+        'a' => 'Call (470) 672-2095 and a crew heads out right away, 24/7, including nights, weekends and holidays, anywhere in Acworth 30101 and 30102.',
         'links' => 
         array (
         ),
@@ -706,19 +944,34 @@ $FULL_PAGES = array (
       4 => 
       array (
         'q' => 'What happens after the water is extracted?',
-        'a' => 'Dehumidifiers and air movers are set up, moisture is checked daily, and any materials that can\'t be dried are removed. Repairs follow once everything is dry. See water damage repair in Acworth',
+        'a' => 'Mitigation starts the same visit: dehumidifiers and air movers are set, moisture is checked daily, and materials that can\'t be dried are removed. Repairs follow once everything reads dry.',
         'links' => 
         array (
-          0 => 
-          array (
-            'anchor' => 'water damage repair in Acworth',
-            'href' => '/water-damage-repair-acworth-ga',
-            'pos' => 162,
-            'status' => 'kept',
-            'truncated' => false,
-          ),
         ),
       ),
+      5 => 
+      array (
+        'q' => 'Why does the drying equipment run all night?',
+        'a' => 'Air movers and dehumidifiers work around the clock to keep drying on schedule. Switching them off at night adds days to the job.',
+        'links' => 
+        array (
+        ),
+      ),
+      6 => 
+      array (
+        'q' => 'How do I know my home is actually dry?',
+        'a' => 'Readings from the wet areas are compared with readings from dry, unaffected parts of the house. Drying is done when they match.',
+        'links' => 
+        array (
+        ),
+      ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Truck-mounted extractors',
+      1 => 'Drying starts same visit',
+      2 => 'Daily moisture logs',
+      3 => 'Open nights and weekends',
     ),
   ),
   '/flood-damage-restoration-acworth-ga' => 
