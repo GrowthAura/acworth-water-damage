@@ -9998,13 +9998,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'service',
     'tab' => 21,
-    'meta_title' => 'Carpet Water Damage Acworth GA | Emergency Wet Carpet Drying',
-    'meta_description' => 'Soaked carpet in Acworth, GA 30101 & 30102? Emergency extraction & drying for carpet and pad. Call (470) 672-2095.',
+    'meta_title' => 'Carpet Water Damage Acworth GA | Wet Carpet & Pad Drying',
+    'meta_description' => 'Soaked carpet in Acworth, GA? Carpet and pad extraction, floating, pad replacement and subfloor drying for 30101 & 30102 homes. Call (470) 672-2095.',
     'eyebrow' => 'CARPET WATER DAMAGE • ACWORTH, GEORGIA',
-    'h1' => 'Emergency Carpet Water Damage Drying in Acworth, GA',
+    'h1' => 'Wet Carpet Water Damage Drying in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'Wet carpet can look dry on top while the pad underneath stays soaked, and that\'s where odor and mold start. Our crew extracts water from carpet and pad, decides what can be saved, dries the subfloor or slab and handles carpet pad replacement for homes across Acworth 30101 and 30102, from finished basements to upstairs bedrooms. Call now and a crew is dispatched immediately.',
+      'text' => 'Carpet can feel dry on top while the pad under it is still soaked, and that\'s where the smell and mold start. Our crew pulls water out of carpet and pad, decides what can be saved, dries the subfloor or slab and puts in new pad where it\'s needed for homes across Acworth 30101 and 30102, from finished basements to upstairs bedrooms. Phone (470) 672-2095 and we\'ll pull the water before the pad sours.',
       'links' => 
       array (
       ),
@@ -10019,12 +10019,12 @@ $FULL_PAGES = array (
       0 => 
       array (
         'kind' => 'h2',
-        'text' => 'Can wet carpet in an Acworth basement be dried, or does it need replacing?',
+        'text' => 'Can wet carpet be dried, or does it need replacing?',
       ),
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'Carpet wet with clean water can usually be dried if extraction starts quickly; the pad is often replaced, and sewage-soaked carpet must be thrown out.',
+        'text' => 'Carpet wet with clean water can usually be saved if extraction starts quickly. The pad is often replaced, and carpet soaked by sewage or floodwater is thrown out.',
         'links' => 
         array (
         ),
@@ -10032,129 +10032,97 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'The answer depends on three things: what kind of water it was, how long it sat and what\'s underneath. Finished basements are where most carpet water damage in Acworth happens, because they\'re the lowest level, they\'re often carpeted wall to wall and they sit on slabs that hold moisture. Clean water caught within a day or two gives the best chance of saving the carpet.',
+        'text' => 'Three things decide it: what kind of water it was, how long it sat and what\'s underneath. Finished basements are where most wet carpet calls come from, since they\'re the lowest level, often carpeted wall to wall and sitting on a slab that holds moisture. Clean water caught within a day or two gives the carpet its best chance.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'kind' => 'h3',
-        'text' => 'Carpet Water Damage Quick Answers',
+        'kind' => 'para',
+        'text' => 'Water still standing? See emergency water extraction in Acworth. Basement carpet? See flooded basement cleanup in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 26,
+          ),
+          1 => 
+          array (
+            'anchor' => 'flooded basement cleanup in Acworth',
+            'href' => '/flooded-basement-cleanup-acworth-ga',
+            'pos' => 86,
+          ),
+        ),
       ),
       4 => 
       array (
-        'kind' => 'defs',
+        'kind' => 'h2',
+        'text' => 'When is carpet saved and when does it go?',
+      ),
+      5 => 
+      array (
+        'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'label' => 'Clean water (Category 1)',
-            'text' => 'carpet is often saved; pad is often replaced',
+            'text' => 'Clean water, under 48 hours: carpet usually saved, pad often replaced',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'label' => 'Gray water (Category 2)',
-            'text' => 'carpet may be cleaned and saved if handled quickly; pad replaced',
+            'text' => 'Clean water that sat several days: carpet sometimes saved, pad replaced',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'label' => 'Sewage or floodwater (Category 3)',
-            'text' => 'carpet and pad are removed and discarded',
+            'text' => 'Gray water from a washer or dishwasher: carpet sometimes saved with cleaning, pad replaced',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'label' => 'Time limit',
-            'text' => 'mold can start within 24 to 48 hours',
+            'text' => 'Sewage or outside floodwater: carpet and pad both removed',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'label' => 'Why pad gets replaced',
-            'text' => 'it soaks up water like a sponge and is hard to dry or clean',
+            'text' => 'Backing separating from the carpet: carpet and pad replaced',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'label' => 'Typical drying time',
-            'text' => '1 to 3 days for the carpet itself',
+            'text' => 'Odor or mold already there: carpet usually replaced, pad replaced',
             'links' => 
             array (
             ),
           ),
         ),
-      ),
-      5 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'When can carpet be saved?',
       ),
       6 => 
       array (
-        'kind' => 'table',
-        'headers' => 
+        'kind' => 'para',
+        'text' => 'Mold can start in wet carpet and pad within 24 to 48 hours, which is why the first day matters.',
+        'links' => 
         array (
-          0 => 'Situation',
-          1 => 'Carpet',
-          2 => 'Pad',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Clean water, under 48 hours',
-            1 => 'Usually saved',
-            2 => 'Often replaced',
-          ),
-          1 => 
-          array (
-            0 => 'Clean water, sat several days',
-            1 => 'Sometimes saved',
-            2 => 'Replaced',
-          ),
-          2 => 
-          array (
-            0 => 'Gray water (washer, dishwasher)',
-            1 => 'Sometimes saved with cleaning',
-            2 => 'Replaced',
-          ),
-          3 => 
-          array (
-            0 => 'Sewage or outside floodwater',
-            1 => 'Removed',
-            2 => 'Removed',
-          ),
-          4 => 
-          array (
-            0 => 'Carpet delaminating (backing separating)',
-            1 => 'Replaced',
-            2 => 'Replaced',
-          ),
-          5 => 
-          array (
-            0 => 'Odor or mold present',
-            1 => 'Usually replaced',
-            2 => 'Replaced',
-          ),
         ),
       ),
       7 => 
       array (
         'kind' => 'h2',
-        'text' => 'How does wet carpet drying in Acworth work?',
+        'text' => 'How does wet carpet drying work?',
       ),
       8 => 
       array (
@@ -10163,56 +10131,49 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'text' => 'Dispatch: a crew is dispatched immediately.',
+            'text' => 'Stop the water and check what kind it is.',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Stop the source and check the water category.',
+            'text' => 'Extract: strong extractors, including weighted extraction, pull water out of the carpet and pad.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Extraction: powerful extractors, including weighted extraction, pull water out of carpet and pad.',
+            'text' => 'Float the carpet: it\'s pulled back from the tack strip so air can move under it.',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Lift and float: carpet is pulled back from the tack strip so air can move underneath.',
+            'text' => 'Pad decision: wet pad is usually cut out and bagged.',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Pad decision: wet pad is usually removed and bagged.',
+            'text' => 'Dry the floor: air movers and dehumidifiers dry the subfloor or slab.',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Dry the floor: subfloor or slab is dried with air movers and dehumidifiers.',
+            'text' => 'Clean and treat: the carpet is cleaned and treated with an antimicrobial when needed.',
             'links' => 
             array (
             ),
           ),
           6 => 
           array (
-            'text' => 'Clean and treat: carpet is cleaned and treated with antimicrobial when appropriate.',
-            'links' => 
-            array (
-            ),
-          ),
-          7 => 
-          array (
-            'text' => 'Reinstall: carpet is stretched back into place over new pad once everything is dry.',
+            'text' => 'Put it back: carpet is stretched back over new pad once everything reads dry.',
             'links' => 
             array (
             ),
@@ -10222,7 +10183,7 @@ $FULL_PAGES = array (
       9 => 
       array (
         'kind' => 'para',
-        'text' => 'Wet carpet drying in Acworth works best when the carpet is "floated," with air movers blowing under it while dehumidifiers pull moisture out of the room.',
+        'text' => 'The carpet itself usually dries in 1 to 3 days. The floor under it can take longer.',
         'links' => 
         array (
         ),
@@ -10230,12 +10191,12 @@ $FULL_PAGES = array (
       10 => 
       array (
         'kind' => 'h2',
-        'text' => 'Carpet pad replacement: why it usually happens',
+        'text' => 'Why does the carpet pad usually get replaced?',
       ),
       11 => 
       array (
         'kind' => 'para',
-        'text' => 'Carpet pad is made to absorb, which is exactly why it struggles after water damage. It holds water deep inside, takes much longer to dry than the carpet and is hard to clean if the water was anything but clean. Replacing it is usually faster and cheaper than trying to dry it, and it removes the most likely source of odor and mold. Carpet pad replacement is a normal part of most carpet water damage jobs, even when the carpet itself is saved.',
+        'text' => 'Pad is made to soak things up, which is exactly the problem after a leak. It holds water deep inside, dries far slower than the carpet and is hard to clean if the water wasn\'t clean. Swapping it is usually faster than drying it, and it removes the most likely source of smell and mold, even when the carpet stays.',
         'links' => 
         array (
         ),
@@ -10243,33 +10204,31 @@ $FULL_PAGES = array (
       12 => 
       array (
         'kind' => 'h2',
-        'text' => 'Basement carpet: the most common Acworth call',
+        'text' => 'Why does basement carpet stay wet so long?',
       ),
       13 => 
       array (
         'kind' => 'para',
-        'text' => 'Basement carpet in Acworth homes gets wet from groundwater seepage, sump pump failures, water heater leaks and sewer backups. Because basements sit on concrete slabs, water under the pad can stay there long after the top of the carpet feels dry. Basement carpet near exterior walls should be checked with a moisture meter, not just by touch. See flooded basement cleanup in Acworth',
+        'text' => 'Basement carpet gets wet from seepage, sump pump failures, water heater leaks and sewer backups. Under the pad is a concrete slab, and water there can stay long after the carpet feels dry. Carpet near outside walls should be checked with a moisture meter, not just by hand. Water from a backed-up drain is a different job; see sewage backup cleanup in Acworth.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'flooded basement cleanup in Acworth',
-            'href' => '/flooded-basement-cleanup-acworth-ga',
-            'pos' => 346,
-            'status' => 'kept',
-            'truncated' => false,
+            'anchor' => 'sewage backup cleanup in Acworth',
+            'href' => '/sewage-backup-cleanup-acworth-ga',
+            'pos' => 327,
           ),
         ),
       ),
       14 => 
       array (
         'kind' => 'h2',
-        'text' => 'Odor after water damage',
+        'text' => 'Why does my carpet smell after water damage?',
       ),
       15 => 
       array (
         'kind' => 'para',
-        'text' => 'An odor after water damage usually means moisture is still trapped in the pad, subfloor or the bottom of the walls, and bacteria or mold are starting to grow. Common causes:',
+        'text' => 'A smell means moisture is still trapped somewhere and bacteria or mold are starting to grow. Usual reasons:',
         'links' => 
         array (
         ),
@@ -10288,14 +10247,14 @@ $FULL_PAGES = array (
           ),
           1 => 
           array (
-            'text' => 'Moisture still in the slab or subfloor',
+            'text' => 'A slab or subfloor that\'s still damp',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Gray or black water that wasn\'t cleaned properly',
+            'text' => 'Gray or sewage water that wasn\'t cleaned out',
             'links' => 
             array (
             ),
@@ -10314,135 +10273,156 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          5 => 
-          array (
-            'text' => 'Sprays and deodorizers only cover it up. Finding and removing the moisture is the real fix.',
-            'links' => 
-            array (
-            ),
-          ),
         ),
       ),
       17 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Water damaged carpet in Acworth, GA: DIY vs. professional',
-      ),
-      18 => 
-      array (
         'kind' => 'para',
-        'text' => 'A small, clean spill on carpet can be blotted, extracted with a wet vac and dried with fans. Water damaged carpet in Acworth, GA from a leak, flood or overflow is different: a wet vac can\'t pull water out of the pad, fans don\'t dry the floor underneath and a carpet that feels dry on top may still be wet below. Professional extraction and moisture readings confirm it\'s truly dry.',
-        'links' => 
-        array (
-        ),
-      ),
-      19 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How much does carpet water damage cost in Acworth?',
-      ),
-      20 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Drying a single carpeted room with clean water stays near the lower end, often including pad replacement. Full basement carpet, gray water or carpet that must be replaced costs more. When carpet is removed, replacement carpet is a separate cost from the water damage work.',
-        'links' => 
-        array (
-        ),
-      ),
-      21 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Is carpet water damage covered by insurance?',
-      ),
-      22 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Carpet damaged by a sudden leak like a burst pipe or appliance failure is usually covered, including drying and pad replacement. Carpet damaged by outside flooding needs flood coverage. Keep photos and samples if your adjuster asks. See water damage insurance claim help in Acworth',
+        'text' => 'Sprays and deodorizers only hide it. Taking out the moisture is what fixes it. See mold remediation in Acworth.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'water damage insurance claim help',
-            'href' => '/water-damage-insurance-claim-acworth-ga',
-            'pos' => 237,
-            'status' => 'kept',
-            'truncated' => true,
+            'anchor' => 'mold remediation in Acworth',
+            'href' => '/mold-remediation-acworth-ga',
+            'pos' => 83,
           ),
         ),
       ),
-      23 => 
+      18 => 
       array (
         'kind' => 'h2',
-        'text' => 'Related services',
+        'text' => 'Can I dry wet carpet myself?',
       ),
-      24 => 
+      19 => 
+      array (
+        'kind' => 'para',
+        'text' => 'A small, clean spill can be blotted, wet-vacuumed and dried with fans. A leak, overflow or flood is different: a wet vac can\'t reach the water in the pad, fans don\'t dry the floor under it, and carpet that feels dry on top can still be wet below. Moisture readings are how you know it\'s really dry.',
+        'links' => 
+        array (
+        ),
+      ),
+      20 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'Does insurance cover wet carpet?',
+      ),
+      21 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Carpet damaged by a sudden leak such as a burst pipe or appliance failure is usually covered, including drying and new pad. Carpet damaged by outside flooding needs flood coverage. Keep photos, and keep a cut sample if your adjuster asks for one. See water damage insurance claim help in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'water damage insurance claim help in Acworth',
+            'href' => '/water-damage-insurance-claim-acworth-ga',
+            'pos' => 251,
+          ),
+        ),
+      ),
+      22 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'What makes a carpet job bigger or smaller?',
+      ),
+      23 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Emergency water extraction in Acworth',
+            'text' => 'How many rooms of carpet got wet',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Clean, gray or sewage water',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'How long it sat before extraction',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Whether the carpet can stay or has to be replaced',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'How wet the slab or subfloor underneath is',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      24 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Related services in Acworth:',
+        'links' => 
+        array (
+        ),
+      ),
+      25 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Hardwood floor water damage in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'Emergency water extraction in Acworth',
-                'href' => '/emergency-water-extraction-acworth-ga',
+                'anchor' => 'Hardwood floor water damage in Acworth',
+                'href' => '/hardwood-floor-water-damage-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
           1 => 
           array (
-            'text' => 'Sewage backup cleanup in Acworth',
+            'text' => 'Water heater and appliance leak cleanup in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'Sewage backup cleanup in Acworth',
-                'href' => '/sewage-backup-cleanup-acworth-ga',
+                'anchor' => 'Water heater and appliance leak cleanup in Acworth',
+                'href' => '/water-heater-leak-cleanup-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
           2 => 
           array (
-            'text' => 'Mold remediation in Acworth',
+            'text' => 'Water damage restoration and repair in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'Mold remediation in Acworth',
-                'href' => '/mold-remediation-acworth-ga',
+                'anchor' => 'Water damage restoration and repair in Acworth',
+                'href' => '/',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
-              ),
-            ),
-          ),
-          3 => 
-          array (
-            'text' => 'Water mitigation in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'Water mitigation in Acworth',
-                'href' => '/water-mitigation-acworth-ga',
-                'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
         ),
       ),
-      25 => 
+      26 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Carpet Water Damage FAQs',
@@ -10451,7 +10431,7 @@ $FULL_PAGES = array (
           0 => 
           array (
             'q' => 'How long does wet carpet take to dry?',
-            'a' => 'Usually 1 to 3 days with professional equipment. The floor underneath can take longer.',
+            'a' => 'Usually 1 to 3 days with professional equipment. The slab or subfloor underneath can take longer.',
             'links' => 
             array (
             ),
@@ -10459,15 +10439,15 @@ $FULL_PAGES = array (
           1 => 
           array (
             'q' => 'Why does my carpet smell after water damage?',
-            'a' => 'Moisture is still trapped in the pad or floor, and bacteria or mold are growing. Removing the moisture removes the smell.',
+            'a' => 'Moisture is still trapped in the pad or floor, and bacteria or mold have started to grow. Removing the moisture removes the smell.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'q' => 'Can I just replace the pad and keep the carpet?',
-            'a' => 'Often, yes, if the water was clean and the carpet was dried quickly.',
+            'q' => 'Can I replace just the pad and keep the carpet?',
+            'a' => 'Often, yes, if the water was clean and the carpet was extracted and dried quickly.',
             'links' => 
             array (
             ),
@@ -10475,7 +10455,7 @@ $FULL_PAGES = array (
           3 => 
           array (
             'q' => 'Is wet carpet a mold risk?',
-            'a' => 'Yes. Mold can start within 24 to 48 hours in wet carpet and pad.',
+            'a' => 'Yes. Mold can start in wet carpet and pad within 24 to 48 hours.',
             'links' => 
             array (
             ),
@@ -10483,22 +10463,22 @@ $FULL_PAGES = array (
           4 => 
           array (
             'q' => 'Will the carpet shrink after drying?',
-            'a' => 'Some carpets can shrink or ripple, especially after hot water or improper drying. Professional drying and restretching help prevent it.',
+            'a' => 'Some carpets shrink or ripple, especially after hot water or poor drying. Proper drying and restretching help prevent it.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      26 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Soaked carpet in your Acworth home right now?',
-      ),
       27 => 
       array (
+        'kind' => 'h2',
+        'text' => 'Soaked carpet in your Acworth home?',
+      ),
+      28 => 
+      array (
         'kind' => 'para',
-        'text' => 'The sooner it\'s extracted, the more you save. Our carpet water damage crew in Acworth, GA is ready 24/7 for wet basements, burst pipes and appliance leaks across 30101 and 30102. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'The pad starts to sour within a day or two. Our crew extracts and dries carpet in basements, bedrooms and living rooms across Acworth 30101 and 30102 after leaks, overflows and seepage. Phone (470) 672-2095 and we\'ll pull the water before the pad sours.',
         'links' => 
         array (
         ),
@@ -10509,7 +10489,7 @@ $FULL_PAGES = array (
       0 => 
       array (
         'q' => 'How long does wet carpet take to dry?',
-        'a' => 'Usually 1 to 3 days with professional equipment. The floor underneath can take longer.',
+        'a' => 'Usually 1 to 3 days with professional equipment. The slab or subfloor underneath can take longer.',
         'links' => 
         array (
         ),
@@ -10517,15 +10497,15 @@ $FULL_PAGES = array (
       1 => 
       array (
         'q' => 'Why does my carpet smell after water damage?',
-        'a' => 'Moisture is still trapped in the pad or floor, and bacteria or mold are growing. Removing the moisture removes the smell.',
+        'a' => 'Moisture is still trapped in the pad or floor, and bacteria or mold have started to grow. Removing the moisture removes the smell.',
         'links' => 
         array (
         ),
       ),
       2 => 
       array (
-        'q' => 'Can I just replace the pad and keep the carpet?',
-        'a' => 'Often, yes, if the water was clean and the carpet was dried quickly.',
+        'q' => 'Can I replace just the pad and keep the carpet?',
+        'a' => 'Often, yes, if the water was clean and the carpet was extracted and dried quickly.',
         'links' => 
         array (
         ),
@@ -10533,7 +10513,7 @@ $FULL_PAGES = array (
       3 => 
       array (
         'q' => 'Is wet carpet a mold risk?',
-        'a' => 'Yes. Mold can start within 24 to 48 hours in wet carpet and pad.',
+        'a' => 'Yes. Mold can start in wet carpet and pad within 24 to 48 hours.',
         'links' => 
         array (
         ),
@@ -10541,11 +10521,18 @@ $FULL_PAGES = array (
       4 => 
       array (
         'q' => 'Will the carpet shrink after drying?',
-        'a' => 'Some carpets can shrink or ripple, especially after hot water or improper drying. Professional drying and restretching help prevent it.',
+        'a' => 'Some carpets shrink or ripple, especially after hot water or poor drying. Proper drying and restretching help prevent it.',
         'links' => 
         array (
         ),
       ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Weighted carpet extraction',
+      1 => 'Pad replaced same visit',
+      2 => 'Slab and subfloor readings',
+      3 => 'Reachable 24/7',
     ),
   ),
   '/townhome-water-damage-acworth-ga' => 
