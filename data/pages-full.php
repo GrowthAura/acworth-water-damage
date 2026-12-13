@@ -12225,13 +12225,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'service',
     'tab' => 25,
-    'meta_title' => 'Rental Property Water Damage Acworth GA | Landlord & Tenant Help',
-    'meta_description' => 'Water damage in an Acworth rental in 30101 or 30102? Fast response for landlords & property managers 24/7. Call (470) 672-2095.',
+    'meta_title' => 'Rental Property Water Damage Acworth GA | For Landlords',
+    'meta_description' => 'Leak at your Acworth rental? Extraction, drying and repairs for landlords and property managers in 30101 & 30102, with photo updates you can follow remotely. Call (470) 672-2095.',
     'eyebrow' => 'RENTAL PROPERTY WATER DAMAGE • ACWORTH, GEORGIA',
-    'h1' => '24/7 Rental Property Water Damage Cleanup in Acworth, GA',
+    'h1' => 'Rental Property Water Damage Cleanup in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'A leak in a rental means three problems at once: the damage itself, a tenant who needs a livable home and an owner who may be miles away. Our crew handles extraction, drying and repairs for single-family rentals, townhomes and small multi-unit properties across Acworth 30101 and 30102, with clear photos and updates for landlords and property managers who can\'t be on site. Call now and a crew is dispatched immediately.',
+      'text' => 'A leak in a rental is three problems at once: the damage, a tenant who still needs a livable home and an owner who may live an hour or a state away. We take the water out, dry the unit and handle the repairs for single-family rentals, townhomes and small multi-unit buildings across Acworth 30101 and 30102, and we send photos and readings so you can follow the job without driving over. Landlords and tenants can both reach us at (470) 672-2095.',
       'links' => 
       array (
       ),
@@ -12246,12 +12246,12 @@ $FULL_PAGES = array (
       0 => 
       array (
         'kind' => 'h2',
-        'text' => 'Who handles water damage in an Acworth rental home: the landlord or the tenant?',
+        'text' => 'Who handles water damage in an Acworth rental, the landlord or the tenant?',
       ),
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'Landlords usually handle the structure and repairs, while a tenant\'s renters insurance covers their belongings. Tenants should report leaks right away, in writing.',
+        'text' => 'Landlords usually handle the building and repairs. A tenant\'s renters insurance covers their own belongings. Tenants should report a leak right away, in writing.',
         'links' => 
         array (
         ),
@@ -12259,134 +12259,91 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'In Georgia, landlords are generally required to keep rental property in repair, so the building, plumbing and fixtures are typically the owner\'s responsibility. Tenants are generally responsible for damage they cause through negligence and for their own belongings. The lease spells out details like how to report problems and who handles what, so both sides should check it. When water is coming in, the first priority for everyone is the same: stop it and dry it fast.',
+        'text' => 'Georgia landlords are generally required to keep a rental in repair, so the structure, plumbing and fixtures are usually the owner\'s job. Tenants are generally responsible for damage they cause through carelessness and for their own things. The lease says how to report a problem and who handles what. Either way, the first step is the same: stop the water and dry it fast. This is general information, not legal advice.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'kind' => 'h3',
-        'text' => 'Rental Property Water Damage Quick Answers',
+        'kind' => 'para',
+        'text' => 'Water across the floor right now? See emergency water extraction in Acworth. Unit is a townhome? See townhome water damage in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 38,
+          ),
+          1 => 
+          array (
+            'anchor' => 'townhome water damage in Acworth',
+            'href' => '/townhome-water-damage-acworth-ga',
+            'pos' => 101,
+          ),
+        ),
       ),
       4 => 
       array (
-        'kind' => 'defs',
-        'items' => 
-        array (
-          0 => 
-          array (
-            'label' => 'Landlord usually covers',
-            'text' => 'the building, plumbing, fixtures and repairs',
-            'links' => 
-            array (
-            ),
-          ),
-          1 => 
-          array (
-            'label' => 'Tenant usually covers',
-            'text' => 'their belongings, through renters insurance',
-            'links' => 
-            array (
-            ),
-          ),
-          2 => 
-          array (
-            'label' => 'Tenant\'s first step',
-            'text' => 'shut off the water if possible, then notify the landlord in writing',
-            'links' => 
-            array (
-            ),
-          ),
-          3 => 
-          array (
-            'label' => 'Landlord\'s first step',
-            'text' => 'get extraction and drying started to prevent more damage and mold',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'label' => 'Remote owners',
-            'text' => 'photo updates and moisture logs show the job without a site visit',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'label' => 'Vacant rentals',
-            'text' => 'the highest risk for leaks running unnoticed',
-            'links' => 
-            array (
-            ),
-          ),
-        ),
+        'kind' => 'h2',
+        'text' => 'Who is usually responsible for what',
       ),
       5 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Tenant vs landlord responsibility by issue',
-      ),
-      6 => 
-      array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Issue',
-          1 => 'Usually responsible',
-        ),
-        'rows' => 
-        array (
-          0 => 
-          array (
-            0 => 'Burst pipe, failed water heater, roof leak',
-            1 => 'Landlord (repairs to the property)',
-          ),
-          1 => 
-          array (
-            0 => 'Tenant\'s furniture, electronics, clothing',
-            1 => 'Tenant (renters insurance)',
-          ),
-          2 => 
-          array (
-            0 => 'Damage from tenant negligence, like an overflowing tub left running',
-            1 => 'Tenant, depending on the lease and cause',
-          ),
-          3 => 
-          array (
-            0 => 'Mold from an unreported leak',
-            1 => 'Depends on reporting and cause',
-          ),
-          4 => 
-          array (
-            0 => 'Temporary housing while unlivable',
-            1 => 'Depends on lease and policies; renters insurance may help',
-          ),
-        ),
-      ),
-      7 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Tenant vs landlord responsibility depends on the cause, the lease and each party\'s insurance. This page is general information, not legal advice.',
-        'links' => 
-        array (
-        ),
-      ),
-      8 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'What tenants should do when they find a leak',
-      ),
-      9 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Shut off the water at the fixture or main if you can.',
+            'text' => 'Burst pipe, failed water heater or roof leak: usually the landlord, for the repairs',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'Tenant\'s furniture, clothes and electronics: the tenant, through renters insurance',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Damage from tenant carelessness, like a tub left running: often the tenant, depending on the lease',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Mold from a leak that wasn\'t reported: depends on reporting and the cause',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'Somewhere to stay while the home can\'t be lived in: depends on the lease and the policies; renters insurance may help',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      6 => 
+      array (
+        'kind' => 'h2',
+        'text' => 'What tenants should do when they find a leak',
+      ),
+      7 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Shut off the water at the fixture or the main if you can.',
             'links' => 
             array (
             ),
@@ -12400,7 +12357,7 @@ $FULL_PAGES = array (
           ),
           2 => 
           array (
-            'text' => 'Notify your landlord or property manager right away, and follow up in writing by text or email.',
+            'text' => 'Tell the landlord or manager right away, then follow up by text or email.',
             'links' => 
             array (
             ),
@@ -12414,47 +12371,48 @@ $FULL_PAGES = array (
           ),
           4 => 
           array (
-            'text' => 'Move your belongings out of the water.',
+            'text' => 'Move your things out of the water.',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Contact your renters insurance about your property.',
-            'links' => 
-            array (
-            ),
-          ),
-          6 => 
-          array (
-            'text' => 'Prompt written notice protects tenants and gives the landlord the chance to act before damage spreads.',
+            'text' => 'Call your renters insurance about your property.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      10 => 
+      8 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Written notice protects the tenant and gives the landlord the chance to act before it spreads.',
+        'links' => 
+        array (
+        ),
+      ),
+      9 => 
       array (
         'kind' => 'h2',
         'text' => 'What landlords and property managers should do',
       ),
-      11 => 
+      10 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Get extraction and drying started right away.',
+            'text' => 'Get extraction and drying started.',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Coordinate access with the tenant.',
+            'text' => 'Set up access with the tenant.',
             'links' => 
             array (
             ),
@@ -12468,7 +12426,7 @@ $FULL_PAGES = array (
           ),
           3 => 
           array (
-            'text' => 'Notify your landlord policy insurer and keep the claim number.',
+            'text' => 'Tell your landlord policy insurer and keep the claim number.',
             'links' => 
             array (
             ),
@@ -12482,29 +12440,30 @@ $FULL_PAGES = array (
           ),
           5 => 
           array (
-            'text' => 'Keep records of photos, moisture logs and invoices.',
-            'links' => 
-            array (
-            ),
-          ),
-          6 => 
-          array (
-            'text' => 'Landlord water damage in Acworth handled within the first day usually means smaller repairs and a shorter disruption for the tenant.',
+            'text' => 'Keep the photos, moisture logs and invoices together.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
+      11 => 
+      array (
+        'kind' => 'para',
+        'text' => 'A leak dealt with in the first day usually means smaller repairs and less disruption for the tenant.',
+        'links' => 
+        array (
+        ),
+      ),
       12 => 
       array (
         'kind' => 'h2',
-        'text' => 'Property management water damage in Acworth: built for remote owners',
+        'text' => 'Built for owners who aren\'t nearby',
       ),
       13 => 
       array (
         'kind' => 'para',
-        'text' => 'Many Acworth rentals are owned by investors who don\'t live nearby. Property management water damage in Acworth works best with:',
+        'text' => 'Many Acworth rentals belong to investors who live somewhere else. On every rental job you get:',
         'links' => 
         array (
         ),
@@ -12516,42 +12475,42 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'text' => 'Photos and video of the damage on arrival',
+            'text' => 'Photos and video when we arrive',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'A moisture map showing what\'s wet',
+            'text' => 'A moisture map of what\'s wet',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Daily drying updates with moisture readings',
+            'text' => 'Daily drying readings',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Clear scope and photos before repairs start',
+            'text' => 'Photos and a clear scope before repairs start',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Coordination with the tenant on access and scheduling',
+            'text' => 'Access scheduled with the tenant',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Documentation ready for the landlord policy claim',
+            'text' => 'Records ready for the landlord policy claim',
             'links' => 
             array (
             ),
@@ -12566,7 +12525,7 @@ $FULL_PAGES = array (
       16 => 
       array (
         'kind' => 'para',
-        'text' => 'Renters insurance covers a tenant\'s belongings, not the building. It may also help with temporary living costs if the home becomes unlivable, depending on the policy. Landlord policies cover the structure but usually not the tenant\'s property. Tenants without renters insurance are typically responsible for replacing their own belongings.',
+        'text' => 'Renters insurance covers the tenant\'s things, not the building, and may help with somewhere to stay if the home can\'t be lived in. Landlord policies cover the building but usually not the tenant\'s property.',
         'links' => 
         array (
         ),
@@ -12574,12 +12533,12 @@ $FULL_PAGES = array (
       17 => 
       array (
         'kind' => 'h2',
-        'text' => 'Vacant rental leaks between tenants',
+        'text' => 'Leaks in empty rentals between tenants',
       ),
       18 => 
       array (
         'kind' => 'para',
-        'text' => 'Vacant rental leaks are some of the costliest losses, because nobody is there to notice. Between tenants:',
+        'text' => 'An empty unit is where a leak runs longest, because nobody is there to see it. Between tenants:',
         'links' => 
         array (
         ),
@@ -12591,7 +12550,7 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'text' => 'Keep heat on in winter, or have the plumbing winterized',
+            'text' => 'Keep the heat on in winter, or have the plumbing winterized',
             'links' => 
             array (
             ),
@@ -12605,149 +12564,61 @@ $FULL_PAGES = array (
           ),
           2 => 
           array (
-            'text' => 'Install leak sensors near water heaters, washers and under sinks',
+            'text' => 'Put leak sensors near the water heater, washer and sinks',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Shut off the water main if the unit will sit empty for a long time',
+            'text' => 'Turn off the main if the unit will sit empty a long time',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Check under sinks, around toilets and the water heater during turnover',
+            'text' => 'Look under sinks, around toilets and at the water heater during turnover',
             'links' => 
             array (
-            ),
-          ),
-          5 => 
-          array (
-            'text' => 'Long vacancies may also affect coverage under some landlord policies. See burst pipe water damage in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'burst pipe water damage in',
-                'href' => '/burst-pipe-water-damage-acworth-ga',
-                'pos' => 74,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
             ),
           ),
         ),
       ),
       20 => 
       array (
-        'kind' => 'h2',
-        'text' => 'Mold in rentals',
+        'kind' => 'para',
+        'text' => 'Some landlord policies limit coverage for long vacancies. See burst pipe water damage in Acworth.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'burst pipe water damage in Acworth',
+            'href' => '/burst-pipe-water-damage-acworth-ga',
+            'pos' => 62,
+          ),
+        ),
       ),
       21 => 
       array (
+        'kind' => 'h2',
+        'text' => 'Mold in rentals',
+      ),
+      22 => 
+      array (
         'kind' => 'para',
-        'text' => 'Mold is often the issue that creates conflict between tenants and landlords. Fast reporting, fast drying and fixing the moisture source prevent most of it. When mold is found, containment and removal come first, along with correcting the leak or humidity that caused it. See mold remediation in Acworth',
+        'text' => 'Mold is often what turns a leak into a dispute. Fast reporting, fast drying and fixing the moisture source prevent most of it. When mold is found, it\'s contained and removed, and the leak or humidity that caused it is fixed. See mold remediation in Acworth.',
         'links' => 
         array (
           0 => 
           array (
             'anchor' => 'mold remediation in Acworth',
             'href' => '/mold-remediation-acworth-ga',
-            'pos' => 275,
-            'status' => 'kept',
-            'truncated' => false,
+            'pos' => 229,
           ),
         ),
-      ),
-      22 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How much does rental property water damage cost in Acworth?',
       ),
       23 => 
-      array (
-        'kind' => 'para',
-        'text' => 'Cost is the same as any home: it depends on how much is wet, the type of water and how long it sat. Small leaks caught fast stay near the lower end, while vacant-property leaks that ran for days often cost far more. Typical jobs fall in the $1,400 to $3,800 range for mitigation, with repairs on top.',
-        'links' => 
-        array (
-        ),
-      ),
-      24 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'Related services',
-      ),
-      25 => 
-      array (
-        'kind' => 'bullets',
-        'items' => 
-        array (
-          0 => 
-          array (
-            'text' => 'Townhome and HOA water damage in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'Townhome and HOA water damage',
-                'href' => '/townhome-water-damage-acworth-ga',
-                'pos' => 0,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
-            ),
-          ),
-          1 => 
-          array (
-            'text' => 'Water damage insurance claim help in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'Water damage insurance claim help',
-                'href' => '/water-damage-insurance-claim-acworth-ga',
-                'pos' => 0,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
-            ),
-          ),
-          2 => 
-          array (
-            'text' => 'Emergency water extraction in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'Emergency water extraction in Acworth',
-                'href' => '/emergency-water-extraction-acworth-ga',
-                'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
-              ),
-            ),
-          ),
-          3 => 
-          array (
-            'text' => 'Water damage repair in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'Water damage repair in Acworth',
-                'href' => '/water-damage-repair-acworth-ga',
-                'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
-              ),
-            ),
-          ),
-        ),
-      ),
-      26 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Rental Property Water Damage FAQs',
@@ -12756,7 +12627,7 @@ $FULL_PAGES = array (
           0 => 
           array (
             'q' => 'Does renters insurance cover water damage?',
-            'a' => 'Renters insurance usually covers a tenant\'s belongings damaged by a sudden leak, not the building itself.',
+            'a' => 'It usually covers the tenant\'s belongings damaged by a sudden leak, not the building itself.',
             'links' => 
             array (
             ),
@@ -12764,23 +12635,23 @@ $FULL_PAGES = array (
           1 => 
           array (
             'q' => 'What should a tenant do first after a leak?',
-            'a' => 'Stop the water if possible, notify the landlord right away in writing and photograph the damage and belongings.',
+            'a' => 'Stop the water if possible, tell the landlord right away in writing and photograph the damage and belongings.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'q' => 'Can repairs be done with the tenant still living there?',
-            'a' => 'Often, yes. Drying equipment can run while tenants stay, unless sewage, mold or major repairs make the home unsafe.',
+            'q' => 'Can the tenant stay in the home during drying?',
+            'a' => 'Often, yes. Drying equipment can run while tenants live there, unless sewage, mold or big repairs make it unsafe.',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'q' => 'Can you work with property managers?',
-            'a' => 'Yes. Updates, photos and moisture logs are shared with the owner or property manager throughout the job.',
+            'q' => 'Do you work with property managers?',
+            'a' => 'Yes. Photos, readings and updates go to the owner or manager through the whole job.',
             'links' => 
             array (
             ),
@@ -12788,22 +12659,22 @@ $FULL_PAGES = array (
           4 => 
           array (
             'q' => 'Who pays if the tenant caused the leak?',
-            'a' => 'It depends on the lease, the cause and the policies involved. The landlord\'s policy may cover the building and seek recovery from the tenant.',
+            'a' => 'It depends on the lease, the cause and the policies. The landlord\'s policy may cover the building and seek repayment from the tenant.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      27 => 
+      24 => 
       array (
         'kind' => 'h2',
-        'text' => 'Water damage at your Acworth rental right now?',
+        'text' => 'Leak at your Acworth rental?',
       ),
-      28 => 
+      25 => 
       array (
         'kind' => 'para',
-        'text' => 'Protect the property and the tenant. Our rental property water damage crew in Acworth, GA is ready 24/7 for landlords, property managers and tenants across 30101 and 30102. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'Ask the tenant to shut off the water, then call (470) 672-2095. We work for landlords, managers and tenants across Acworth 30101 and 30102, and the owner gets updates the whole way.',
         'links' => 
         array (
         ),
@@ -12814,7 +12685,7 @@ $FULL_PAGES = array (
       0 => 
       array (
         'q' => 'Does renters insurance cover water damage?',
-        'a' => 'Renters insurance usually covers a tenant\'s belongings damaged by a sudden leak, not the building itself.',
+        'a' => 'It usually covers the tenant\'s belongings damaged by a sudden leak, not the building itself.',
         'links' => 
         array (
         ),
@@ -12822,23 +12693,23 @@ $FULL_PAGES = array (
       1 => 
       array (
         'q' => 'What should a tenant do first after a leak?',
-        'a' => 'Stop the water if possible, notify the landlord right away in writing and photograph the damage and belongings.',
+        'a' => 'Stop the water if possible, tell the landlord right away in writing and photograph the damage and belongings.',
         'links' => 
         array (
         ),
       ),
       2 => 
       array (
-        'q' => 'Can repairs be done with the tenant still living there?',
-        'a' => 'Often, yes. Drying equipment can run while tenants stay, unless sewage, mold or major repairs make the home unsafe.',
+        'q' => 'Can the tenant stay in the home during drying?',
+        'a' => 'Often, yes. Drying equipment can run while tenants live there, unless sewage, mold or big repairs make it unsafe.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'q' => 'Can you work with property managers?',
-        'a' => 'Yes. Updates, photos and moisture logs are shared with the owner or property manager throughout the job.',
+        'q' => 'Do you work with property managers?',
+        'a' => 'Yes. Photos, readings and updates go to the owner or manager through the whole job.',
         'links' => 
         array (
         ),
@@ -12846,13 +12717,20 @@ $FULL_PAGES = array (
       4 => 
       array (
         'q' => 'Who pays if the tenant caused the leak?',
-        'a' => 'It depends on the lease, the cause and the policies involved. The landlord\'s policy may cover the building and seek recovery from the tenant.',
+        'a' => 'It depends on the lease, the cause and the policies. The landlord\'s policy may cover the building and seek repayment from the tenant.',
         'links' => 
         array (
         ),
       ),
     ),
     'nav' => 'Rental Property Water Damage',
+    'trust' => 
+    array (
+      0 => 'Photo updates for remote owners',
+      1 => 'Access planned with the tenant',
+      2 => 'Daily moisture readings',
+      3 => 'Records ready for the landlord policy',
+    ),
   ),
   '/fire-water-damage-acworth-ga' => 
   array (
