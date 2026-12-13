@@ -10488,13 +10488,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'service',
     'tab' => 22,
-    'meta_title' => 'Townhome Water Damage Acworth GA | Unit-to-Unit Leak Cleanup',
-    'meta_description' => 'Leak from the unit next door in Acworth, GA 30101 or 30102? Townhome water damage cleanup 24/7. Call (470) 672-2095.',
+    'meta_title' => 'Townhome Water Damage Acworth GA | Unit-to-Unit Leaks',
+    'meta_description' => 'Leak from the townhome next door or the condo upstairs in Acworth, GA? We dry every unit and keep clear records for owners and the HOA. Call (470) 672-2095.',
     'eyebrow' => 'TOWNHOME WATER DAMAGE • ACWORTH, GEORGIA',
-    'h1' => 'Emergency Townhome & HOA Water Damage Cleanup in Acworth, GA',
+    'h1' => 'Townhome, Condo and HOA Water Damage in Acworth, GA',
     'intro' => 
     array (
-      'text' => 'In a townhome or condo, water doesn\'t respect property lines. A leak next door or upstairs can run through shared walls and ceilings into your unit before anyone knows. Our crew stops the spread, extracts water, dries every affected unit and documents the damage clearly for owners, neighbors and the HOA across Acworth 30101 and 30102. Call now and a crew is dispatched immediately.',
+      'text' => 'In a townhome or condo, water doesn\'t stop at the property line. A leak next door or upstairs can run through a shared wall or ceiling into your place before anyone sees it. We stop the spread, take the water out, dry every unit it reached and keep separate records for each owner and the HOA, across Acworth 30101 and 30102. Find the neighbor\'s shut-off if you can, then call (470) 672-2095.',
       'links' => 
       array (
       ),
@@ -10514,7 +10514,7 @@ $FULL_PAGES = array (
       1 => 
       array (
         'kind' => 'para',
-        'text' => 'It depends on where the leak started and your HOA documents: the unit owner, the HOA master policy or the neighbor\'s insurance may each be responsible.',
+        'text' => 'It depends on where the leak started and on your HOA documents. The unit owner, the HOA master policy or the neighbor\'s insurance may each pay part.',
         'links' => 
         array (
         ),
@@ -10522,154 +10522,99 @@ $FULL_PAGES = array (
       2 => 
       array (
         'kind' => 'para',
-        'text' => 'Most Acworth townhome communities split responsibility between the HOA and individual owners. The HOA usually covers common elements like the roof, exterior walls and shared plumbing, while owners usually cover their own interior, fixtures and belongings. The exact split is written in your HOA\'s declaration and bylaws, so that\'s the first document to check. Whoever ends up paying, the water still has to come out fast.',
+        'text' => 'Most Acworth townhome communities split the job. The HOA usually covers common parts like the roof, outside walls and shared plumbing. Owners usually cover their own interior, fixtures and belongings. The exact split is in the HOA declaration and bylaws, so that\'s the first thing to read. Whoever pays, the water has to come out now.',
         'links' => 
         array (
         ),
       ),
       3 => 
       array (
-        'kind' => 'h3',
-        'text' => 'Townhome Water Damage Quick Answers',
-      ),
-      4 => 
-      array (
-        'kind' => 'defs',
-        'items' => 
+        'kind' => 'para',
+        'text' => 'Water already on your floor? See emergency water extraction in Acworth. Stain spreading overhead? See ceiling water damage repair in Acworth.',
+        'links' => 
         array (
           0 => 
           array (
-            'label' => 'First step',
-            'text' => 'stop the water, then notify your HOA or property manager and the neighbor',
-            'links' => 
-            array (
-            ),
+            'anchor' => 'emergency water extraction in Acworth',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 33,
           ),
           1 => 
           array (
-            'label' => 'Who usually covers what',
-            'text' => 'HOA master policy for structure and common areas; owner\'s HO-6 for interior and belongings',
-            'links' => 
-            array (
-            ),
-          ),
-          2 => 
-          array (
-            'label' => 'Key document',
-            'text' => 'your HOA declaration, which spells out maintenance and insurance responsibilities',
-            'links' => 
-            array (
-            ),
-          ),
-          3 => 
-          array (
-            'label' => 'Most common sources',
-            'text' => 'upstairs neighbor leaks, shared wall plumbing, roof leaks, water heaters',
-            'links' => 
-            array (
-            ),
-          ),
-          4 => 
-          array (
-            'label' => 'Why speed matters',
-            'text' => 'water moves between units through walls, ceilings and floors',
-            'links' => 
-            array (
-            ),
-          ),
-          5 => 
-          array (
-            'label' => 'Documentation',
-            'text' => 'photos and moisture readings from every affected unit',
-            'links' => 
-            array (
-            ),
+            'anchor' => 'ceiling water damage repair in Acworth',
+            'href' => '/ceiling-water-damage-repair-acworth-ga',
+            'pos' => 102,
           ),
         ),
       ),
-      5 => 
+      4 => 
       array (
         'kind' => 'h2',
-        'text' => 'Upstairs neighbor leak: what to do',
+        'text' => 'Leak from the unit upstairs: what to do',
       ),
-      6 => 
+      5 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Knock or call your neighbor so they can shut off the water at the source.',
+            'text' => 'Knock or call so the neighbor can shut off the water at the source.',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Shut off your own water if the source isn\'t clear.',
+            'text' => 'Turn off your own water if you can\'t tell where it\'s coming from.',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Call your HOA or property manager, especially if the neighbor isn\'t home; they may have access to shut-offs.',
+            'text' => 'Call the HOA or property manager, especially if the neighbor isn\'t home. They may have keys or a shut-off.',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Turn off power to wet ceiling lights.',
+            'text' => 'Switch off power to any wet ceiling light.',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Photograph everything before cleanup.',
+            'text' => 'Take photos before anything gets moved.',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Call for extraction and drying right away.',
+            'text' => 'Call for extraction and drying.',
             'links' => 
             array (
-            ),
-          ),
-          6 => 
-          array (
-            'text' => 'An upstairs neighbor leak usually comes through the ceiling first, then runs down walls. See ceiling water damage repair in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'ceiling water damage repair in',
-                'href' => '/ceiling-water-damage-repair-acworth-ga',
-                'pos' => 93,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
             ),
           ),
         ),
       ),
-      7 => 
+      6 => 
       array (
         'kind' => 'h2',
-        'text' => 'Shared wall leak and hidden damage',
+        'text' => 'Leaks inside a shared wall',
       ),
-      8 => 
+      7 => 
       array (
         'kind' => 'para',
-        'text' => 'A shared wall leak is harder to spot because the plumbing is inside the wall between two units. Signs include:',
+        'text' => 'When the pipe is inside the wall between two units, the leak is harder to see. Watch for:',
         'links' => 
         array (
         ),
       ),
-      9 => 
+      8 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -10690,90 +10635,100 @@ $FULL_PAGES = array (
           ),
           2 => 
           array (
-            'text' => 'Damp carpet next to the wall with no visible source',
+            'text' => 'Damp carpet beside the wall with no other source',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'A musty smell near the shared wall',
+            'text' => 'A musty smell near it',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Water stains on both sides of the wall',
+            'text' => 'Stains showing on both sides',
             'links' => 
             array (
             ),
           ),
-          5 => 
-          array (
-            'text' => 'Thermal imaging finds where the water is in the wall cavity without opening both units unnecessarily.',
-            'links' => 
-            array (
-            ),
-          ),
+        ),
+      ),
+      9 => 
+      array (
+        'kind' => 'para',
+        'text' => 'Thermal imaging shows where the water is inside the wall, so neither unit gets opened more than it needs to.',
+        'links' => 
+        array (
         ),
       ),
       10 => 
       array (
         'kind' => 'h2',
-        'text' => 'HOA master policy vs. HO-6: who covers what',
+        'text' => 'HOA master policy or HO-6: who usually covers what',
       ),
       11 => 
       array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => 'Item',
-          1 => 'Usually covered by',
-        ),
-        'rows' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
           0 => 
           array (
-            0 => 'Roof, exterior walls, foundation',
-            1 => 'HOA master policy',
+            'text' => 'Roof, outside walls and foundation: usually the HOA master policy',
+            'links' => 
+            array (
+            ),
           ),
           1 => 
           array (
-            0 => 'Common plumbing lines serving several units',
-            1 => 'HOA master policy',
+            'text' => 'Plumbing that serves several units: usually the HOA master policy',
+            'links' => 
+            array (
+            ),
           ),
           2 => 
           array (
-            0 => 'Drywall, flooring, cabinets inside your unit',
-            1 => 'Depends on master policy type; often HO-6',
+            'text' => 'Drywall, flooring and cabinets inside your unit: depends on the master policy type, often your HO-6',
+            'links' => 
+            array (
+            ),
           ),
           3 => 
           array (
-            0 => 'Upgrades you added (flooring, cabinets)',
-            1 => 'HO-6',
+            'text' => 'Upgrades you added, like new floors or cabinets: your HO-6',
+            'links' => 
+            array (
+            ),
           ),
           4 => 
           array (
-            0 => 'Personal belongings',
-            1 => 'HO-6',
+            'text' => 'Your belongings: your HO-6',
+            'links' => 
+            array (
+            ),
           ),
           5 => 
           array (
-            0 => 'Master policy deductible assessed to an owner',
-            1 => 'Sometimes covered by HO-6 loss assessment',
+            'text' => 'An HOA deductible charged to you: sometimes your HO-6 loss assessment coverage',
+            'links' => 
+            array (
+            ),
           ),
           6 => 
           array (
-            0 => 'Damage you caused to a neighbor\'s unit',
-            1 => 'HO-6 liability',
+            'text' => 'Damage you caused to a neighbor\'s unit: your HO-6 liability',
+            'links' => 
+            array (
+            ),
           ),
         ),
       ),
       12 => 
       array (
         'kind' => 'para',
-        'text' => 'An HO-6 policy is a condo or townhome owner\'s policy that covers your unit\'s interior, your belongings and liability. Master policies come in different types: some cover only the bare structure, others include interior finishes. Your declaration and both policies decide it.',
+        'text' => 'An HO-6 is the owner\'s policy for a townhome or condo. Some master policies cover only the bare structure, others include interior finishes, so read both policies and the declaration together.',
         'links' => 
         array (
         ),
@@ -10781,12 +10736,12 @@ $FULL_PAGES = array (
       13 => 
       array (
         'kind' => 'h2',
-        'text' => 'HOA water leak in Acworth: coordinating the cleanup',
+        'text' => 'Coordinating an HOA water leak',
       ),
       14 => 
       array (
         'kind' => 'para',
-        'text' => 'An HOA water leak in Acworth often affects more than one owner. Clear coordination keeps it moving:',
+        'text' => 'When one leak reaches several owners, clear records keep it moving:',
         'links' => 
         array (
         ),
@@ -10798,35 +10753,35 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'text' => 'One moisture map showing every affected unit',
+            'text' => 'One moisture map that shows every unit affected',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Separate documentation for each owner\'s unit',
+            'text' => 'Separate photos and readings for each owner',
             'links' => 
             array (
             ),
           ),
           2 => 
           array (
-            'text' => 'Updates to the HOA or property manager, and to owners',
+            'text' => 'Updates to the HOA or manager and to each owner',
             'links' => 
             array (
             ),
           ),
           3 => 
           array (
-            'text' => 'Clear notes on where the leak started, which helps the insurance carriers sort out responsibility',
+            'text' => 'Notes on where the leak started, which helps the insurers sort it out',
             'links' => 
             array (
             ),
           ),
           4 => 
           array (
-            'text' => 'Drying plans that work with each owner\'s access and schedule',
+            'text' => 'A drying plan that works with each owner\'s schedule and access',
             'links' => 
             array (
             ),
@@ -10841,7 +10796,7 @@ $FULL_PAGES = array (
       17 => 
       array (
         'kind' => 'para',
-        'text' => 'Condo water damage in Acworth works much like townhomes, with even more shared structure: stacked units, shared plumbing stacks and shared hallways. A leak at the top of a building can affect every unit below. Drying often has to happen in several units at once, and access must be arranged with each owner.',
+        'text' => 'Condos work much the same, with more shared structure: stacked units, shared plumbing stacks and shared halls. A leak on the top floor can reach every unit below, so several units often dry at the same time.',
         'links' => 
         array (
         ),
@@ -10849,7 +10804,7 @@ $FULL_PAGES = array (
       18 => 
       array (
         'kind' => 'h2',
-        'text' => 'Common sources of townhome water damage',
+        'text' => 'Where townhome leaks usually start',
       ),
       19 => 
       array (
@@ -10858,14 +10813,14 @@ $FULL_PAGES = array (
         array (
           0 => 
           array (
-            'text' => 'Upstairs bathroom and toilet leaks',
+            'text' => 'Upstairs bathrooms and toilets',
             'links' => 
             array (
             ),
           ),
           1 => 
           array (
-            'text' => 'Washing machine hoses in upstairs laundry closets',
+            'text' => 'Washer hoses in upstairs laundry closets',
             'links' => 
             array (
             ),
@@ -10886,112 +10841,71 @@ $FULL_PAGES = array (
           ),
           4 => 
           array (
-            'text' => 'AC condensate overflows in shared attics',
+            'text' => 'AC drain overflows in shared attics',
             'links' => 
             array (
             ),
           ),
           5 => 
           array (
-            'text' => 'Frozen pipes in exterior or shared walls',
+            'text' => 'Frozen pipes in outside or shared walls',
             'links' => 
             array (
-            ),
-          ),
-          6 => 
-          array (
-            'text' => 'See appliance leak water damage in Acworth and water heater leak cleanup in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'appliance leak water damage in',
-                'href' => '/appliance-leak-water-damage-acworth-ga',
-                'pos' => 4,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
-              1 => 
-              array (
-                'anchor' => 'water heater leak cleanup in',
-                'href' => '/water-heater-leak-cleanup-acworth-ga',
-                'pos' => 47,
-                'status' => 'kept',
-                'truncated' => true,
-              ),
             ),
           ),
         ),
       ),
       20 => 
       array (
-        'kind' => 'h2',
-        'text' => 'How much does townhome water damage cleanup cost in Acworth?',
-      ),
-      21 => 
-      array (
         'kind' => 'para',
-        'text' => 'A leak that affects one room in one unit stays near the lower end. A leak that crosses into two or three units with ceilings, walls and flooring involved costs more, often within or above the typical $1,400 to $3,800 range per unit. How the cost is split depends on the source and the policies involved.',
+        'text' => 'See water heater and appliance leak cleanup in Acworth.',
         'links' => 
         array (
+          0 => 
+          array (
+            'anchor' => 'water heater and appliance leak cleanup in Acworth',
+            'href' => '/water-heater-leak-cleanup-acworth-ga',
+            'pos' => 4,
+          ),
         ),
       ),
-      22 => 
+      21 => 
       array (
         'kind' => 'h2',
         'text' => 'Related services',
       ),
-      23 => 
+      22 => 
       array (
         'kind' => 'bullets',
         'items' => 
         array (
           0 => 
           array (
-            'text' => 'Emergency water extraction in Acworth',
+            'text' => 'Rental property water damage in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'Emergency water extraction in Acworth',
-                'href' => '/emergency-water-extraction-acworth-ga',
+                'anchor' => 'Rental property water damage in Acworth',
+                'href' => '/rental-property-water-damage-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
           1 => 
-          array (
-            'text' => 'Water damage repair in Acworth',
-            'links' => 
-            array (
-              0 => 
-              array (
-                'anchor' => 'Water damage repair in Acworth',
-                'href' => '/water-damage-repair-acworth-ga',
-                'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
-              ),
-            ),
-          ),
-          2 => 
           array (
             'text' => 'Water damage insurance claim help in Acworth',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'Water damage insurance claim help',
+                'anchor' => 'Water damage insurance claim help in Acworth',
                 'href' => '/water-damage-insurance-claim-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => true,
               ),
             ),
           ),
-          3 => 
+          2 => 
           array (
             'text' => 'Mold remediation in Acworth',
             'links' => 
@@ -11001,14 +10915,12 @@ $FULL_PAGES = array (
                 'anchor' => 'Mold remediation in Acworth',
                 'href' => '/mold-remediation-acworth-ga',
                 'pos' => 0,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
         ),
       ),
-      24 => 
+      23 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Townhome Water Damage FAQs',
@@ -11017,7 +10929,7 @@ $FULL_PAGES = array (
           0 => 
           array (
             'q' => 'What does an HO-6 policy cover?',
-            'a' => 'An HO-6 policy usually covers your unit\'s interior, upgrades, personal belongings and liability, depending on what the HOA master policy covers.',
+            'a' => 'Usually your unit\'s interior, your upgrades, your belongings and your liability, depending on what the HOA master policy already covers.',
             'links' => 
             array (
             ),
@@ -11025,7 +10937,7 @@ $FULL_PAGES = array (
           1 => 
           array (
             'q' => 'Should I call my HOA first after a leak?',
-            'a' => 'Stop the water first, then notify your HOA or property manager quickly. Many declarations require prompt notice.',
+            'a' => 'Stop the water first, then tell the HOA or property manager quickly. Many declarations require prompt notice.',
             'links' => 
             array (
             ),
@@ -11040,8 +10952,8 @@ $FULL_PAGES = array (
           ),
           3 => 
           array (
-            'q' => 'Can you dry multiple units at once?',
-            'a' => 'Yes. Each affected unit gets its own moisture readings and drying setup, coordinated with the owners and HOA.',
+            'q' => 'Can you dry more than one unit at the same time?',
+            'a' => 'Yes. Each unit gets its own readings and drying setup, planned with the owners and the HOA.',
             'links' => 
             array (
             ),
@@ -11049,22 +10961,22 @@ $FULL_PAGES = array (
           4 => 
           array (
             'q' => 'How long does drying take in a townhome?',
-            'a' => 'Usually 3 to 5 days, longer if shared walls, ceilings or several units are involved.',
+            'a' => 'Usually 3 to 5 days, longer when shared walls, ceilings or several units are wet.',
             'links' => 
             array (
             ),
           ),
         ),
       ),
-      25 => 
+      24 => 
       array (
         'kind' => 'h2',
-        'text' => 'Water coming from next door right now?',
+        'text' => 'Water coming through from next door?',
       ),
-      26 => 
+      25 => 
       array (
         'kind' => 'para',
-        'text' => 'Stop the source and call. Our townhome water damage crew in Acworth, GA is ready 24/7 for unit-to-unit leaks, shared wall leaks and HOA water damage across 30101 and 30102. Call (470) 672-2095 and a crew is dispatched immediately.',
+        'text' => 'Get the source shut off, let the HOA know and call (470) 672-2095. We handle unit-to-unit leaks, shared wall leaks and condo water damage across Acworth 30101 and 30102.',
         'links' => 
         array (
         ),
@@ -11075,7 +10987,7 @@ $FULL_PAGES = array (
       0 => 
       array (
         'q' => 'What does an HO-6 policy cover?',
-        'a' => 'An HO-6 policy usually covers your unit\'s interior, upgrades, personal belongings and liability, depending on what the HOA master policy covers.',
+        'a' => 'Usually your unit\'s interior, your upgrades, your belongings and your liability, depending on what the HOA master policy already covers.',
         'links' => 
         array (
         ),
@@ -11083,7 +10995,7 @@ $FULL_PAGES = array (
       1 => 
       array (
         'q' => 'Should I call my HOA first after a leak?',
-        'a' => 'Stop the water first, then notify your HOA or property manager quickly. Many declarations require prompt notice.',
+        'a' => 'Stop the water first, then tell the HOA or property manager quickly. Many declarations require prompt notice.',
         'links' => 
         array (
         ),
@@ -11098,8 +11010,8 @@ $FULL_PAGES = array (
       ),
       3 => 
       array (
-        'q' => 'Can you dry multiple units at once?',
-        'a' => 'Yes. Each affected unit gets its own moisture readings and drying setup, coordinated with the owners and HOA.',
+        'q' => 'Can you dry more than one unit at the same time?',
+        'a' => 'Yes. Each unit gets its own readings and drying setup, planned with the owners and the HOA.',
         'links' => 
         array (
         ),
@@ -11107,13 +11019,20 @@ $FULL_PAGES = array (
       4 => 
       array (
         'q' => 'How long does drying take in a townhome?',
-        'a' => 'Usually 3 to 5 days, longer if shared walls, ceilings or several units are involved.',
+        'a' => 'Usually 3 to 5 days, longer when shared walls, ceilings or several units are wet.',
         'links' => 
         array (
         ),
       ),
     ),
     'nav' => 'Townhome & HOA Water Damage',
+    'trust' => 
+    array (
+      0 => 'More than one unit dried at once',
+      1 => 'Thermal imaging inside shared walls',
+      2 => 'A separate record for each owner',
+      3 => 'Updates for the HOA or manager',
+    ),
   ),
   '/mobile-home-water-damage-acworth-ga' => 
   array (
