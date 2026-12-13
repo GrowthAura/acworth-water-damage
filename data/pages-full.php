@@ -15176,13 +15176,13 @@ $FULL_PAGES = array (
   array (
     'type' => 'area',
     'tab' => 29,
-    'meta_title' => 'Professional Water Damage Restoration Cartersville GA | 24/7',
-    'meta_description' => 'Water damage in Cartersville, GA 30120 or 30121? Crew dispatched 24/7. Call (470) 672-2095 to get help now.',
+    'meta_title' => 'Water Damage Restoration Cartersville GA | 24/7 Extraction',
+    'meta_description' => 'Water damage in Cartersville, GA 30120 or 30121? 24/7 water extraction, water mitigation and flood cleanup near the Etowah. Call (470) 672-2095.',
     'eyebrow' => 'PROFESSIONAL WATER DAMAGE RESTORATION • CARTERSVILLE, GEORGIA',
     'h1' => 'Professional Water Damage Restoration in Cartersville, GA 30120',
     'intro' => 
     array (
-      'text' => 'From river and creek flooding to burst pipes and wet crawl spaces, our crew handles extraction, flood cleanup, structural drying, mold removal and repairs for homes and businesses across Cartersville ZIP codes 30120 and 30121, from downtown and the Etowah River area to lake homes near Red Top Mountain. Call now and a crew is dispatched immediately, any time of day or night.',
+      'text' => 'From river and creek flooding to burst pipes and wet crawl spaces, our crew handles extraction, flood cleanup, structural drying, mold removal and repairs for homes and businesses across Cartersville ZIP codes 30120 and 30121, from downtown and the Etowah River area to lake homes near Red Top Mountain. Call (470) 672-2095 and tell us if the water came from a pipe or from outside, so the right equipment comes with us.',
       'links' => 
       array (
       ),
@@ -15217,10 +15217,30 @@ $FULL_PAGES = array (
       ),
       3 => 
       array (
+        'kind' => 'para',
+        'text' => 'Water already inside? See emergency water extraction and mitigation or flood damage restoration.',
+        'links' => 
+        array (
+          0 => 
+          array (
+            'anchor' => 'emergency water extraction and mitigation',
+            'href' => '/emergency-water-extraction-acworth-ga',
+            'pos' => 26,
+          ),
+          1 => 
+          array (
+            'anchor' => 'flood damage restoration',
+            'href' => '/flood-damage-restoration-acworth-ga',
+            'pos' => 71,
+          ),
+        ),
+      ),
+      4 => 
+      array (
         'kind' => 'h3',
         'text' => 'Cartersville Water Damage Quick Answers',
       ),
-      4 => 
+      5 => 
       array (
         'kind' => 'defs',
         'items' => 
@@ -15259,13 +15279,21 @@ $FULL_PAGES = array (
           ),
           4 => 
           array (
-            'label' => 'Response',
-            'text' => 'crew dispatched immediately, 24/7',
+            'label' => 'Hours',
+            'text' => 'open 24/7, nights and weekends included',
             'links' => 
             array (
             ),
           ),
           5 => 
+          array (
+            'label' => 'Core services',
+            'text' => 'water extraction, water mitigation and drying, flood cleanup, crawl space water removal',
+            'links' => 
+            array (
+            ),
+          ),
+          6 => 
           array (
             'label' => 'Mold window',
             'text' => '24 to 48 hours on wet materials (EPA)',
@@ -15275,12 +15303,12 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      5 => 
+      6 => 
       array (
         'kind' => 'h2',
         'text' => 'Five water risks Cartersville homeowners should know',
       ),
-      6 => 
+      7 => 
       array (
         'kind' => 'defs',
         'items' => 
@@ -15327,17 +15355,17 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      7 => 
+      8 => 
       array (
         'kind' => 'h2',
         'text' => 'Water Damage Services in Cartersville, GA',
       ),
-      8 => 
+      9 => 
       array (
         'kind' => 'h3',
         'text' => 'Emergency services in Cartersville',
       ),
-      9 => 
+      10 => 
       array (
         'kind' => 'defs',
         'items' => 
@@ -15353,12 +15381,24 @@ $FULL_PAGES = array (
                 'anchor' => 'emergency water extraction',
                 'href' => '/emergency-water-extraction-acworth-ga',
                 'pos' => 50,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
           1 => 
+          array (
+            'label' => 'Water mitigation and drying',
+            'text' => 'moisture mapping, dehumidifiers and daily readings until framing and subfloors are dry. See water mitigation in Cartersville',
+            'links' => 
+            array (
+              0 => 
+              array (
+                'anchor' => 'water mitigation in Cartersville',
+                'href' => '/emergency-water-extraction-acworth-ga',
+                'pos' => 92,
+              ),
+            ),
+          ),
+          2 => 
           array (
             'label' => 'Flood cleanup in Cartersville',
             'text' => 'outside water removed, contaminated materials taken out, every surface sanitized. See flood damage restoration',
@@ -15369,12 +15409,10 @@ $FULL_PAGES = array (
                 'anchor' => 'flood damage restoration',
                 'href' => '/flood-damage-restoration-acworth-ga',
                 'pos' => 86,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
-          2 => 
+          3 => 
           array (
             'label' => 'Burst pipe cleanup',
             'text' => 'frozen and split lines handled fast. See burst pipe water damage',
@@ -15385,12 +15423,10 @@ $FULL_PAGES = array (
                 'anchor' => 'burst pipe water damage',
                 'href' => '/burst-pipe-water-damage-acworth-ga',
                 'pos' => 41,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
-          3 => 
+          4 => 
           array (
             'label' => 'Sewage backup cleanup',
             'text' => 'Category 3 cleanup with disinfection. See sewage backup cleanup',
@@ -15401,19 +15437,17 @@ $FULL_PAGES = array (
                 'anchor' => 'sewage backup cleanup',
                 'href' => '/sewage-backup-cleanup-acworth-ga',
                 'pos' => 42,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
         ),
       ),
-      10 => 
+      11 => 
       array (
         'kind' => 'h3',
         'text' => 'Below-grade services in Cartersville',
       ),
-      11 => 
+      12 => 
       array (
         'kind' => 'defs',
         'items' => 
@@ -15429,8 +15463,6 @@ $FULL_PAGES = array (
                 'anchor' => 'crawl space water removal',
                 'href' => '/crawl-space-water-removal-acworth-ga',
                 'pos' => 60,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
@@ -15445,19 +15477,17 @@ $FULL_PAGES = array (
                 'anchor' => 'flooded basement cleanup',
                 'href' => '/flooded-basement-cleanup-acworth-ga',
                 'pos' => 62,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
         ),
       ),
-      12 => 
+      13 => 
       array (
         'kind' => 'h3',
         'text' => 'Leak services in Cartersville',
       ),
-      13 => 
+      14 => 
       array (
         'kind' => 'defs',
         'items' => 
@@ -15473,35 +15503,31 @@ $FULL_PAGES = array (
                 'anchor' => 'ceiling water damage repair',
                 'href' => '/ceiling-water-damage-repair-acworth-ga',
                 'pos' => 58,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
           1 => 
           array (
             'label' => 'Storm and roof leaks',
-            'text' => 'tarping and interior drying. See storm water damage cleanup',
+            'text' => 'tarping and interior drying. See storm damage cleanup',
             'links' => 
             array (
               0 => 
               array (
-                'anchor' => 'storm water damage cleanup',
+                'anchor' => 'storm damage cleanup',
                 'href' => '/storm-roof-leak-water-damage-acworth-ga',
                 'pos' => 33,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
         ),
       ),
-      14 => 
+      15 => 
       array (
         'kind' => 'h3',
         'text' => 'After-the-water services in Cartersville',
       ),
-      15 => 
+      16 => 
       array (
         'kind' => 'defs',
         'items' => 
@@ -15517,8 +15543,6 @@ $FULL_PAGES = array (
                 'anchor' => 'mold remediation',
                 'href' => '/mold-remediation-acworth-ga',
                 'pos' => 50,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
@@ -15531,10 +15555,8 @@ $FULL_PAGES = array (
               0 => 
               array (
                 'anchor' => 'water damage repair',
-                'href' => '/water-damage-repair-acworth-ga',
+                'href' => '/',
                 'pos' => 45,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
@@ -15549,62 +15571,59 @@ $FULL_PAGES = array (
                 'anchor' => 'commercial water damage restoration',
                 'href' => '/commercial-water-damage-acworth-ga',
                 'pos' => 39,
-                'status' => 'kept',
-                'truncated' => false,
               ),
             ),
           ),
         ),
       ),
-      16 => 
+      17 => 
       array (
         'kind' => 'h2',
         'text' => 'Flood water vs. plumbing leak: what changes in the cleanup',
       ),
-      17 => 
+      18 => 
       array (
-        'kind' => 'table',
-        'headers' => 
-        array (
-          0 => '',
-          1 => 'Outside flood water',
-          2 => 'Plumbing leak (clean water)',
-        ),
-        'rows' => 
+        'kind' => 'bullets',
+        'items' => 
         array (
           0 => 
           array (
-            0 => 'Water category',
-            1 => 'Category 3 (contaminated)',
-            2 => 'Category 1 at first',
+            'text' => 'Water category: flood water is Category 3 from the start; a supply line leak starts as Category 1',
+            'links' => 
+            array (
+            ),
           ),
           1 => 
           array (
-            0 => 'Carpet and pad',
-            1 => 'Removed',
-            2 => 'Carpet often saved; pad often replaced',
+            'text' => 'Carpet and pad: removed after flood water; after a clean leak the carpet is often saved and the pad replaced',
+            'links' => 
+            array (
+            ),
           ),
           2 => 
           array (
-            0 => 'Drywall',
-            1 => 'Flood cut above the water line',
-            2 => 'Often dried if firm and caught quickly',
+            'text' => 'Drywall: cut above the water line after a flood; often dried in place after a clean leak caught early',
+            'links' => 
+            array (
+            ),
           ),
           3 => 
           array (
-            0 => 'Cleaning',
-            1 => 'Disinfection of every touched surface',
-            2 => 'Cleaning and antimicrobial where needed',
+            'text' => 'Cleaning: every surface flood water touched is disinfected; a clean leak gets cleaning and antimicrobial where needed',
+            'links' => 
+            array (
+            ),
           ),
           4 => 
           array (
-            0 => 'Typical insurance',
-            1 => 'Flood policy',
-            2 => 'Homeowners policy',
+            'text' => 'Insurance: flood water usually falls under a flood policy; a pipe leak under homeowners',
+            'links' => 
+            array (
+            ),
           ),
         ),
       ),
-      18 => 
+      19 => 
       array (
         'kind' => 'para',
         'text' => 'Flood cleanup in Cartersville, GA always assumes outside water is contaminated, because it carries soil, bacteria and debris into the home.',
@@ -15612,12 +15631,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      19 => 
+      20 => 
       array (
         'kind' => 'h2',
         'text' => 'Crawl space water in Bartow County homes',
       ),
-      20 => 
+      21 => 
       array (
         'kind' => 'para',
         'text' => 'Crawl space water is one of the most common Cartersville calls. Clay soil drains slowly, so after heavy rain, water seeps through foundation walls or pools on the crawl space floor. Vapor barriers trap water on top, insulation sags and humidity rises into the home. The fix starts with pumping out water, removing wet insulation and drying joists and subfloor with dehumidifiers, then keeping the space dry with drainage and a sound vapor barrier.',
@@ -15625,33 +15644,31 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      21 => 
+      22 => 
       array (
         'kind' => 'h2',
         'text' => 'Lake homes near Red Top Mountain and Allatoona',
       ),
-      22 => 
+      23 => 
       array (
         'kind' => 'para',
-        'text' => 'Cartersville\'s side of Lake Allatoona, around Red Top Mountain and the eastern parts of 30121, includes lake homes and second homes. These face walkout basement seepage during long periods of high water, vacant-home leaks and storm damage from tall trees. See Lake Allatoona water damage restoration',
+        'text' => 'Cartersville\'s side of Lake Allatoona, around Red Top Mountain and the eastern parts of 30121, includes lake homes and second homes. These face walkout basement seepage during long periods of high water, vacant-home leaks and storm damage from tall trees. See high water and lake home basements.',
         'links' => 
         array (
           0 => 
           array (
-            'anchor' => 'Lake Allatoona water damage restoration',
-            'href' => '/lake-allatoona-water-damage',
+            'anchor' => 'high water and lake home basements',
+            'href' => '/resources/lake-allatoona-high-water-basement',
             'pos' => 260,
-            'status' => 'kept',
-            'truncated' => false,
           ),
         ),
       ),
-      23 => 
+      24 => 
       array (
         'kind' => 'h2',
         'text' => 'Older homes and downtown Cartersville buildings',
       ),
-      24 => 
+      25 => 
       array (
         'kind' => 'para',
         'text' => 'Older homes and commercial buildings in and around downtown Cartersville often have plaster walls, original hardwood, aging plumbing and basements or crawl spaces. Water damage there calls for careful drying to protect materials that are hard to replace. Plaster can sometimes be dried in place, and original hardwood often responds well to floor drying mats if drying starts quickly.',
@@ -15659,12 +15676,12 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      25 => 
+      26 => 
       array (
         'kind' => 'h2',
         'text' => 'Water removal in Cartersville: what to do first',
       ),
-      26 => 
+      27 => 
       array (
         'kind' => 'bullets',
         'items' => 
@@ -15713,12 +15730,12 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      27 => 
+      28 => 
       array (
         'kind' => 'h2',
         'text' => 'Who handles water and sewer in Cartersville?',
       ),
-      28 => 
+      29 => 
       array (
         'kind' => 'para',
         'text' => 'Depending on your address, water and sewer service may come from the City of Cartersville or Bartow County, and some properties outside city limits use wells or septic systems. Public utilities maintain the mains; homeowners are responsible for pipes on their side of the meter and for private septic systems.',
@@ -15726,28 +15743,70 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      29 => 
-      array (
-        'kind' => 'h2',
-        'text' => 'How much does water damage cost in Cartersville?',
-      ),
       30 => 
       array (
+        'kind' => 'h2',
+        'text' => 'What makes a Cartersville water job bigger or smaller?',
+      ),
+      31 => 
+      array (
         'kind' => 'para',
-        'text' => 'Most jobs in the area fall in a typical range of about $1,400 to $3,800 for extraction and drying. Flood cleanup with contaminated water, crawl space work with insulation removal and larger losses with rebuilding cost more. Small leaks caught quickly cost less.',
+        'text' => 'A clean leak found the same day is a short job. River or creek water in a crawl space takes longer.',
         'links' => 
         array (
         ),
       ),
-      31 => 
+      32 => 
+      array (
+        'kind' => 'bullets',
+        'items' => 
+        array (
+          0 => 
+          array (
+            'text' => 'Pipe water or outside flood water',
+            'links' => 
+            array (
+            ),
+          ),
+          1 => 
+          array (
+            'text' => 'How many rooms, or how much of the crawl space, got wet',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
+          array (
+            'text' => 'Insulation, pad or drywall that has to come out',
+            'links' => 
+            array (
+            ),
+          ),
+          3 => 
+          array (
+            'text' => 'Plaster and original hardwood that need slower drying',
+            'links' => 
+            array (
+            ),
+          ),
+          4 => 
+          array (
+            'text' => 'How long the water sat before anyone found it',
+            'links' => 
+            array (
+            ),
+          ),
+        ),
+      ),
+      33 => 
       array (
         'kind' => 'h2',
         'text' => 'Nearby areas',
       ),
-      32 => 
+      34 => 
       array (
         'kind' => 'para',
-        'text' => 'The crew also covers Acworth, Kennesaw and Dallas. See all service areas',
+        'text' => 'The same crew covers Acworth, Kennesaw and Dallas. See all service areas.',
         'links' => 
         array (
           0 => 
@@ -15755,36 +15814,28 @@ $FULL_PAGES = array (
             'anchor' => 'Acworth',
             'href' => '/',
             'pos' => 21,
-            'status' => 'kept',
-            'truncated' => false,
           ),
           1 => 
           array (
             'anchor' => 'Kennesaw',
             'href' => '/locations/kennesaw-ga',
             'pos' => 30,
-            'status' => 'kept',
-            'truncated' => false,
           ),
           2 => 
           array (
             'anchor' => 'Dallas',
             'href' => '/locations/dallas-ga',
             'pos' => 43,
-            'status' => 'kept',
-            'truncated' => false,
           ),
           3 => 
           array (
             'anchor' => 'all service areas',
             'href' => '/locations',
             'pos' => 55,
-            'status' => 'kept',
-            'truncated' => false,
           ),
         ),
       ),
-      33 => 
+      35 => 
       array (
         'kind' => 'faq_section',
         'h2' => 'Cartersville Water Damage FAQs',
@@ -15793,12 +15844,20 @@ $FULL_PAGES = array (
           0 => 
           array (
             'q' => 'How quickly can a crew reach Cartersville?',
-            'a' => 'A crew is dispatched immediately after your call, 24/7, to homes across Cartersville 30120 and 30121.',
+            'a' => 'We pick up 24/7. Give us your address and what you\'re seeing, and we\'ll tell you when the crew will get there before you hang up.',
             'links' => 
             array (
             ),
           ),
           1 => 
+          array (
+            'q' => 'Do you offer water mitigation in Cartersville?',
+            'a' => 'Yes. After the water is out, we set dehumidifiers and air movers and check moisture every day until walls, floors and framing are dry.',
+            'links' => 
+            array (
+            ),
+          ),
+          2 => 
           array (
             'q' => 'What water damage is most common in Bartow County homes?',
             'a' => 'Crawl space water, burst pipes in winter, storm leaks and flood water in low-lying areas near the river and creeks.',
@@ -15806,7 +15865,7 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          2 => 
+          3 => 
           array (
             'q' => 'Is river flooding covered by homeowners insurance?',
             'a' => 'Usually not. Outside flooding generally needs a separate flood policy.',
@@ -15814,7 +15873,7 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          3 => 
+          4 => 
           array (
             'q' => 'Can older plaster walls be dried?',
             'a' => 'Often, yes, if drying starts quickly. Plaster that has separated from the lath may need repair.',
@@ -15822,7 +15881,7 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          4 => 
+          5 => 
           array (
             'q' => 'Do you handle commercial properties in Cartersville?',
             'a' => 'Yes. Offices, shops and restaurants get after-hours drying and phased work.',
@@ -15830,7 +15889,7 @@ $FULL_PAGES = array (
             array (
             ),
           ),
-          5 => 
+          6 => 
           array (
             'q' => 'Will mold grow after a crawl space flood?',
             'a' => 'It can within 24 to 48 hours. Drying the crawl space quickly is the best prevention.',
@@ -15840,15 +15899,15 @@ $FULL_PAGES = array (
           ),
         ),
       ),
-      34 => 
+      36 => 
       array (
         'kind' => 'h2',
         'text' => 'Water damage in your Cartersville home right now?',
       ),
-      35 => 
+      37 => 
       array (
         'kind' => 'para',
-        'text' => 'Call and a crew is dispatched immediately. Our professional water damage restoration crew in Cartersville, GA handles flood cleanup, burst pipes, crawl space water and storm leaks across 30120 and 30121. Call (470) 672-2095.',
+        'text' => 'Shut off the main if it\'s a pipe and stay out of any flood water. Then call (470) 672-2095. We handle flood cleanup, burst pipes, crawl space water and storm leaks across Cartersville 30120 and 30121.',
         'links' => 
         array (
         ),
@@ -15859,12 +15918,20 @@ $FULL_PAGES = array (
       0 => 
       array (
         'q' => 'How quickly can a crew reach Cartersville?',
-        'a' => 'A crew is dispatched immediately after your call, 24/7, to homes across Cartersville 30120 and 30121.',
+        'a' => 'We pick up 24/7. Give us your address and what you\'re seeing, and we\'ll tell you when the crew will get there before you hang up.',
         'links' => 
         array (
         ),
       ),
       1 => 
+      array (
+        'q' => 'Do you offer water mitigation in Cartersville?',
+        'a' => 'Yes. After the water is out, we set dehumidifiers and air movers and check moisture every day until walls, floors and framing are dry.',
+        'links' => 
+        array (
+        ),
+      ),
+      2 => 
       array (
         'q' => 'What water damage is most common in Bartow County homes?',
         'a' => 'Crawl space water, burst pipes in winter, storm leaks and flood water in low-lying areas near the river and creeks.',
@@ -15872,7 +15939,7 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      2 => 
+      3 => 
       array (
         'q' => 'Is river flooding covered by homeowners insurance?',
         'a' => 'Usually not. Outside flooding generally needs a separate flood policy.',
@@ -15880,7 +15947,7 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      3 => 
+      4 => 
       array (
         'q' => 'Can older plaster walls be dried?',
         'a' => 'Often, yes, if drying starts quickly. Plaster that has separated from the lath may need repair.',
@@ -15888,7 +15955,7 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      4 => 
+      5 => 
       array (
         'q' => 'Do you handle commercial properties in Cartersville?',
         'a' => 'Yes. Offices, shops and restaurants get after-hours drying and phased work.',
@@ -15896,7 +15963,7 @@ $FULL_PAGES = array (
         array (
         ),
       ),
-      5 => 
+      6 => 
       array (
         'q' => 'Will mold grow after a crawl space flood?',
         'a' => 'It can within 24 to 48 hours. Drying the crawl space quickly is the best prevention.',
@@ -15904,6 +15971,13 @@ $FULL_PAGES = array (
         array (
         ),
       ),
+    ),
+    'trust' => 
+    array (
+      0 => 'Water extraction and mitigation',
+      1 => 'Crawl space pump-out',
+      2 => 'Flood cleanup near the Etowah',
+      3 => 'Answered 24/7',
     ),
   ),
   '/locations/dallas-ga' => 
